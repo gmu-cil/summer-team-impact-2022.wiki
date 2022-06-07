@@ -17,5 +17,7 @@
 ![Phan_K_Wireframe-progress3](https://user-images.githubusercontent.com/69997420/171962578-1f798bdf-4d4c-4b29-87b5-373b42fbd126.PNG)
 ### https://www.figma.com/file/K2huZPU3nkrCD4lvnhsE8A/Phan_K_SummerImpactProject_Wireframes-1?node-id=0%3A1
 
+### Trial period for low-fid design
+[Untitled (1).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8854584/Untitled.1.pdf)
 
 
