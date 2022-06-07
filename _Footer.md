@@ -24,3 +24,5 @@
 
 ![Home](https://user-images.githubusercontent.com/70219450/172477495-8e9156fd-61e9-4d1e-8276-214e9b5c060e.png)
 
+[Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8856449/Home.pdf)
+
