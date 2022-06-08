@@ -28,9 +28,14 @@
 
 ### Low-Fidelity June 8,2022
 [Browse - Search Results (Archive).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862694/Browse.-.Search.Results.Archive.pdf)
+
 [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862695/Home.pdf)
+
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862696/About.Team.pdf)
+
 [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862697/About.pdf)
+
 [Browse - File (Sample).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862698/Browse.-.File.Sample.pdf)
+
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862701/Project.Overview.pdf)
 
