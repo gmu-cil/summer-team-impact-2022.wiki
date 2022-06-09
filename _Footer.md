@@ -46,4 +46,31 @@
 [CreateAnAccount Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863660/CreateAnAccount.Overlay.pdf)
 [Contact Us Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863661/Contact.Us.Overlay.pdf)
 
+### June 9, 2022 
+#### pre-redesign phase
+Changes will be made today and tomorrow to these designs :)
+
+[Admin Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871109/Admin.Account.pdf)
+
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871110/About.Team.pdf)
+
+[About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871111/About.pdf)
+
+[Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871112/Account.pdf)
+
+[Admin Account – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871113/Admin.Account.1.pdf) #### This is the Resources page
+
+[Search Drop down – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871121/Search.Drop.down.1.pdf)
+
+[Search Drop down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871122/Search.Drop.down.pdf)
+
+[Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871123/Calendar.pdf)
+
+[Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871124/Home.pdf)
+
+[Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871125/Log.out.overlay.pdf)
+
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871126/Project.Overview.pdf)
+
+
 
