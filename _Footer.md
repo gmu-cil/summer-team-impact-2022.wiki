@@ -52,7 +52,7 @@ Changes will be made today and tomorrow to these designs :)
 
 [Admin Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871109/Admin.Account.pdf)
 
-[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871110/About.Team.pdf)
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871497/About.Team.pdf)
 
 [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871111/About.pdf)
 
