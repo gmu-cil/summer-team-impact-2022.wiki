@@ -93,7 +93,11 @@ Changes will be made today and tomorrow to these designs :)
 
 [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879632/Upload.overlay.pdf)
 
-[Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879621/Account.pdf)
+Old Account version
+[Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879621/Account.pdf) 
+
+New Account version (use this)
+[Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880028/Account.new.pdf)
 
 [Admin Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879622/Admin.Account.pdf)
 
