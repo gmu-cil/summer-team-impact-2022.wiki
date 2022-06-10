@@ -83,7 +83,7 @@ Changes will be made today and tomorrow to these designs :)
 
 [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879627/Edit.account.overlay.pdf)
 
-![Home](https://user-images.githubusercontent.com/70219450/173097008-8e6fab54-7bfa-4423-8a12-02c2e5bf812a.png)
+[Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880085/Home.pdf)
 
 [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879629/Log.out.overlay.pdf)
 
