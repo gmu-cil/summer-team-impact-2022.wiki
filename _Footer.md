@@ -142,10 +142,6 @@ This is the overlay layout/ visual for the team images on the About Team page
 
 ![Project Overview](https://user-images.githubusercontent.com/70219450/173118490-0bf798a9-5487-4e5c-b059-d8db45c01d00.png)
 
-![Browse - Archive (List View) – 1](https://user-images.githubusercontent.com/69997420/173121194-64716508-1075-4801-8867-434cb4ab04b5.png)
-![Browse - Archive (Grid View) – 1](https://user-images.githubusercontent.com/69997420/173121208-c891ed96-049e-4652-8d88-cf3931b3738a.png)
-![Browse - File (Sample) – 3](https://user-images.githubusercontent.com/69997420/173121230-81a30912-f4ff-4f5d-a841-ed0d898f045d.png)
-![Browse - File (Sample) – 4](https://user-images.githubusercontent.com/69997420/173121238-7c5918d8-d22a-4301-af50-4688b5d27f1a.png)
-![Browse - Gallery – 1](https://user-images.githubusercontent.com/69997420/173121247-bb70da6c-762a-40d9-a252-ba0b401a57f1.png)
-[Overlay (Share, Login, Contact Form).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880986/Overlay.Share.Login.Contact.Form.pdf)
+[LowFidelity_Browse_Design_V4.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8882655/LowFidelity_Browse_Design_V4.pdf)
+[LowFidelity_Overlay-Share-Login-ContactForm.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8882656/LowFidelity_Overlay-Share-Login-ContactForm.pdf)
 
