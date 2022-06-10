@@ -105,3 +105,6 @@ Changes will be made today and tomorrow to these designs :)
 
 [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879620/About.pdf)
 
+![Color Scheme](https://user-images.githubusercontent.com/70219450/173085854-6fb99383-e768-410f-ab1c-8089b275f2a3.jpg)
+
+
