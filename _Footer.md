@@ -114,6 +114,8 @@ This is the overlay layout/ visual for the team images on the About Team page
 
 #### Images of Each page
 
+![Home (before Log In)](https://user-images.githubusercontent.com/70219450/173118485-c8405660-ed5c-48a9-bd55-cc240db85dc9.png)
+
 ![Resources](https://user-images.githubusercontent.com/70219450/173118466-d4a1d2b5-e0ee-4dc7-8729-ed8096ac7186.png)
 
 ![Upload overlay](https://user-images.githubusercontent.com/70219450/173118469-fc98b101-522d-4c41-8184-ebaa3b5b715d.png)
@@ -135,8 +137,6 @@ This is the overlay layout/ visual for the team images on the About Team page
 [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880871/Calendar.pdf)
 
 [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880872/Edit.account.overlay.pdf)
-
-![Home (before Log In)](https://user-images.githubusercontent.com/70219450/173118485-c8405660-ed5c-48a9-bd55-cc240db85dc9.png)
 
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
 
