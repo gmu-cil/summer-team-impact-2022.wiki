@@ -89,7 +89,7 @@ Changes will be made today and tomorrow to these designs :)
 
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879630/Project.Overview.pdf)
 
-[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879631/Resources.pdf)
+[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879708/Resources.pdf)
 
 [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879632/Upload.overlay.pdf)
 
