@@ -93,7 +93,7 @@ Changes will be made today and tomorrow to these designs :)
 
 [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879632/Upload.overlay.pdf)
 
-Old Account version
+Old Account version (Don't use this, it is for documentation only)
 [Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879621/Account.pdf) 
 
 New Account version (use this)
@@ -101,6 +101,7 @@ New Account version (use this)
 
 [Admin Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879622/Admin.Account.pdf)
 
+This is the overlay layout/ visual for the team images on the About Team page
 [Artboard – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879623/Artboard.3.pdf)
 
 [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879625/Browse.Drop.Down.pdf)
