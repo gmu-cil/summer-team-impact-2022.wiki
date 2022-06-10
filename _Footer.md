@@ -72,9 +72,9 @@ Changes will be made today and tomorrow to these designs :)
 
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871126/Project.Overview.pdf)
 
-[Browse Pages & Overlays (Share, Login, Contact Form).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8872887/Browse.Pages.Overlays.Share.Login.Contact.Form.pdf)
+[Browse Pages & Overlays (Share, Login, Contact Form)_V1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879557/Browse.Pages.Overlays.Share.Login.Contact.Form._V1.pdf)
 
 ![About Drop Down](https://user-images.githubusercontent.com/70219450/172923094-0135f99e-35c5-4dd5-9266-9aa35047c049.jpg)
 
-[Browse Pages & Overlays (Share, Login, Contact Form)_V1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879557/Browse.Pages.Overlays.Share.Login.Contact.Form._V1.pdf)
+
 
