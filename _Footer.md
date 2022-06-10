@@ -112,4 +112,34 @@ This is the overlay layout/ visual for the team images on the About Team page
 
 ![Color Scheme](https://user-images.githubusercontent.com/70219450/173085854-6fb99383-e768-410f-ab1c-8089b275f2a3.jpg)
 
+#### Images of Each page
+
+![Resources](https://user-images.githubusercontent.com/70219450/173118466-d4a1d2b5-e0ee-4dc7-8729-ed8096ac7186.png)
+
+![Upload overlay](https://user-images.githubusercontent.com/70219450/173118469-fc98b101-522d-4c41-8184-ebaa3b5b715d.png)
+
+![About Drop Down](https://user-images.githubusercontent.com/70219450/173118473-62f94891-6199-49c1-abab-d7c131fd2d9c.png)
+
+![About Team](https://user-images.githubusercontent.com/70219450/173118474-b120e08b-d669-487f-9f6b-25c8fc6385a7.png)
+
+![About](https://user-images.githubusercontent.com/70219450/173118475-a8f7e7a4-cf9a-4286-b585-7486016d220a.png)
+
+![Account new](https://user-images.githubusercontent.com/70219450/173118478-e06516a1-6ecc-4bf6-97f0-944b39d21f97.png)
+
+![Admin Account](https://user-images.githubusercontent.com/70219450/173118479-e418804a-46c5-4baa-adef-6054ae1c3d5b.png)
+
+[Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880870/Browse.Drop.Down.pdf)
+
+![Browse Drop Down](https://user-images.githubusercontent.com/70219450/173118481-15b9f877-f102-4c40-b8fc-68e15d3e385e.png)
+
+[Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880871/Calendar.pdf)
+
+[Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880872/Edit.account.overlay.pdf)
+
+![Home (before Log In)](https://user-images.githubusercontent.com/70219450/173118485-c8405660-ed5c-48a9-bd55-cc240db85dc9.png)
+
+![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
+
+![Project Overview](https://user-images.githubusercontent.com/70219450/173118490-0bf798a9-5487-4e5c-b059-d8db45c01d00.png)
+
 
