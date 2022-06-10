@@ -1,12 +1,11 @@
-# User Flow - June 1, 2022
+# June 1, 2022 - User Flow
 ![Student_ Bailey George (1)](https://user-images.githubusercontent.com/70219450/171501243-aa818c2c-dc0f-476f-91a1-1d6f46e97784.jpg)
 
-# Wireframe Progress #1 - June 2, 2022
+# June 2, 2022 - Wireframe Progress #1
 <img width="487" alt="Screenshot 2022-06-02 164535" src="https://user-images.githubusercontent.com/70219450/171735233-6e4fc32f-6fce-4ff2-9616-4eaeb91c3d92.png"> ![Phan_K_Wireframe-Homepage](https://user-images.githubusercontent.com/69997420/171733817-d75361dd-c8e8-473c-aece-fbd620b9abd8.PNG)
 
-# Wireframe Progress #2 - June 3, 2022
+# June 3, 2022 - Wireframe Progress #2
 <img width="521" alt="Screenshot 2022-06-03 114839" src="https://user-images.githubusercontent.com/70219450/171901140-9877be69-a961-491a-8b87-97cd6d978663.png">
-
 <img width="712" alt="Capture" src="https://user-images.githubusercontent.com/70219450/171953634-f71173cf-c897-4c65-ad6c-fca8ace42078.PNG">
 
 ### LINK FOR ALL PROGRESS JUNE 3, 2022   https://xd.adobe.com/view/8713df42-6ee5-4d97-83a8-74fa84da46c5-d240/
