@@ -142,7 +142,6 @@ This is the overlay layout/ visual for the team images on the About Team page
 
 ![Project Overview](https://user-images.githubusercontent.com/70219450/173118490-0bf798a9-5487-4e5c-b059-d8db45c01d00.png)
 
-[LowFidelity_Browse_Design_V4.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8882655/LowFidelity_Browse_Design_V4.pdf)
-
-[LowFidelity_Overlay-Share-Login-ContactForm.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8882656/LowFidelity_Overlay-Share-Login-ContactForm.pdf)
+[LowFidelity_Browse_Design_V4.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8882655/LowFidelity_Browse_Design_V4.pdf)  // 
+ [LowFidelity_Overlay-Share-Login-ContactForm.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8882656/LowFidelity_Overlay-Share-Login-ContactForm.pdf)
 
