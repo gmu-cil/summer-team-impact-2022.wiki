@@ -79,8 +79,45 @@
 
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
 
-![Project Overview](https://user-images.githubusercontent.com/70219450/173118490-0bf798a9-5487-4e5c-b059-d8db45c01d00.png)
+
 ![Browse-Archive (List View)](https://user-images.githubusercontent.com/69997420/173167916-875ef924-32c0-437e-9b88-2a1ccbe5024b.png) 
 ![Browse-Archive (Grid View)](https://user-images.githubusercontent.com/69997420/173167919-640ce55d-4f33-4957-a0bb-e966b16a87f3.png)
 ![Browse-File (Sample #1)](https://user-images.githubusercontent.com/69997420/173167930-6833b5fb-eb5d-467e-8fae-49a45285a10a.png) ![Browse-File (Sample #2)](https://user-images.githubusercontent.com/69997420/173167933-e823978a-bfce-4347-b4fb-0debf3e1bfd5.png)
+
+[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883145/About.Drop.Down.pdf)
+
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883146/About.Team.pdf)
+
+[About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883147/About.pdf)
+
+[Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883148/Account.new.pdf)
+
+[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883149/ADMIN.view.of.Account.new.1.pdf)
+
+[Artboard – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883150/Artboard.3.pdf)
+
+[Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883151/Browse.Drop.Down.pdf)
+
+[Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883152/Calendar.pdf)
+
+[Color Scheme.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883153/Color.Scheme.pdf)
+
+[Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883136/Edit.account.overlay.pdf)
+
+[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883137/Home.before.Log.In.pdf)
+
+[Language.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883138/Language.pdf)
+
+[Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883139/Log.out.overlay.pdf)
+
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883140/Project.Overview.pdf)
+
+[Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883141/Public.Contributions.Admin.view.pdf)
+
+[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883142/Resources.pdf)
+
+[Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883143/Upload.overlay.pdf)
+
+[Year slider.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883144/Year.slider.pdf)
+
 
