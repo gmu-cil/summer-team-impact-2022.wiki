@@ -110,5 +110,5 @@
 #### Link to XD prototype (Home, About movement, project overview, about team, resources, admin, public contributions) https://xd.adobe.com/view/8d6ee02b-fe1f-49a6-ae30-eab43cf70831-d83d/
 
 
-#June 13, 2022 : Refinements of fidelity designs
+# June 13, 2022 : REFINEMENTS OF FIDELITY DESIGNS
 ## fix changes/bugs, next step high fidelity
