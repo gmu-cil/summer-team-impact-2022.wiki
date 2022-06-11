@@ -26,7 +26,8 @@
 ##### Overlays: [Log in Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863650/Log.in.Overlay.pdf) | [Create Account Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863660/CreateAnAccount.Overlay.pdf) | [Share Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863646/Share.Overlay.pdf) | [Contact Us Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863661/Contact.Us.Overlay.pdf)
 
 # June 9, 2022 - Low-Fidelity Progress #2
-### Redesign Phase - Changes will be made today and tomorrow to these designs :)
+### Design Version 1  
+#### (Note: Changes will be made today and tomorrow to these designs :))
 
 ##### Homepage: [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871124/Home.pdf)
 ##### About Section: [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871111/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871126/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871497/About.Team.pdf)
@@ -38,15 +39,14 @@
 ![About Drop Down](https://user-images.githubusercontent.com/70219450/172923094-0135f99e-35c5-4dd5-9266-9aa35047c049.jpg)
 
 # June 10, 2022 - Low-Fidelity Progress #3
+### Design Version 2 
 ##### Homepage: [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880085/Home.pdf)
-
 ##### About Section: [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879620/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879630/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879619/About.Team.pdf)
 ##### Browse Section: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883953/Browse.-.Archive.List.View.1.pdf) > [Browse Archive (Grid View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883955/Browse.-.Archive.Grid.View.1.pdf) > [Browse Archive File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883957/Browse.File.Attachment.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883958/Browse.-.Gallery.1.pdf)
 ##### Resource Page: [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879708/Resources.pdf)
 ##### Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880028/Account.new.pdf) | [Admin Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879622/Admin.Account.pdf)
 ##### Navigation Drop Down: [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879618/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879625/Browse.Drop.Down.pdf)
 ##### Overlays/Buttons: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879626/Calendar.pdf) | [Contact Form.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883217/Contact.Form.pdf) | [Edit Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879627/Edit.account.overlay.pdf) | [Login-&-Signup.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883218/Login-.-Signup.pdf) | [Team PFP Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879623/Artboard.3.pdf) | [Share File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883220/Share.File.pdf) | [Upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879632/Upload.overlay.pdf)
-##### Terms: [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883222/Terms.and.Conditions.pdf)
 
 ---x 
 ###### Old Account version (For documentation only): [Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879621/Account.pdf) 
@@ -80,41 +80,15 @@
 
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
 
-[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883145/About.Drop.Down.pdf)
-
-[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883146/About.Team.pdf)
-
-[About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883147/About.pdf)
-
-[Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883148/Account.new.pdf)
-
-[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883149/ADMIN.view.of.Account.new.1.pdf)
-
-[Artboard – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883150/Artboard.3.pdf)
-
-[Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883151/Browse.Drop.Down.pdf)
-
-[Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883152/Calendar.pdf)
-
-[Color Scheme.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883153/Color.Scheme.pdf)
-
-[Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883136/Edit.account.overlay.pdf)
-
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883137/Home.before.Log.In.pdf)
-
-[Language.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883138/Language.pdf)
-
-[Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883139/Log.out.overlay.pdf)
-
-[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883140/Project.Overview.pdf)
-
-[Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883141/Public.Contributions.Admin.view.pdf)
-
-[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883142/Resources.pdf)
-
-[Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883143/Upload.overlay.pdf)
-
-[Year slider.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883144/Year.slider.pdf)
-
-Link for XD prototype (Home, abouts, accounts, admin) https://xd.adobe.com/view/eafc904b-33a0-4f88-b027-b7da25ca628d-bfaf/?fullscreen
-
+# June 11, 2022 - Low-Fidelity Progress #4 (Most Recent Version)
+##### Homepage: [Home (Before Login).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883137/Home.before.Log.In.pdf)
+##### About Section: [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883147/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883140/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883146/About.Team.pdf)
+##### Browse Section: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883983/Browse.-.Archive.List.View.pdf) > [Browse Archive (Grid View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883985/Browse.-.Archive.Grid.View.pdf) > [Browse Archive File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883987/Browse.-.File.Attachment.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883990/Browse.-.Gallery.pdf)
+##### Resource Page: [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883142/Resources.pdf)
+##### Account Section: [Account (new).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883148/Account.new.pdf) | [ADMIN view to "Account (new)".pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883149/ADMIN.view.of.Account.new.1.pdf) | [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883141/Public.Contributions.Admin.view.pdf)
+##### Navigation Drop Down: [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883145/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883151/Browse.Drop.Down.pdf) | [Language Drop Down?.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883138/Language.pdf)
+##### Overlays/Buttons: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883152/Calendar.pdf) | [Contact Form.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883217/Contact.Form.pdf) | [Edit Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883136/Edit.account.overlay.pdf) | [Login-&-Signup.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883218/Login-.-Signup.pdf) | [Log out.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883139/Log.out.overlay.pdf) | [Share File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883220/Share.File.pdf) | [Team PFP Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883150/Artboard.3.pdf) | [Upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883143/Upload.overlay.pdf) | [Year slider.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883144/Year.slider.pdf)
+##### Terms: [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883222/Terms.and.Conditions.pdf)
+---x
+##### Design Version 2 Color Scheme [Color Scheme.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883153/Color.Scheme.pdf)
+#### Link to XD prototype (Home, About, Accounts, Admin) https://xd.adobe.com/view/eafc904b-33a0-4f88-b027-b7da25ca628d-bfaf/?fullscreen
