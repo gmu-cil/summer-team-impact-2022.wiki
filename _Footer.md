@@ -20,6 +20,7 @@
 ![Home](https://user-images.githubusercontent.com/70219450/172477495-8e9156fd-61e9-4d1e-8276-214e9b5c060e.png)
 
 # June 8, 2022 - Low-Fidelity Progress #1
+### Design Version 1
 ##### Homepage: [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862695/Home.pdf)
 ##### About Section: [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862697/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862701/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862696/About.Team.pdf)
 ##### Browse Section: [Browse Archive.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8862694/Browse.-.Search.Results.Archive.pdf) | [Browse - File (Sample).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863641/Browse.-.File.Sample.pdf)
