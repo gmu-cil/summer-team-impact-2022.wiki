@@ -80,6 +80,7 @@
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
 
 # June 11, 2022 [9:54AM] - Low-Fidelity Progress #4 (Most Recent Version)
+# LOW-FIDELITY FINAL
 ##### Homepage: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884085/Home.before.Log.In.pdf)
 
 #### 
@@ -99,8 +100,7 @@
 ##### Navigation Drop Down: [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884136/Browse.Drop.Down.pdf) | [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884137/About.Drop.Down.pdf)
 
 
-##### Extra Overlays/Buttons: 
-[Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884130/Calendar.pdf) | [Year slider.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883144/Year.slider.pdf) | [Contact Form.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883217/Contact.Form.pdf) | | [Login-&-Signup.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883218/Login-.-Signup.pdf) | [Log out.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883139/Log.out.overlay.pdf) | [Share File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883220/Share.File.pdf) | [Team PFP Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883150/Artboard.3.pdf) 
+##### Extra Overlays/Buttons: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884130/Calendar.pdf) | [Year slider.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883144/Year.slider.pdf) | [Contact Form.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883217/Contact.Form.pdf) | | [Login-&-Signup.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883218/Login-.-Signup.pdf) | [Log out.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883139/Log.out.overlay.pdf) | [Share File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883220/Share.File.pdf) | [Team PFP Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883150/Artboard.3.pdf) 
 
 ##### Terms: [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883222/Terms.and.Conditions.pdf)
 
@@ -108,3 +108,7 @@
 ##### Design Version 2 Color Scheme [Color Scheme.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883153/Color.Scheme.pdf)
 
 #### Link to XD prototype (Home, About movement, project overview, about team, resources, admin, public contributions) https://xd.adobe.com/view/8d6ee02b-fe1f-49a6-ae30-eab43cf70831-d83d/
+
+
+#June 13, 2022 : Refinements of fidelity designs
+## fix changes/bugs, next step high fidelity
