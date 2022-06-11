@@ -80,18 +80,15 @@
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
 
 # June 11, 2022 [9:54AM] - Low-Fidelity Progress #4 (Most Recent Version)
-# LOW-FIDELITY FINAL
+# LOW-FIDELITY FINAL - note, there will be refinements after this stage, including refinements over the next 2-4 weeks.
+
 ##### Homepage: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884085/Home.before.Log.In.pdf)
 
-#### 
 
 ##### About Section: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884105/About.pdf)  | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884103/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884104/About.Team.pdf)  | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884106/Resources.pdf) | Overlay example for team images: [Artboard – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884133/Artboard.3.pdf)
 
 
-
-
 ##### Browse Section: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883983/Browse.-.Archive.List.View.pdf) > [Browse Archive (Grid View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883985/Browse.-.Archive.Grid.View.pdf) > [Browse Archive File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883987/Browse.-.File.Attachment.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883990/Browse.-.Gallery.pdf)
-
 
 
 ##### Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884113/Account.new.pdf) | [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884114/ADMIN.view.of.Account.new.1.pdf)  | [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884112/Public.Contributions.Admin.view.pdf)  | [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884127/Edit.account.overlay.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884128/Log.out.overlay.pdf) | [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884129/Upload.overlay.pdf)
@@ -109,6 +106,6 @@
 
 #### Link to XD prototype (Home, About movement, project overview, about team, resources, admin, public contributions) https://xd.adobe.com/view/8d6ee02b-fe1f-49a6-ae30-eab43cf70831-d83d/
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------
 # June 13, 2022 : REFINEMENTS OF FIDELITY DESIGNS (NOT STARTED)
 ## fix changes/bugs, next step high fidelity
