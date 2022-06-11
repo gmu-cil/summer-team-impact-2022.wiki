@@ -28,7 +28,6 @@
 
 # June 9, 2022 - Low-Fidelity Progress #2
 ### Design Version 1
-(Note: Changes will be made today and tomorrow to these designs :)
 ##### Homepage: [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871124/Home.pdf)
 ##### About Section: [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871111/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871126/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871497/About.Team.pdf)
 ##### Browse Section: [Browse Archive, File Sample, Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8882756/LowFidelity_Browse_Design_V1.2.Browse.Archive.File.Gallery.pdf)
