@@ -80,14 +80,11 @@
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
 
 # June 11, 2022 [9:54AM] - Low-Fidelity Progress #4 (Most Recent Version)
-##### Homepage: 
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884085/Home.before.Log.In.pdf)
+##### Homepage: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884085/Home.before.Log.In.pdf)
 
 #### 
 
-##### About Section: 
-[About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884105/About.pdf)  | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884103/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884104/About.Team.pdf)  | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884106/Resources.pdf) | Overlay example for team images: 
-[Artboard – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884133/Artboard.3.pdf)
+##### About Section: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884105/About.pdf)  | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884103/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884104/About.Team.pdf)  | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884106/Resources.pdf) | Overlay example for team images: [Artboard – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884133/Artboard.3.pdf)
 
 
 
@@ -99,8 +96,7 @@
 ##### Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884113/Account.new.pdf) | [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884114/ADMIN.view.of.Account.new.1.pdf)  | [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884112/Public.Contributions.Admin.view.pdf)  | [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884127/Edit.account.overlay.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884128/Log.out.overlay.pdf) | [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884129/Upload.overlay.pdf)
 
 
-##### Navigation Drop Down: [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884136/Browse.Drop.Down.pdf) | 
-[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884137/About.Drop.Down.pdf)
+##### Navigation Drop Down: [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884136/Browse.Drop.Down.pdf) | [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884137/About.Drop.Down.pdf)
 
 
 ##### Extra Overlays/Buttons: 
