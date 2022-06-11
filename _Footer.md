@@ -120,4 +120,5 @@
 
 [Year slider.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883144/Year.slider.pdf)
 
+Link for XD prototype (Home, abouts, accounts, admin) https://xd.adobe.com/view/eafc904b-33a0-4f88-b027-b7da25ca628d-bfaf/?fullscreen
 
