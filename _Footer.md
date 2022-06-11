@@ -85,7 +85,7 @@
 
 
 # June 11, 2022 - Low-Fidelity Progress #4 (Most Recent Version)
-# LOW-FIDELITY FINAL - note, there will be refinements after this stage, including refinements over the next 2-4 weeks.
+# LOW-FIDELITY FINAL - note, there will be refinements after this stage, including refinements over the next 3-5 weeks.
 
 ##### Homepage: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884085/Home.before.Log.In.pdf)
 
