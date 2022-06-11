@@ -16,7 +16,7 @@
 
 # June 6, 2022 - Trial Period for Low-Fidelity Design
 ### Main Navigation test: [Untitled (1).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8854584/Untitled.1.pdf) | [Untitled (2).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8854790/Untitled.2.pdf)
-#### Homepage Design
+#### Homepage Design (Version 1)
 ![Home](https://user-images.githubusercontent.com/70219450/172477495-8e9156fd-61e9-4d1e-8276-214e9b5c060e.png)[Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8856449/Home.pdf)
 
 # June 8, 2022 - Low-Fidelity Progress #1
