@@ -78,6 +78,7 @@
 [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880872/Edit.account.overlay.pdf)
 
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # June 11, 2022 - Low-Fidelity Progress #4 (Most Recent Version)
 # LOW-FIDELITY FINAL - note, there will be refinements after this stage, including refinements over the next 2-4 weeks.
