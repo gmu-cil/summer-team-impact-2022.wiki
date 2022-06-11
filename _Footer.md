@@ -26,9 +26,8 @@
 ##### Overlays: [Log in Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863650/Log.in.Overlay.pdf) | [Create Account Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863660/CreateAnAccount.Overlay.pdf) | [Share Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863646/Share.Overlay.pdf) | [Contact Us Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8863661/Contact.Us.Overlay.pdf)
 
 # June 9, 2022 - Low-Fidelity Progress #2
-### Design Version 1  
-#### (Note: Changes will be made today and tomorrow to these designs :))
-
+### Design Version 1
+(Note: Changes will be made today and tomorrow to these designs :)
 ##### Homepage: [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871124/Home.pdf)
 ##### About Section: [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871111/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871126/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8871497/About.Team.pdf)
 ##### Browse Section: [Browse Archive, File Sample, Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8882756/LowFidelity_Browse_Design_V1.2.Browse.Archive.File.Gallery.pdf)
@@ -39,7 +38,7 @@
 ![About Drop Down](https://user-images.githubusercontent.com/70219450/172923094-0135f99e-35c5-4dd5-9266-9aa35047c049.jpg)
 
 # June 10, 2022 - Low-Fidelity Progress #3
-### Design Version 2 
+### Design Version 2
 ##### Homepage: [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880085/Home.pdf)
 ##### About Section: [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879620/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879630/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879619/About.Team.pdf)
 ##### Browse Section: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883953/Browse.-.Archive.List.View.1.pdf) > [Browse Archive (Grid View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883955/Browse.-.Archive.Grid.View.1.pdf) > [Browse Archive File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883957/Browse.File.Attachment.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883958/Browse.-.Gallery.1.pdf)
@@ -80,7 +79,7 @@
 
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173118489-33f38525-df2b-41a7-be0d-cd62c74e0897.png)
 
-# June 11, 2022 - Low-Fidelity Progress #4 (Most Recent Version)
+# June 11, 2022 [9:54AM] - Low-Fidelity Progress #4 (Most Recent Version)
 ##### Homepage: [Home (Before Login).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883137/Home.before.Log.In.pdf)
 ##### About Section: [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883147/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883140/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883146/About.Team.pdf)
 ##### Browse Section: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883983/Browse.-.Archive.List.View.pdf) > [Browse Archive (Grid View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883985/Browse.-.Archive.Grid.View.pdf) > [Browse Archive File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883987/Browse.-.File.Attachment.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883990/Browse.-.Gallery.pdf)
