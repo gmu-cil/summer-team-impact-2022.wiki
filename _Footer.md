@@ -115,5 +115,7 @@
 
 ##### Edit Password overlay : [Edit Password overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892152/Edit.Password.overlay.pdf)
 
+##### Edit password overlay WITH error message : [passwords need to match for edit password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892397/passwords.need.to.match.for.edit.password.pdf)
+
 
 
