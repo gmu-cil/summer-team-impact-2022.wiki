@@ -3,6 +3,9 @@
 
 # Documentation
 - Github Wiki: when you achieved particular tasks, maintain the documentation on Github Wiki.
+#### Research:
+Sites for information 
+https://factsanddetails.com/china/cat2/sub6/item1153.html (this site has info on the 100 flowers campaign/ period and the anti-rightists movement/ campaign
 
 # Meetings
 - Weekly meetings: Every Wednesday at 10:15 AM. 
