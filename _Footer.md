@@ -103,6 +103,7 @@
 ##### Design Version 2 Color Scheme [Color Scheme.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883153/Color.Scheme.pdf)
 
 #### Link to XD prototype (Home, About movement, project overview, about team, resources, admin, public contributions) https://xd.adobe.com/view/8d6ee02b-fe1f-49a6-ae30-eab43cf70831-d83d/
+#### Link to XD Prototype (Browse Archive > File, Browse Gallery, Login/Signup)
 -----------------------------------------------------------------------------------------------------------------------------------------
 # June 13, 2022 : REFINEMENTS OF FIDELITY DESIGNS
 ## fix changes/bugs, next step high fidelity
