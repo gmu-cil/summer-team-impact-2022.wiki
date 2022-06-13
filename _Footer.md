@@ -133,7 +133,6 @@ The error message on the "edit password overlay" will pop up on the same overlay
 [passwords need to match for edit password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892397/passwords.need.to.match.for.edit.password.pdf) 
 
 
-
 #### https://xd.adobe.com/view/03175e95-2936-48f2-8ae0-1da8141ba7e3-5644/?fullscreen
+![Artboard – 1](https://user-images.githubusercontent.com/70219450/173438168-3bcfd18c-4bdf-4139-9987-ed0b0ffb6c1a.png)
 
-#### https://xd.adobe.com/view/03175e95-2936-48f2-8ae0-1da8141ba7e3-5644/?fullscreen
