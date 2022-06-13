@@ -104,5 +104,16 @@
 
 #### Link to XD prototype (Home, About movement, project overview, about team, resources, admin, public contributions) https://xd.adobe.com/view/8d6ee02b-fe1f-49a6-ae30-eab43cf70831-d83d/
 -----------------------------------------------------------------------------------------------------------------------------------------
-# June 13, 2022 : REFINEMENTS OF FIDELITY DESIGNS (NOT STARTED)
+# June 13, 2022 : REFINEMENTS OF FIDELITY DESIGNS
 ## fix changes/bugs, next step high fidelity
+
+##### Upload Overlay : [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892149/Upload.overlay.pdf)
+
+##### Change Email overlay : [Change Email.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892150/Change.Email.pdf)
+
+##### Edit account overlay : [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892151/Edit.account.overlay.pdf)
+
+##### Edit Password overlay : [Edit Password overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892152/Edit.Password.overlay.pdf)
+
+
+
