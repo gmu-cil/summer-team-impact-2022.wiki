@@ -111,27 +111,33 @@
 ##### Upload Overlay : [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892149/Upload.overlay.pdf)
 
 ##### Change Email overlay 
-"Change email" overlay should pop up as an overlay in the center of the screen once clicking "change email" button on the "edit account overlay: [Change Email.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892150/Change.Email.pdf)
+"Change email" overlay should pop up as an overlay in the center of the screen once clicking "change email" button on the "edit account overlay: 
 ![Change Email](https://user-images.githubusercontent.com/70219450/173389802-365a57ff-bec7-4f5a-bd2f-3fe6b7f1b5ed.png)
+[Change Email.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892150/Change.Email.pdf)
+
 
 
 ##### Edit account overlay 
-"Edit account overlay" will pop up as an overlay when clicking the "Edit Account" button on the Account page: [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892151/Edit.account.overlay.pdf)
-![Edit account overlay](https://user-images.githubusercontent.com/70219450/173390084-b469e9af-445c-4686-8565-ba02cd879248.png)
+"Edit account overlay" will pop up as an overlay when clicking the "Edit Account" button on the Account page: 
+![Edit account overlay](https://user-images.githubusercontent.com/70219450/173395447-96f2196e-c03b-4d9a-97a9-656af724c063.png)
+[Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892628/Edit.account.overlay.pdf)
 
 
 
 ##### Edit Password overlay 
-"Edit password" overlay should pop up as an overlay in the center of the screen once clicking "edit password" button on the "edit account overlay: [Edit Password overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892152/Edit.Password.overlay.pdf)
+"Edit password" overlay should pop up as an overlay in the center of the screen once clicking "edit password" button on the "edit account overlay: 
 ![Edit Password overlay](https://user-images.githubusercontent.com/70219450/173390366-259b43d2-e89d-4df4-a75a-efdb30e9a03f.png)
+[Edit Password overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892152/Edit.Password.overlay.pdf)
+
 
 
 
 
 ##### Edit password overlay WITH error message
 
-The error message on the "edit password overlay" will pop up on the same overlay as the edit password overlay, this file/image just shows what it should look like.: [passwords need to match for edit password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892397/passwords.need.to.match.for.edit.password.pdf) 
-![passwords need to match for edit password](https://user-images.githubusercontent.com/70219450/173391075-8e8d38e3-b678-4fe7-b5b9-9c9b0c0c2ae5.png)
+The error message on the "edit password overlay" will pop up on the same overlay as the edit password overlay, this file/image just shows what it should look like.:
+![passwords need to match for edit password](https://user-images.githubusercontent.com/70219450/173391075-8e8d38e3-b678-4fe7-b5b9-9c9b0c0c2ae5.png) [passwords need to match for edit password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892397/passwords.need.to.match.for.edit.password.pdf) 
+
 
 
 #### https://xd.adobe.com/view/03175e95-2936-48f2-8ae0-1da8141ba7e3-5644/?fullscreen
