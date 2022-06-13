@@ -1,0 +1,22 @@
+Persons:
+* person_id: varchar(10)
+* first_name: varchar(100)
+* last_name: varchar(100)
+* full_name: varchar(100)
+* gender: varchar(10)
+* year_birth: varchar(10)
+* year_death: varchar(10)
+* birthplace: varchar(100)
+* nationality: varchar(100)
+* education: varchar(100)
+* title: varchar(100)
+* workplace: varchar(100)
+* reference: varchar(500)
+* description: varchar(500)
+
+Events:
+* event_id: varchar(10)
+* person_id: varchar(10)
+* start_year: varchar(10)
+* end_year: varchar(10)
+* event: varchar(500)
