@@ -106,6 +106,7 @@
 -----------------------------------------------------------------------------------------------------------------------------------------
 # June 13, 2022 : REFINEMENTS OF FIDELITY DESIGNS
 ## fix changes/bugs, next step high fidelity
+### Rule for overlays: the background behind an overlay should darken (the dark blue R:12 G:19 B:48, Opacity 50%- if possible). An overlay on top of another overlay: the bigger overlay, behind the one being used should be blurred. 
 
 ##### Upload Overlay : [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892149/Upload.overlay.pdf)
 
