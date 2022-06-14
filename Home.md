@@ -5,7 +5,8 @@
 - Github Wiki: when you achieved particular tasks, maintain the documentation on Github Wiki.
 #### Research:
 Sites for information 
-https://factsanddetails.com/china/cat2/sub6/item1153.html (this site has info on the 100 flowers campaign/ period and the anti-rightists movement/ campaign
+https://factsanddetails.com/china/cat2/sub6/item1153.html (this site has info on the 100 flowers campaign/ period and the anti-rightists movement/ campaign)
+https://www.newworldencyclopedia.org/entry/History_of_Chinese_art#Communist_art_.281950-1980s.29  (this site has information on chinese art and artists during Mao's reign, including during the anti-rightists movement)
 
 # Meetings
 - Weekly meetings: Every Wednesday at 10:15 AM. 
