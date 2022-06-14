@@ -146,7 +146,13 @@ The error message on the "edit password overlay" will pop up on the same overlay
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 ![About](https://user-images.githubusercontent.com/70219450/173600916-9163d9f5-319d-49f0-9227-f1c29bc6cd68.png)
-## ABOUT FUNCTIONALITY: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901282/About.pdf)
+## ABOUT FUNCTIONALITY About Movement page Functionality: 
+
+-clickable buttons: view resources & learn more about the research on this project.
+
+-Preferably have the ability to click on the image of the map that will be embedded, and it show up as an overlay in the center of the screen: 
+
+[About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901282/About.pdf)
 
 
 ![About Drop Down](https://user-images.githubusercontent.com/70219450/173600912-5a2780a3-958a-491a-9ed3-b88742c7bdfd.png)
