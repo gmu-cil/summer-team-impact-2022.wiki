@@ -302,11 +302,13 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## LOG OUT FUNCTIONALITY: [Logout.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901336/Logout.pdf)
 
+- This log out is a drop down option (in addition to using a "log out" button on the account page
+- by clicking this dropdown you an overlay will pop up allowing the user to chose if they wish to log out or not
 ![Logout](https://user-images.githubusercontent.com/70219450/173600903-2da277ac-368e-412b-9dd9-b162438ee5be.png)
 
 
 ## LOG OUT OVERLAY FUNCTIONALITY [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901340/Log.out.overlay.pdf)
-
+ 
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173600941-eb34c240-c46b-4679-b52a-6d3398a04826.png)
 
 
@@ -325,7 +327,7 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## PROJECT OVERVIEW FUNCTIONALITY Project Overview Page Functionality:
 
--The ability to click on the button "meet the team behind the research"
+- The ability to click on the button "meet the team behind the research"
 
 - graphs are to be generated based off of input in the database
 
@@ -337,13 +339,13 @@ Account page (for ADMIN user) :
 ## PUBLIC CONTRIBUTIONS FUNCTIONALITY: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901363/Public.Contributions.Admin.view.pdf)
 
 Public contributions page:
--This page will ONLY be seen by someone logged in with admin access
+- This page will ONLY be seen by someone logged in with admin access
 
--each case/ file in this page should be populated by contributions people outside of the team have tried to add to the database
+- each case/ file in this page should be populated by contributions people outside of the team have tried to add to the database
 
--Each case/file should have the feature to open & read the full text by clicking the arrow. 
+- Each case/file should have the feature to open & read the full text by clicking the arrow. 
 
--Each case/file should have the feature to be accepted into the database or rejected from the database. (check & X)
+- Each case/file should have the feature to be accepted into the database or rejected from the database. (check & X)
 
 ![Public Contributions (Admin view)](https://user-images.githubusercontent.com/70219450/173600905-4a070aec-1e34-4afb-9fec-171897c5621d.png)
 
@@ -354,8 +356,7 @@ Public contributions page:
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## RESOURCES FUNCTIONALITY: [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901367/Resources.pdf)
 
-
--Have hyperlinks of all resources that will be listed, the purpose of this is to educate the public and give them the ability to go to other sites that can potentially give them more information.
+- Have hyperlinks of all resources that will be listed, the purpose of this is to educate the public and give them the ability to go to other sites that can potentially give them more information.
 
 ![Resources](https://user-images.githubusercontent.com/70219450/173600906-fe6dbd61-d466-4b92-a6cb-a745c88fa9ec.png)
 
@@ -368,16 +369,25 @@ Public contributions page:
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## UPLOAD CONTENT PAGE FUNCTIONALITY: [upload content page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901370/upload.content.page.pdf)
 
--User can type name manually
--user can use drop down selection for occupation
--user can use drop down selection for occupation
--user can select alive or deceased
--user can select gender
--User can use drop down for calendar
--user can type in content for three separate contents ("add content")
--user can upload an image
--user can click "clear" button and it should clear all boxes that were filled out on the page
--user can click "submit" button and it should save all contents in boxes that were filled out, and this submission will go to the public contributions page for the admin to approve
+- User can type name manually
+
+- user can use drop down selection for occupation
+
+- user can use drop down selection for occupation
+
+- user can select alive or deceased
+
+- user can select gender
+
+- User can use drop down for calendar
+
+- user can type in content for three separate contents ("add content")
+
+- user can upload an image
+
+- user can click "clear" button and it should clear all boxes that were filled out on the page
+
+- user can click "submit" button and it should save all contents in boxes that were filled out, and this submission will go to the public contributions page for the admin to approve
 
 ![upload content page](https://user-images.githubusercontent.com/70219450/173600909-c71a1ee4-fd44-4f56-a758-2d32c08860e0.png)
 
