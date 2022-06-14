@@ -252,22 +252,30 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## EDIT ACCOUNT PAGE FUNCTIONALITY: [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901314/edit.account.page.pdf)
 
--User can type name manually
--user can use drop down selection for occupation
--user can use drop down selection for occupation
--user can select gender
--user can type content manually in text box ("add content")
--user can change email by filling out the section "change email"
--user will need to click "confirm new email" button to save the new changed email
--user can change password by filling out the section "change password"
--user will need to click "create new password" button to save the new changed password
+- User can type name manually
+
+- user can use drop down selection for occupation
+
+- user can use drop down selection for Chinese Ethic Group
+
+- user can select gender
+
+- user can type content manually in text box ("add content")
+
+- user can change email by filling out the section "change email"
+
+- user will need to click "confirm new email" button to save the new changed email
+
+- user can change password by filling out the section "change password"
+
+- user will need to click "create new password" button to save the new changed password
 
 ![edit account page](https://user-images.githubusercontent.com/70219450/173600936-53145bce-5b08-48d3-abd6-2b3c30fec4de.png)
 
 
 ## EDIT ACCOUNT PAGE  WRONG PASSWORD FUNCTIONALITY: [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
 
--if user clicks "create new password" button button the information does not match, red text will appear (view image)
+- If user clicks "create new password" button button the information does not match, red text will appear (view image)
 
 ![edit account page  wrong password](https://user-images.githubusercontent.com/70219450/173600935-6b2836ef-16d4-4d69-8392-4a3884e7eba9.png)
 
@@ -279,13 +287,13 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 ## HOME PAGE FUNCTIONALITY: Home page Functionality:
--Ability to search the archive.
+- Ability to search the archive.
 
--view individual cases that are featured- by clicking "read more" underneath a case, it will open the full file.
+-  view individual cases that are featured- by clicking "read more" underneath a case, it will open the full file.
 
--Ability to click the button at the bottom of the page to take the user to the "about movement" page.
+- Ability to click the button at the bottom of the page to take the user to the "about movement" page.
 
--Preferably have the ability to click on the image of the timeline that will be embedded, and it show up as an overlay in the center of the screen
+- Preferably have the ability to click on the image of the timeline that will be embedded, and it show up as an overlay in the center of the screen
 
 [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
 
@@ -345,7 +353,6 @@ Account page (for ADMIN user) :
 
 ## PUBLIC CONTRIBUTIONS FUNCTIONALITY: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901363/Public.Contributions.Admin.view.pdf)
 
-Public contributions page:
 - This page will ONLY be seen by someone logged in with admin access
 
 - each case/ file in this page should be populated by contributions people outside of the team have tried to add to the database
