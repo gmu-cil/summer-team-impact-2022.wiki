@@ -311,7 +311,8 @@ Account page (for ADMIN user) :
 # H 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-## HOME PAGE FUNCTIONALITY: Home page Functionality:
+## HOME PAGE FUNCTIONALITY: Home page Functionality:[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
+
 - Ability to search the archive.
 
 -  view individual cases that are featured- by clicking "read more" underneath a case, it will open the full file.
@@ -320,7 +321,6 @@ Account page (for ADMIN user) :
 
 - Preferably have the ability to click on the image of the timeline that will be embedded, and it show up as an overlay in the center of the screen
 
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
 
 ![Home (before Log In)](https://user-images.githubusercontent.com/70219450/173600937-2b65a2b7-791a-4311-b74f-25be32847364.png)
 
@@ -369,13 +369,12 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 # P
 -----------------------------------------------------------------------------------------------------------------------------------------
-## PROJECT OVERVIEW FUNCTIONALITY Project Overview Page Functionality:
+## PROJECT OVERVIEW FUNCTIONALITY Project Overview Page Functionality:[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901357/Project.Overview.pdf)
+
 
 - The ability to click on the button "meet the team behind the research"
 
 - graphs are to be generated based off of input in the database
-
-[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901357/Project.Overview.pdf)
 
 ![Project Overview](https://user-images.githubusercontent.com/70219450/173600904-19b682c6-42fb-4df5-8823-7b4cce7ab449.png)
 
