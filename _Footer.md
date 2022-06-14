@@ -212,7 +212,12 @@ The error message on the "edit password overlay" will pop up on the same overlay
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 ![Home (before Log In)](https://user-images.githubusercontent.com/70219450/173600937-2b65a2b7-791a-4311-b74f-25be32847364.png)
-## HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
+## HOME PAGE FUNCTIONALITY: Home page Functionality:
+-Ability to search the archive.
+-view individual cases that are featured- by clicking "read more" underneath a case, it will open the full file.
+- Ability to click the button at the bottom of the page to take the user to the "about movement" page.
+-Preferably have the ability to click on the image of the timeline that will be embedded, and it show up as an overlay in the center of the screen
+[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
 
 # I
 -----------------------------------------------------------------------------------------------------------------------------------------
