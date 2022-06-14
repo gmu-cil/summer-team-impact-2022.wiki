@@ -14,6 +14,8 @@
 ![Phan_K_Wireframe-progress3](https://user-images.githubusercontent.com/69997420/171962578-1f798bdf-4d4c-4b29-87b5-373b42fbd126.PNG)
 ##### Wireframe Design #2 (Kristie): https://www.figma.com/file/K2huZPU3nkrCD4lvnhsE8A/Phan_K_SummerImpactProject_Wireframes-1?node-id=0%3A1
 
+-----------------------------------------------------------------------------------------------------------------------------------------
+
 # June 6, 2022 - Trial Period for Low-Fidelity Design
 ### Main Navigation test: [Untitled (1).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8854584/Untitled.1.pdf) | [Untitled (2).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8854790/Untitled.2.pdf)
 #### Homepage Design (Version 1) | [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8856449/Home.pdf)
@@ -73,24 +75,21 @@
 # LOW-FIDELITY FINAL - note, there will be refinements after this stage, including refinements over the next 4-5 weeks.
 
 ##### Homepage: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884085/Home.before.Log.In.pdf)
-
 ##### About Section: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884105/About.pdf)  | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884103/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884104/About.Team.pdf)  | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884106/Resources.pdf) | [Team Profile Pic Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883150/Artboard.3.pdf) 
-
 ##### Browse Section: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884254/Browse.-.Archive.List.View.pdf)  > [Browse Archive (Grid View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884255/Browse.-.Archive.Grid.View.pdf) > [Browse File & Attachment.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884261/Browse.File.Attachment.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884262/Browse.-.Gallery.pdf)
-
 ##### Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884113/Account.new.pdf) | [ADMIN view of Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884114/ADMIN.view.of.Account.new.1.pdf) | [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884112/Public.Contributions.Admin.view.pdf)  | [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884127/Edit.account.overlay.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884128/Log.out.overlay.pdf) | [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884129/Upload.overlay.pdf)
-
 ##### Navigation Drop Down: [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884137/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884136/Browse.Drop.Down.pdf)
-
 ##### Extra Overlays/Buttons: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884130/Calendar.pdf) | [Contact Form.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883217/Contact.Form.pdf) | [Login-&-Signup.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883218/Login-.-Signup.pdf) | [Share File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883220/Share.File.pdf) | [Year slider.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883144/Year.slider.pdf)
 ##### Terms: [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883222/Terms.and.Conditions.pdf)
 ---x
 ##### Design Version 2 Color Scheme [Color Scheme.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883153/Color.Scheme.pdf)
 
-#### Link to XD prototype (Home, About movement, project overview, about team, resources, admin, public contributions) https://xd.adobe.com/view/8d6ee02b-fe1f-49a6-ae30-eab43cf70831-d83d/
+#### Link to XD Prototype (Home, About Movement, Project Overview, About Team, Resources, Admin, Public Contributions): https://xd.adobe.com/view/8d6ee02b-fe1f-49a6-ae30-eab43cf70831-d83d/
 #### Link to XD Prototype (Browse Archive > File, Browse Gallery, Login/Signup): https://xd.adobe.com/view/289de905-9bc1-47ec-ab80-29850e031b45-7dce/
+
 -----------------------------------------------------------------------------------------------------------------------------------------
-# June 13, 2022 : REFINEMENTS OF FIDELITY DESIGNS
+
+# June 13, 2022: REFINEMENTS OF FIDELITY DESIGNS
 ## fix changes/bugs, next step high fidelity
 ### Rule for overlays: the background behind an overlay should darken (the dark blue R:12 G:19 B:48, Opacity 50%- if possible). An overlay on top of another overlay: the bigger overlay, behind the one being used should be blurred. 
 
@@ -100,10 +99,7 @@
 "Change email" overlay should pop up as an overlay in the center of the screen once clicking "change email" button on the "edit account overlay: 
 ![Change Email](https://user-images.githubusercontent.com/70219450/173389802-365a57ff-bec7-4f5a-bd2f-3fe6b7f1b5ed.png)
 
-
 [Change Email.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892150/Change.Email.pdf)
-
-
 
 ##### Edit account overlay 
 "Edit account overlay" will pop up as an overlay when clicking the "Edit Account" button on the Account page: 
@@ -118,12 +114,7 @@
 "Edit password" overlay should pop up as an overlay in the center of the screen once clicking "edit password" button on the "edit account overlay: 
 ![Edit Password overlay](https://user-images.githubusercontent.com/70219450/173390366-259b43d2-e89d-4df4-a75a-efdb30e9a03f.png)
 
-
 [Edit Password overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892152/Edit.Password.overlay.pdf)
-
-
-
-
 
 ##### Edit password overlay WITH error message
 
@@ -146,7 +137,7 @@ The error message on the "edit password overlay" will pop up on the same overlay
 # Functionality Index
 # Functionality Index
 
-## June 14,2022
+# June 14,2022
 
 # A 
 -----------------------------------------------------------------------------------------------------------------------------------------
@@ -160,35 +151,31 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 ![About](https://user-images.githubusercontent.com/70219450/173600916-9163d9f5-319d-49f0-9227-f1c29bc6cd68.png)
 
-
 ## ABOUT DROP DOWN FUNCTIONALITY : [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901285/About.Drop.Down.pdf)
 
-- Ability for user to click the text and have it transfer them to the correct page
+- Ability for users to click the text and have it transfer them to the correct page
 
-- Text should be successfully linked to correct page
+- Text should be successfully linked to the correct page
 
 - About Drop Down is located under the "About" text in the Nav
 
 ![About Drop Down](https://user-images.githubusercontent.com/70219450/173600912-5a2780a3-958a-491a-9ed3-b88742c7bdfd.png)
 
 
-
 ## ABOUT TEAM FUNCTIONALITY Meet the team page functionality : [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901288/About.Team.pdf)
 
-- The ability to hover over an image/ placeholder image of a team member and it display the name and info as an overlay.
-(example is shown on Joel's picture and the overlay is shown below)
-
+- The ability to hover over an image/ placeholder image of a team member and it displays the name and info as an overlay.
+(an example is shown on Joel's picture and the overlay is shown below)
  
 ![About Team](https://user-images.githubusercontent.com/70219450/173600914-44314083-cc6c-45e9-9a8e-6960d4e10777.png)
 
 
-
 ## ACCOUNT NEW FUNCTIONALITY : [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901295/Account.new.pdf)
-Account page (for normal user)
+Account page (for normal users)
 
-- This page should have 3 workable buttons: "edit account", "upload", and "log out" that are linked to their overlays
+- This page should have 3 workable buttons: "edit account", "upload", and "log out" that is linked to their overlays
 
-- If the user has a contribution already, or more than one, it should be listed on this page , and should be clickable to open as a "file page"
+- If the user has a contribution already, or more than one, it should be listed on this page and should be clickable to open as a "file page"
 
 ![Account new](https://user-images.githubusercontent.com/70219450/173600920-2c60a2fb-bc3d-48c8-8ee4-f688720c244c.png)
 
@@ -196,9 +183,9 @@ Account page (for normal user)
 
 
 ## ACCOUNT NEW WITH NO CONTRIBUTIONS FUNCTIONALITY : [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901297/Account.new.with.no.contributions.pdf)
-Account page (for normal user) but no contributions!:
+Account page (for normal users) but no contributions!:
 
-- This page should have 3 workable buttons: "edit account", "upload", and "log out" that are linked to their overlays
+- This page should have 3 workable buttons: "edit account", "upload", and "log out" that is linked to their overlays
 
 - If the user does not have any contributions, this is what the page should look like
 
@@ -220,9 +207,9 @@ Account page (for ADMIN user) :
 
 ## ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY : [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901301/ADMIN.view.of.Account.new.No.contributions.pdf)
 
-- This page should have 4 workable buttons : "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
+- This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" all are linked to their overlays except "view public contributions", which is a page.
 
-- If the If the admin user does not have any contributions, this is what the page should look like
+- If the admin user does not have any contributions, this is what the page should look like
 
 ![ADMIN view of Account new No contributions](https://user-images.githubusercontent.com/70219450/173600924-54bc333b-15db-4aa8-a86e-af663f72d1d5.png)
 
@@ -242,13 +229,21 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## BROWSE DROP DOWN FUNCTIONALITY : [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901307/Browse.Drop.Down.pdf)
 
-- Ability for user to click the text and have it transfer them to the correct page
+- Ability for users to click the text and have it transfer them to the correct page
 
-- Text should be successfully linked to correct page
+- Text should be successfully linked to the correct page
 
 - Browse Drop Down is located under the "Browse" text in the Nav
 
 ![Browse Drop Down](https://user-images.githubusercontent.com/70219450/173600929-e367b030-f79d-4dd2-9677-f98a51aa0c41.png)
+
+## BROWSE ARCHIVE FUNCTIONALITY: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8902863/Browse.Archive.List.View.pdf)
+
+- Search bar is included to help users search up victim names
+
+- Users can use the filter function to help narrow down search results and find specific groups of people
+
+- 
 
 
 # C 
@@ -279,26 +274,26 @@ Account page (for ADMIN user) :
 
 - user can use drop down selection for occupation
 
-- user can use drop down selection for Chinese Ethic Group
+- user can use drop down selection for the Chinese Ethnic Group
 
 - user can select gender
 
-- user can type content manually in text box ("add content")
+- user can type content manually in the text box ("add content")
 
 - user can change email by filling out the section "change email"
 
-- user will need to click "confirm new email" button to save the new changed email
+- user will need to click the "confirm new email" button to save the new changed email
 
-- user can change password by filling out the section "change password"
+- user can change their password by filling out the section "change password"
 
-- user will need to click "create new password" button to save the new changed password
+- user will need to click the "create new password" button to save the newly changed password
 
 ![edit account page](https://user-images.githubusercontent.com/70219450/173600936-53145bce-5b08-48d3-abd6-2b3c30fec4de.png)
 
 
 ## EDIT ACCOUNT PAGE WRONG PASSWORD FUNCTIONALITY : [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
 
-- If user clicks "create new password" button button the information does not match, red text will appear (view image)
+- If the user clicks "create new password" button and the information does not match, red text will appear (view image)
 
 ![edit account page  wrong password](https://user-images.githubusercontent.com/70219450/173600935-6b2836ef-16d4-4d69-8392-4a3884e7eba9.png)
 
@@ -333,9 +328,9 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## LOG OUT FUNCTIONALITY : [Logout.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901336/Logout.pdf)
 
-- This log out is a drop down option (in addition to using a "log out" button on the account page
+- This log-out is a drop down option (in addition to using a "log out" button on the account page
 
-- by clicking this dropdown you an overlay will pop up allowing the user to chose if they wish to log out or not
+- by clicking this dropdown, an overlay will pop up allowing the user to choose if they wish to log out or not
 
 ![Logout](https://user-images.githubusercontent.com/70219450/173600903-2da277ac-368e-412b-9dd9-b162438ee5be.png)
 
@@ -372,7 +367,7 @@ Account page (for ADMIN user) :
 
 - The ability to click on the button "meet the team behind the research"
 
-- graphs are to be generated based off of input in the database
+- graphs are to be generated based on input in the database
 
 ![Project Overview](https://user-images.githubusercontent.com/70219450/173600904-19b682c6-42fb-4df5-8823-7b4cce7ab449.png)
 
@@ -381,7 +376,7 @@ Account page (for ADMIN user) :
 
 - This page will ONLY be seen by someone logged in with admin access
 
-- each case/ file in this page should be populated by contributions people outside of the team have tried to add to the database
+- each case/file on this page should be populated by contributions people outside of the team have tried to add to the database
 
 - Each case/file should have the feature to open & read the full text by clicking the arrow. 
 
@@ -396,7 +391,7 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## RESOURCES FUNCTIONALITY : [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901367/Resources.pdf)
 
-- Have hyperlinks of all resources that will be listed, the purpose of this is to educate the public and give them the ability to go to other sites that can potentially give them more information.
+- Have hyperlinks to all resources that will be listed, the purpose of this is to educate the public and give them the ability to go to other sites that can potentially give them more information.
 
 ![Resources](https://user-images.githubusercontent.com/70219450/173600906-fe6dbd61-d466-4b92-a6cb-a745c88fa9ec.png)
 
@@ -425,9 +420,9 @@ Account page (for ADMIN user) :
 
 - user can upload an image
 
-- user can click "clear" button and it should clear all boxes that were filled out on the page
+- user can click the "clear" button and it should clear all boxes that were filled out on the page
 
-- user can click "submit" button and it should save all contents in boxes that were filled out, and this submission will go to the public contributions page for the admin to approve
+- user can click the "submit" button and it should save all contents in boxes that were filled out, and this submission will go to the public contributions page for the admin to approve
 
 ![upload content page](https://user-images.githubusercontent.com/70219450/173600909-c71a1ee4-fd44-4f56-a758-2d32c08860e0.png)
 
