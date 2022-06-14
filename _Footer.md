@@ -202,10 +202,6 @@ The error message on the "edit password overlay" will pop up on the same overlay
 ## EDIT ACCOUNT PAGE FUNCTIONALITY: [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901314/edit.account.page.pdf)
 
 
-![edit account page – 1](https://user-images.githubusercontent.com/70219450/173600932-85ef4bc7-ba48-4a17-af67-9aa56e105364.png)
-## FUNCTIONALITY: what is this?
-
-
 ![edit account page  wrong password](https://user-images.githubusercontent.com/70219450/173600935-6b2836ef-16d4-4d69-8392-4a3884e7eba9.png)
 ## EDIT ACCOUNT PAGE  WRONG PASSWORD FUNCTIONALITY: [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
 # F
