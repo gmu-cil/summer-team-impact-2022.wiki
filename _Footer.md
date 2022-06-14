@@ -234,12 +234,27 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## BROWSE DROP DOWN FUNCTIONALITY: [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901307/Browse.Drop.Down.pdf)
 
+- Ability for user to click the text and have it transfer them to the correct page
+
+- Text should be successfully linked to correct page
+
+- Browse Drop Down is located under the "Browse" text in the Nav
+
 ![Browse Drop Down](https://user-images.githubusercontent.com/70219450/173600929-e367b030-f79d-4dd2-9677-f98a51aa0c41.png)
 
 
 # C 
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## CALENDAR FUNCTIONALITY: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901308/Calendar.pdf)
+
+- Calendar will appear as a dropdown
+
+- When a user hovers over a number on the calendar, the number should become highlighted with a colored circle and the text should change to white
+
+- Calendar is used when a user clicks on the year selection in "upload content"
+
+- Calendar is used in the search filter on "browse archive"
+
 
 ![Calendar](https://user-images.githubusercontent.com/70219450/173600931-9eed6325-eb03-4852-baaf-deb936e3f43f.png)
 
