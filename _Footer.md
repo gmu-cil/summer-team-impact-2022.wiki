@@ -312,6 +312,9 @@ The error message on the "edit password overlay" will pop up on the same overlay
 # R
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## RESOURCES FUNCTIONALITY: [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901367/Resources.pdf)
+Resources page functionality:
+
+-Have hyperlinks of all resources that will be listed, the purpose of this is to educate the public and give them the ability to go to other sites that can potentially give them more information.
 
 ![Resources](https://user-images.githubusercontent.com/70219450/173600906-fe6dbd61-d466-4b92-a6cb-a745c88fa9ec.png)
 
