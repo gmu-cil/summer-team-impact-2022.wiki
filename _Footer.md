@@ -153,9 +153,9 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 ## ABOUT FUNCTIONALITY About Movement page Functionality: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901282/About.pdf)
 
--clickable buttons: view resources & learn more about the research on this project.
+- clickable buttons: view resources & learn more about the research on this project.
 
--Preferably have the ability to click on the image of the map that will be embedded, and it show up as an overlay in the center of the screen: 
+- Preferably have the ability to click on the image of the map that will be embedded, and it show up as an overlay in the center of the screen: 
 
 
 ![About](https://user-images.githubusercontent.com/70219450/173600916-9163d9f5-319d-49f0-9227-f1c29bc6cd68.png)
@@ -198,9 +198,9 @@ Account page (for normal user):
 ## ACCOUNT NEW WITH NO CONTRIBUTIONS FUNCTIONALITY [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901297/Account.new.with.no.contributions.pdf)
 Account page (for normal user) but no contributions!:
 
--This page should have 3 workable buttons: "edit account", "upload", and "log out" that are linked to their overlays
+- This page should have 3 workable buttons: "edit account", "upload", and "log out" that are linked to their overlays
 
--If the user does not have any contributions, this is what the page should look like
+- If the user does not have any contributions, this is what the page should look like
 
 ![Account new with no contributions](https://user-images.githubusercontent.com/70219450/173600919-829e3d47-f4ad-45cd-9c1c-83090b2fb746.png)
 
@@ -209,9 +209,9 @@ Account page (for normal user) but no contributions!:
 ## ADMIN VIEW OF ACCOUNT NEW FUNCTIONALITY:[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901299/ADMIN.view.of.Account.new.1.pdf)
 Account page (for ADMIN user) :
 
--This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
+- This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
 
--If the user has contributions this is what the page should look like and they should be clickable to open as a "file page"
+- If the user has contributions this is what the page should look like and they should be clickable to open as a "file page"
 
 ![ADMIN view of Account new – 1](https://user-images.githubusercontent.com/70219450/173600923-162c6025-11c7-41ce-aa80-58374591e142.png)
 
