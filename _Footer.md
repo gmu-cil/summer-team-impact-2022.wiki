@@ -304,6 +304,15 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 ## PUBLIC CONTRIBUTIONS FUNCTIONALITY: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901363/Public.Contributions.Admin.view.pdf)
 
+Public contributions page:
+-This page will ONLY be seen by someone logged in with admin access
+
+-each case/ file in this page should be populated by contributions people outside of the team have tried to add to the database
+
+-Each case/file should have the feature to open & read the full text by clicking the arrow. 
+
+-Each case/file should have the feature to be accepted into the database or rejected from the database. (check & X)
+
 ![Public Contributions (Admin view)](https://user-images.githubusercontent.com/70219450/173600905-4a070aec-1e34-4afb-9fec-171897c5621d.png)
 
 # Q
