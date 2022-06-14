@@ -252,10 +252,22 @@ Account page (for ADMIN user) :
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## EDIT ACCOUNT PAGE FUNCTIONALITY: [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901314/edit.account.page.pdf)
 
+-User can type name manually
+-user can use drop down selection for occupation
+-user can use drop down selection for occupation
+-user can select gender
+-user can type content manually in text box ("add content")
+-user can change email by filling out the section "change email"
+-user will need to click "confirm new email" button to save the new changed email
+-user can change password by filling out the section "change password"
+-user will need to click "create new password" button to save the new changed password
+
 ![edit account page](https://user-images.githubusercontent.com/70219450/173600936-53145bce-5b08-48d3-abd6-2b3c30fec4de.png)
 
 
 ## EDIT ACCOUNT PAGE  WRONG PASSWORD FUNCTIONALITY: [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
+
+-if user clicks "create new password" button button the information does not match, red text will appear (view image)
 
 ![edit account page  wrong password](https://user-images.githubusercontent.com/70219450/173600935-6b2836ef-16d4-4d69-8392-4a3884e7eba9.png)
 
@@ -341,7 +353,7 @@ Public contributions page:
 # R
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## RESOURCES FUNCTIONALITY: [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901367/Resources.pdf)
-Resources page functionality:
+
 
 -Have hyperlinks of all resources that will be listed, the purpose of this is to educate the public and give them the ability to go to other sites that can potentially give them more information.
 
@@ -355,6 +367,17 @@ Resources page functionality:
 # U
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## UPLOAD CONTENT PAGE FUNCTIONALITY: [upload content page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901370/upload.content.page.pdf)
+
+-User can type name manually
+-user can use drop down selection for occupation
+-user can use drop down selection for occupation
+-user can select alive or deceased
+-user can select gender
+-User can use drop down for calendar
+-user can type in content for three separate contents ("add content")
+-user can upload an image
+-user can click "clear" button and it should clear all boxes that were filled out on the page
+-user can click "submit" button and it should save all contents in boxes that were filled out, and this submission will go to the public contributions page for the admin to approve
 
 ![upload content page](https://user-images.githubusercontent.com/70219450/173600909-c71a1ee4-fd44-4f56-a758-2d32c08860e0.png)
 
