@@ -208,8 +208,8 @@ ABCDEFGHIJKLMNOPQRSTUV
 ![upload content page](https://user-images.githubusercontent.com/70219450/173600909-c71a1ee4-fd44-4f56-a758-2d32c08860e0.png)
 ## FUNCTIONALITY:
 
-![Year slider](https://user-images.githubusercontent.com/70219450/173600910-c2555839-f83f-4771-97aa-af74ae609d7b.png)
+<img src="![Year slider](https://user-images.githubusercontent.com/70219450/173600910-c2555839-f83f-4771-97aa-af74ae609d7b.png)" width= "48">
 ## FUNCTIONALITY:
 
-
+<img src="https://github.com/favicon.ico" width="48">
 
