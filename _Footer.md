@@ -179,6 +179,11 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 
 ## ACCOUNT NEW FUNCTIONALITY: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901295/Account.new.pdf)
+Account page (for normal user):
+
+-This page should have 3 workable buttons: "edit account", "upload", and "log out" that are linked to their overlays
+
+-If the user has a contribution already, or more than one, it should be listed on this page , and should be clickable to open as a "file page"
 
 ![Account new](https://user-images.githubusercontent.com/70219450/173600920-2c60a2fb-bc3d-48c8-8ee4-f688720c244c.png)
 
@@ -186,12 +191,22 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 
 ## ACCOUNT NEW WITH NO CONTRIBUTIONS FUNCTIONALITY [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901297/Account.new.with.no.contributions.pdf)
+Account page (for normal user) but no contributions!:
+
+-This page should have 3 workable buttons: "edit account", "upload", and "log out" that are linked to their overlays
+
+-If the user does not have any contributions, this is what the page should look like
 
 ![Account new with no contributions](https://user-images.githubusercontent.com/70219450/173600919-829e3d47-f4ad-45cd-9c1c-83090b2fb746.png)
 
 
 
 ## ADMIN VIEW OF ACCOUNT NEW FUNCTIONALITY:[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901299/ADMIN.view.of.Account.new.1.pdf)
+Account page (for ADMIN user) :
+
+-This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
+
+-If the user has contributions this is what the page should look like and they should be clickable to open as a "file page"
 
 ![ADMIN view of Account new – 1](https://user-images.githubusercontent.com/70219450/173600923-162c6025-11c7-41ce-aa80-58374591e142.png)
 
@@ -199,6 +214,11 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 
 ## ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY:[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901301/ADMIN.view.of.Account.new.No.contributions.pdf)
+Account page (for ADMIN user) :
+
+-This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
+
+-If the If the admin user does not have any contributions, this is what the page should look like
 
 ![ADMIN view of Account new No contributions](https://user-images.githubusercontent.com/70219450/173600924-54bc333b-15db-4aa8-a86e-af663f72d1d5.png)
 
