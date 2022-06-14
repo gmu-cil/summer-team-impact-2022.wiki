@@ -145,7 +145,6 @@ The error message on the "edit password overlay" will pop up on the same overlay
 # A 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-![About](https://user-images.githubusercontent.com/70219450/173600916-9163d9f5-319d-49f0-9227-f1c29bc6cd68.png)
 ## ABOUT FUNCTIONALITY About Movement page Functionality: 
 
 -clickable buttons: view resources & learn more about the research on this project.
@@ -154,53 +153,70 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901282/About.pdf)
 
+![About](https://user-images.githubusercontent.com/70219450/173600916-9163d9f5-319d-49f0-9227-f1c29bc6cd68.png)
 
-![About Drop Down](https://user-images.githubusercontent.com/70219450/173600912-5a2780a3-958a-491a-9ed3-b88742c7bdfd.png)
+
 ## ABOUT DROP DOWN FUNCTIONALITY: [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901285/About.Drop.Down.pdf)
 
+![About Drop Down](https://user-images.githubusercontent.com/70219450/173600912-5a2780a3-958a-491a-9ed3-b88742c7bdfd.png)
 
-![About Team](https://user-images.githubusercontent.com/70219450/173600914-44314083-cc6c-45e9-9a8e-6960d4e10777.png)
+
+
 ## ABOUT TEAM FUNCTIONALITY Meet the team page functionality:
 
 -The ability to hover over an image/ placeholder image of a team member and it display the name and info as an overlay.
 (example is shown on Joel's picture and the overlay is shown below)
  [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901288/About.Team.pdf)
 
+![About Team](https://user-images.githubusercontent.com/70219450/173600914-44314083-cc6c-45e9-9a8e-6960d4e10777.png)
 
-![Account new](https://user-images.githubusercontent.com/70219450/173600920-2c60a2fb-bc3d-48c8-8ee4-f688720c244c.png)
+
+
 ## ACCOUNT NEW FUNCTIONALITY: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901295/Account.new.pdf)
 
+![Account new](https://user-images.githubusercontent.com/70219450/173600920-2c60a2fb-bc3d-48c8-8ee4-f688720c244c.png)
 
 
-![Account new with no contributions](https://user-images.githubusercontent.com/70219450/173600919-829e3d47-f4ad-45cd-9c1c-83090b2fb746.png)
+
+
 ## ACCOUNT NEW WITH NO CONTRIBUTIONS FUNCTIONALITY [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901297/Account.new.with.no.contributions.pdf)
 
+![Account new with no contributions](https://user-images.githubusercontent.com/70219450/173600919-829e3d47-f4ad-45cd-9c1c-83090b2fb746.png)
 
 
-![ADMIN view of Account new – 1](https://user-images.githubusercontent.com/70219450/173600923-162c6025-11c7-41ce-aa80-58374591e142.png)
+
 ## ADMIN VIEW OF ACCOUNT NEW FUNCTIONALITY:[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901299/ADMIN.view.of.Account.new.1.pdf)
 
+![ADMIN view of Account new – 1](https://user-images.githubusercontent.com/70219450/173600923-162c6025-11c7-41ce-aa80-58374591e142.png)
 
 
-![ADMIN view of Account new No contributions](https://user-images.githubusercontent.com/70219450/173600924-54bc333b-15db-4aa8-a86e-af663f72d1d5.png)
+
+
 ## ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY:[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901301/ADMIN.view.of.Account.new.No.contributions.pdf)
 
+![ADMIN view of Account new No contributions](https://user-images.githubusercontent.com/70219450/173600924-54bc333b-15db-4aa8-a86e-af663f72d1d5.png)
 
+
+
+## ART BOARD 6 FUNCTIONALITY: [Artboard – 6.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901304/Artboard.6.pdf)
 
 ![Artboard – 6](https://user-images.githubusercontent.com/70219450/173600927-791d1ca3-bce4-44e1-afec-dc8f6fd17a28.png)
-## ART BOARD 6 FUNCTIONALITY: [Artboard – 6.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901304/Artboard.6.pdf)
+
 
 
 # B 
 -----------------------------------------------------------------------------------------------------------------------------------------
-![Browse Drop Down](https://user-images.githubusercontent.com/70219450/173600929-e367b030-f79d-4dd2-9677-f98a51aa0c41.png)
 ## BROWSE DROP DOWN FUNCTIONALITY: [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901307/Browse.Drop.Down.pdf)
+
+![Browse Drop Down](https://user-images.githubusercontent.com/70219450/173600929-e367b030-f79d-4dd2-9677-f98a51aa0c41.png)
 
 
 # C 
 -----------------------------------------------------------------------------------------------------------------------------------------
-![Calendar](https://user-images.githubusercontent.com/70219450/173600931-9eed6325-eb03-4852-baaf-deb936e3f43f.png)
 ## CALENDAR FUNCTIONALITY: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901308/Calendar.pdf)
+
+![Calendar](https://user-images.githubusercontent.com/70219450/173600931-9eed6325-eb03-4852-baaf-deb936e3f43f.png)
+
 
 
 # D
@@ -208,12 +224,15 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 # E 
 -----------------------------------------------------------------------------------------------------------------------------------------
-![edit account page](https://user-images.githubusercontent.com/70219450/173600936-53145bce-5b08-48d3-abd6-2b3c30fec4de.png)
 ## EDIT ACCOUNT PAGE FUNCTIONALITY: [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901314/edit.account.page.pdf)
 
+![edit account page](https://user-images.githubusercontent.com/70219450/173600936-53145bce-5b08-48d3-abd6-2b3c30fec4de.png)
+
+
+## EDIT ACCOUNT PAGE  WRONG PASSWORD FUNCTIONALITY: [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
 
 ![edit account page  wrong password](https://user-images.githubusercontent.com/70219450/173600935-6b2836ef-16d4-4d69-8392-4a3884e7eba9.png)
-## EDIT ACCOUNT PAGE  WRONG PASSWORD FUNCTIONALITY: [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
+
 # F
 -----------------------------------------------------------------------------------------------------------------------------------------
 # G
@@ -221,7 +240,6 @@ The error message on the "edit password overlay" will pop up on the same overlay
 # H 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-![Home (before Log In)](https://user-images.githubusercontent.com/70219450/173600937-2b65a2b7-791a-4311-b74f-25be32847364.png)
 ## HOME PAGE FUNCTIONALITY: Home page Functionality:
 -Ability to search the archive.
 
@@ -233,6 +251,8 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
 
+![Home (before Log In)](https://user-images.githubusercontent.com/70219450/173600937-2b65a2b7-791a-4311-b74f-25be32847364.png)
+
 
 # I
 -----------------------------------------------------------------------------------------------------------------------------------------
@@ -242,17 +262,20 @@ The error message on the "edit password overlay" will pop up on the same overlay
 -----------------------------------------------------------------------------------------------------------------------------------------
 # L
 -----------------------------------------------------------------------------------------------------------------------------------------
-![Logout](https://user-images.githubusercontent.com/70219450/173600903-2da277ac-368e-412b-9dd9-b162438ee5be.png)
 ## LOG OUT FUNCTIONALITY: [Logout.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901336/Logout.pdf)
 
+![Logout](https://user-images.githubusercontent.com/70219450/173600903-2da277ac-368e-412b-9dd9-b162438ee5be.png)
 
-![Log out overlay](https://user-images.githubusercontent.com/70219450/173600941-eb34c240-c46b-4679-b52a-6d3398a04826.png)
+
 ## LOG OUT OVERLAY FUNCTIONALITY [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901340/Log.out.overlay.pdf)
 
+![Log out overlay](https://user-images.githubusercontent.com/70219450/173600941-eb34c240-c46b-4679-b52a-6d3398a04826.png)
 
 
-![Log out with visual background](https://user-images.githubusercontent.com/70219450/173600901-782129ad-7b15-4d26-9cbd-080db2edc145.png)
+
 ## LOG OUT WITH VISUAL BACKGROUND FUNCTIONALITY: [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901352/Log.out.with.visual.background.pdf)
+![Log out with visual background](https://user-images.githubusercontent.com/70219450/173600901-782129ad-7b15-4d26-9cbd-080db2edc145.png)
+
 
 # M
 -----------------------------------------------------------------------------------------------------------------------------------------
@@ -262,7 +285,6 @@ The error message on the "edit password overlay" will pop up on the same overlay
 -----------------------------------------------------------------------------------------------------------------------------------------
 # P
 -----------------------------------------------------------------------------------------------------------------------------------------
-![Project Overview](https://user-images.githubusercontent.com/70219450/173600904-19b682c6-42fb-4df5-8823-7b4cce7ab449.png)
 ## PROJECT OVERVIEW FUNCTIONALITY Project Overview Page Functionality:
 
 -The ability to click on the button "meet the team behind the research"
@@ -271,18 +293,22 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901357/Project.Overview.pdf)
 
+![Project Overview](https://user-images.githubusercontent.com/70219450/173600904-19b682c6-42fb-4df5-8823-7b4cce7ab449.png)
 
+
+## PUBLIC CONTRIBUTIONS FUNCTIONALITY: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901363/Public.Contributions.Admin.view.pdf)
 
 ![Public Contributions (Admin view)](https://user-images.githubusercontent.com/70219450/173600905-4a070aec-1e34-4afb-9fec-171897c5621d.png)
-## PUBLIC CONTRIBUTIONS FUNCTIONALITY: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901363/Public.Contributions.Admin.view.pdf)
 
 # Q
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 # R
 -----------------------------------------------------------------------------------------------------------------------------------------
-![Resources](https://user-images.githubusercontent.com/70219450/173600906-fe6dbd61-d466-4b92-a6cb-a745c88fa9ec.png)
 ## RESOURCES FUNCTIONALITY: [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901367/Resources.pdf)
+
+![Resources](https://user-images.githubusercontent.com/70219450/173600906-fe6dbd61-d466-4b92-a6cb-a745c88fa9ec.png)
+
 
 # S
 -----------------------------------------------------------------------------------------------------------------------------------------
