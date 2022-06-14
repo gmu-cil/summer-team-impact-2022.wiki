@@ -408,8 +408,6 @@ Account page (for ADMIN user) :
 # U
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## UPLOAD CONTENT PAGE FUNCTIONALITY : [upload content page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901370/upload.content.page.pdf)
-![upload content page](https://user-images.githubusercontent.com/70219450/173659245-4d698582-b501-40f4-b133-c1a82e436b16.svg)
-
 
 - user can type name manually
 
