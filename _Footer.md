@@ -237,14 +237,16 @@ Account page (for ADMIN user) :
 
 ![Browse Drop Down](https://user-images.githubusercontent.com/70219450/173600929-e367b030-f79d-4dd2-9677-f98a51aa0c41.png)
 
+
 ## BROWSE ARCHIVE FUNCTIONALITY: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8902863/Browse.Archive.List.View.pdf)
 
 - Search bar is included to help users search up victim names
 
-- Users can use the filter function to help narrow down search results and find specific groups of people
+- Users can use the filter function to help narrow down search results and find specific groups of people. Once done, they can click "Submit" to generate results or click the "clear" button to reset their filter selections.
 
-- 
+- Page filters are provided to view search results in "List" or "Grid" view while being able to view a certain amount per page (50, 100, 150). This filter section is automatically generated once an input is selected. "List" and "50" results are the default input.
 
+- The archive is organized in alphabetical order. The default page shows the total files submitted in web archive (Search Results: 41,240 - ALL) If nothing was selected in the filter function, each alphabet page shows total results in accordance to their letter.
 
 # C 
 -----------------------------------------------------------------------------------------------------------------------------------------
