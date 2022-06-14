@@ -160,7 +160,11 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 
 ![About Team](https://user-images.githubusercontent.com/70219450/173600914-44314083-cc6c-45e9-9a8e-6960d4e10777.png)
-## ABOUT TEAM FUNCTIONALITY: [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901288/About.Team.pdf)
+## ABOUT TEAM FUNCTIONALITY Meet the team page functionality:
+
+-The ability to hover over an image/ placeholder image of a team member and it display the name and info as an overlay.
+(example is shown on Joel's picture and the overlay is shown below)
+ [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901288/About.Team.pdf)
 
 
 ![Account new](https://user-images.githubusercontent.com/70219450/173600920-2c60a2fb-bc3d-48c8-8ee4-f688720c244c.png)
