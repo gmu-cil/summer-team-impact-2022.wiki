@@ -215,7 +215,7 @@ Account page (for ADMIN user) :
 
 
 
-## ART BOARD 6 FUNCTIONALITY : [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903784/About.Team.Image.Overlay.pdf)
+## ABOUT TEAM Image Overlay FUNCTIONALITY : [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903784/About.Team.Image.Overlay.pdf)
 
 - This file is an example of what the overlay on the About Team page should look like when a user hovers over a team image
 
