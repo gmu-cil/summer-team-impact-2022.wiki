@@ -164,16 +164,22 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 ## ABOUT DROP DOWN FUNCTIONALITY: [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901285/About.Drop.Down.pdf)
 
+- Ability for user to click the text and have it transfer them to the correct page
+
+- Text should be successfully linked to correct page
+
+- About Drop Down is located under the "About" text in the Nav
+
 ![About Drop Down](https://user-images.githubusercontent.com/70219450/173600912-5a2780a3-958a-491a-9ed3-b88742c7bdfd.png)
 
 
 
-## ABOUT TEAM FUNCTIONALITY Meet the team page functionality:
+## ABOUT TEAM FUNCTIONALITY Meet the team page functionality:[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901288/About.Team.pdf)
 
--The ability to hover over an image/ placeholder image of a team member and it display the name and info as an overlay.
+- The ability to hover over an image/ placeholder image of a team member and it display the name and info as an overlay.
 (example is shown on Joel's picture and the overlay is shown below)
- [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901288/About.Team.pdf)
 
+ 
 ![About Team](https://user-images.githubusercontent.com/70219450/173600914-44314083-cc6c-45e9-9a8e-6960d4e10777.png)
 
 
