@@ -216,15 +216,19 @@ Account page (for ADMIN user) :
 ## ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY:[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901301/ADMIN.view.of.Account.new.No.contributions.pdf)
 Account page (for ADMIN user) :
 
--This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
+- This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
 
--If the If the admin user does not have any contributions, this is what the page should look like
+- If the If the admin user does not have any contributions, this is what the page should look like
 
 ![ADMIN view of Account new No contributions](https://user-images.githubusercontent.com/70219450/173600924-54bc333b-15db-4aa8-a86e-af663f72d1d5.png)
 
 
 
 ## ART BOARD 6 FUNCTIONALITY: [Artboard – 6.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901304/Artboard.6.pdf)
+
+- This file is an example of what the overlay on the About Team page should look like when a user hovers over a team image
+
+- This overlay will only be on the team page
 
 ![Artboard – 6](https://user-images.githubusercontent.com/70219450/173600927-791d1ca3-bce4-44e1-afec-dc8f6fd17a28.png)
 
@@ -326,14 +330,18 @@ Account page (for ADMIN user) :
 ## LOG OUT FUNCTIONALITY: [Logout.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901336/Logout.pdf)
 
 - This log out is a drop down option (in addition to using a "log out" button on the account page
+
 - by clicking this dropdown you an overlay will pop up allowing the user to chose if they wish to log out or not
 
 ![Logout](https://user-images.githubusercontent.com/70219450/173600903-2da277ac-368e-412b-9dd9-b162438ee5be.png)
 
 
 ## LOG OUT OVERLAY FUNCTIONALITY [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901340/Log.out.overlay.pdf)
+
 - This overlay will pop up if a user clicks the log out drop down or if the user clicks the "log out" button on the account page
+
 - This overlay should allow users to log out or not
+
 - The screen behind this overlay should be dark blue: R:12 G:19 B:48, Opacity 50%- if possible (as with all other regular overlays that act as a small page)
 
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173600941-eb34c240-c46b-4679-b52a-6d3398a04826.png)
