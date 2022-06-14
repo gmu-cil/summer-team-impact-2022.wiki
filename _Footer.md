@@ -290,8 +290,10 @@ The error message on the "edit password overlay" will pop up on the same overlay
 -----------------------------------------------------------------------------------------------------------------------------------------
 # U
 -----------------------------------------------------------------------------------------------------------------------------------------
-![upload content page](https://user-images.githubusercontent.com/70219450/173600909-c71a1ee4-fd44-4f56-a758-2d32c08860e0.png)
 ## UPLOAD CONTENT PAGE FUNCTIONALITY: [upload content page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901370/upload.content.page.pdf)
+
+![upload content page](https://user-images.githubusercontent.com/70219450/173600909-c71a1ee4-fd44-4f56-a758-2d32c08860e0.png)
+
 
 # V
 -----------------------------------------------------------------------------------------------------------------------------------------
