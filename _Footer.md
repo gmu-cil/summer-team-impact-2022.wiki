@@ -304,16 +304,23 @@ Account page (for ADMIN user) :
 
 - This log out is a drop down option (in addition to using a "log out" button on the account page
 - by clicking this dropdown you an overlay will pop up allowing the user to chose if they wish to log out or not
+
 ![Logout](https://user-images.githubusercontent.com/70219450/173600903-2da277ac-368e-412b-9dd9-b162438ee5be.png)
 
 
 ## LOG OUT OVERLAY FUNCTIONALITY [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901340/Log.out.overlay.pdf)
- 
+- This overlay will pop up if a user clicks the log out drop down or if the user clicks the "log out" button on the account page
+- This overlay should allow users to log out or not
+- The screen behind this overlay should be dark blue: R:12 G:19 B:48, Opacity 50%- if possible (as with all other regular overlays that act as a small page)
+
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173600941-eb34c240-c46b-4679-b52a-6d3398a04826.png)
 
 
 
 ## LOG OUT WITH VISUAL BACKGROUND FUNCTIONALITY: [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901352/Log.out.with.visual.background.pdf)
+
+- This file is for visual purposes only, as an example what log out should look like
+
 ![Log out with visual background](https://user-images.githubusercontent.com/70219450/173600901-782129ad-7b15-4d26-9cbd-080db2edc145.png)
 
 
