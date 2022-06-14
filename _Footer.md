@@ -259,7 +259,13 @@ The error message on the "edit password overlay" will pop up on the same overlay
 # P
 -----------------------------------------------------------------------------------------------------------------------------------------
 ![Project Overview](https://user-images.githubusercontent.com/70219450/173600904-19b682c6-42fb-4df5-8823-7b4cce7ab449.png)
-## PROJECT OVERVIEW FUNCTIONALITY: [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901357/Project.Overview.pdf)
+## PROJECT OVERVIEW FUNCTIONALITY Project Overview Page Functionality:
+
+-The ability to click on the button "meet the team behind the research"
+
+- graphs are to be generated based off of input in the database
+
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901357/Project.Overview.pdf)
 
 
 
