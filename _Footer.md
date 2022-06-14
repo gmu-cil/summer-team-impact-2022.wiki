@@ -71,8 +71,8 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------
 
-# June 11, 2022 - Low-Fidelity Progress #4 (Most Recent Version)
-# LOW-FIDELITY FINAL - note, there will be refinements after this stage, including refinements over the next 4-5 weeks.
+# June 11, 2022 - Low-Fidelity Progress #4
+# LOW-FIDELITY FINAL | Note: there will be refinements after this stage, including refinements over the next 4-5 weeks.
 
 ##### Homepage: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884085/Home.before.Log.In.pdf)
 ##### About Section: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884105/About.pdf)  | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884103/Project.Overview.pdf) | [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884104/About.Team.pdf)  | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8884106/Resources.pdf) | [Team Profile Pic Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883150/Artboard.3.pdf) 
@@ -89,11 +89,11 @@
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-# June 13, 2022: REFINEMENTS OF FIDELITY DESIGNS
+# June 13, 2022 - REFINEMENTS OF FIDELITY DESIGNS
 ## fix changes/bugs, next step high fidelity
 ### Rule for overlays: the background behind an overlay should darken (the dark blue R:12 G:19 B:48, Opacity 50%- if possible). An overlay on top of another overlay: the bigger overlay, behind the one being used should be blurred. 
 
-##### Upload Overlay : [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892149/Upload.overlay.pdf)
+##### Upload Overlay: [Upload overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892149/Upload.overlay.pdf)
 
 ##### Change Email overlay 
 "Change email" overlay should pop up as an overlay in the center of the screen once clicking "change email" button on the "edit account overlay: 
@@ -105,10 +105,7 @@
 "Edit account overlay" will pop up as an overlay when clicking the "Edit Account" button on the Account page: 
 ![Edit account overlay](https://user-images.githubusercontent.com/70219450/173395447-96f2196e-c03b-4d9a-97a9-656af724c063.png)
 
-
 [Edit account overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892628/Edit.account.overlay.pdf)
-
-
 
 ##### Edit Password overlay 
 "Edit password" overlay should pop up as an overlay in the center of the screen once clicking "edit password" button on the "edit account overlay: 
@@ -123,12 +120,11 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 [passwords need to match for edit password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8892397/passwords.need.to.match.for.edit.password.pdf) 
 
-
 #### https://xd.adobe.com/view/03175e95-2936-48f2-8ae0-1da8141ba7e3-5644/?fullscreen
 ![Artboard – 1](https://user-images.githubusercontent.com/70219450/173438168-3bcfd18c-4bdf-4139-9987-ed0b0ffb6c1a.png)
 
-
 --------------------------------------------------------------------------------------------------------------------------------------------------------
+# June 14, 2022 - Functionality Index
 
 # Functionality Index
 # Functionality Index
@@ -136,8 +132,6 @@ The error message on the "edit password overlay" will pop up on the same overlay
 # Functionality Index
 # Functionality Index
 # Functionality Index
-
-# June 14, 2022
 
 # A 
 -----------------------------------------------------------------------------------------------------------------------------------------
@@ -251,12 +245,15 @@ Account page (for ADMIN user) :
 
 # "Additional files" show files that were included in the victim's documents in our data. Some files may include memoirs, books, images, etc. 
 
+# User has the ability so click on the "Share" button if they want to copy the website link, download a pdf of (all) files, or print the web page itself.
+
+![Browse - File](https://user-images.githubusercontent.com/69997420/173685315-870db8cd-37fa-4c52-9905-5956ed693123.png)
 
 
 
 # C 
 -----------------------------------------------------------------------------------------------------------------------------------------
-## CALENDAR FUNCTIONALITY : [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901308/Calendar.pdf)
+## CALENDAR FUNCTIONALITY: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901308/Calendar.pdf)
 
 - Calendar will appear as a dropdown
 
@@ -266,17 +263,30 @@ Account page (for ADMIN user) :
 
 - Calendar is used in the search filter on "browse archive"
 
-
 ![Calendar](https://user-images.githubusercontent.com/70219450/173600931-9eed6325-eb03-4852-baaf-deb936e3f43f.png)
 
 
+## CONTACT FORM FUNCTIONALITY: [Contact Form.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903829/Contact.Form.pdf)
 
-# D
+- This form can be accessed at the bottom of the "About Team" page for users to fill out to an Admin.
+
+![Contact Form](https://user-images.githubusercontent.com/69997420/173686973-f3a2f7bb-42c6-45e6-be44-e296b58dd7f7.png)
+
+
+## CREATE AN ACCOUNT FUNCTIONALITY: [Create an account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903851/Create.an.account.pdf)
+
+- After clicking the "Log in/Sign-up" button, the user will be able to create an account to be able to upload on website.
+
+![Create an account](https://user-images.githubusercontent.com/69997420/173687318-aec5efbc-c11f-498c-9fc3-d5a1236cf528.png)
+
+
+
+# D    
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 # E 
 -----------------------------------------------------------------------------------------------------------------------------------------
-## EDIT ACCOUNT PAGE FUNCTIONALITY : [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901314/edit.account.page.pdf)
+## EDIT ACCOUNT PAGE FUNCTIONALITY: [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901314/edit.account.page.pdf)
 
 - User can type name manually
 
@@ -299,7 +309,7 @@ Account page (for ADMIN user) :
 ![edit account page](https://user-images.githubusercontent.com/70219450/173600936-53145bce-5b08-48d3-abd6-2b3c30fec4de.png)
 
 
-## EDIT ACCOUNT PAGE WRONG PASSWORD FUNCTIONALITY : [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
+## EDIT ACCOUNT PAGE WRONG PASSWORD FUNCTIONALITY: [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
 
 - If the user clicks "create new password" button and the information does not match, red text will appear (view image)
 
@@ -312,11 +322,11 @@ Account page (for ADMIN user) :
 # H 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-## HOME PAGE FUNCTIONALITY : Home page Functionality:[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
+## HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
 
 - Ability to search the archive.
 
--  view individual cases that are featured- by clicking "read more" underneath a case, it will open the full file.
+- View individual cases that are featured- by clicking "read more" underneath a case, it will open the full file.
 
 - Ability to click the button at the bottom of the page to take the user to the "about movement" page.
 
@@ -338,7 +348,7 @@ Account page (for ADMIN user) :
 
 - This log-out is a drop down option (in addition to using a "log out" button on the account page
 
-- by clicking this dropdown, an overlay will pop up allowing the user to choose if they wish to log out or not
+- By clicking this drop down, an overlay will pop up allowing the user to choose if they wish to log out or not
 
 ![Logout](https://user-images.githubusercontent.com/70219450/173600903-2da277ac-368e-412b-9dd9-b162438ee5be.png)
 
@@ -406,8 +416,19 @@ Account page (for ADMIN user) :
 
 # S
 -----------------------------------------------------------------------------------------------------------------------------------------
+## SHARE FILE OVERLAY FUNCTIONALITY: [Share File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903824/Share.File.pdf)
+
+- This button can be used when the user wants to share, download, or print files from victim's archive. This button will appear on each archive page.
+
+
 # T 
 -----------------------------------------------------------------------------------------------------------------------------------------
+## TERMS AND CONDITIONS FUNCTIONALITY: [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903816/Terms.and.Conditions.pdf)
+
+- Access the "Terms and Condition" page from the footer.
+
+
+
 # U
 -----------------------------------------------------------------------------------------------------------------------------------------
 ## UPLOAD CONTENT PAGE FUNCTIONALITY : [upload content page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901370/upload.content.page.pdf)
