@@ -140,6 +140,12 @@ The error message on the "edit password overlay" will pop up on the same overlay
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Functionality Index
+# Functionality Index
+# Functionality Index
+# Functionality Index
+# Functionality Index
+# Functionality Index
+
 ## June 14,2022
 
 # A 
