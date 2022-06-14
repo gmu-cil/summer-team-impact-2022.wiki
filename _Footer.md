@@ -186,9 +186,9 @@ The error message on the "edit password overlay" will pop up on the same overlay
 ## ACCOUNT NEW FUNCTIONALITY: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901295/Account.new.pdf)
 Account page (for normal user):
 
--This page should have 3 workable buttons: "edit account", "upload", and "log out" that are linked to their overlays
+- This page should have 3 workable buttons: "edit account", "upload", and "log out" that are linked to their overlays
 
--If the user has a contribution already, or more than one, it should be listed on this page , and should be clickable to open as a "file page"
+- If the user has a contribution already, or more than one, it should be listed on this page , and should be clickable to open as a "file page"
 
 ![Account new](https://user-images.githubusercontent.com/70219450/173600920-2c60a2fb-bc3d-48c8-8ee4-f688720c244c.png)
 
