@@ -137,7 +137,7 @@ The error message on the "edit password overlay" will pop up on the same overlay
 # Functionality Index
 # Functionality Index
 
-# June 14,2022
+# June 14, 2022
 
 # A 
 -----------------------------------------------------------------------------------------------------------------------------------------
@@ -180,8 +180,6 @@ Account page (for normal users)
 ![Account new](https://user-images.githubusercontent.com/70219450/173600920-2c60a2fb-bc3d-48c8-8ee4-f688720c244c.png)
 
 
-
-
 ## ACCOUNT NEW WITH NO CONTRIBUTIONS FUNCTIONALITY : [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901297/Account.new.with.no.contributions.pdf)
 Account page (for normal users) but no contributions!:
 
@@ -190,7 +188,6 @@ Account page (for normal users) but no contributions!:
 - If the user does not have any contributions, this is what the page should look like
 
 ![Account new with no contributions](https://user-images.githubusercontent.com/70219450/173600919-829e3d47-f4ad-45cd-9c1c-83090b2fb746.png)
-
 
 
 ## ADMIN VIEW OF ACCOUNT NEW FUNCTIONALITY : [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901299/ADMIN.view.of.Account.new.1.pdf)
@@ -203,8 +200,6 @@ Account page (for ADMIN user) :
 ![ADMIN view of Account new – 1](https://user-images.githubusercontent.com/70219450/173600923-162c6025-11c7-41ce-aa80-58374591e142.png)
 
 
-
-
 ## ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY : [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901301/ADMIN.view.of.Account.new.No.contributions.pdf)
 
 - This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" all are linked to their overlays except "view public contributions", which is a page.
@@ -214,7 +209,6 @@ Account page (for ADMIN user) :
 ![ADMIN view of Account new No contributions](https://user-images.githubusercontent.com/70219450/173600924-54bc333b-15db-4aa8-a86e-af663f72d1d5.png)
 
 
-
 ## ABOUT TEAM Image Overlay FUNCTIONALITY : [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903784/About.Team.Image.Overlay.pdf)
 
 - This file is an example of what the overlay on the About Team page should look like when a user hovers over a team image
@@ -222,7 +216,6 @@ Account page (for ADMIN user) :
 - This overlay will only be on the team page
 
 ![About Team Image Overlay](https://user-images.githubusercontent.com/70219450/173684063-bcd839f2-dea8-45af-80d7-2a09817f4623.png)
-
 
 
 
@@ -239,7 +232,7 @@ Account page (for ADMIN user) :
 ![Browse Drop Down](https://user-images.githubusercontent.com/70219450/173600929-e367b030-f79d-4dd2-9677-f98a51aa0c41.png)
 
 
-## BROWSE ARCHIVE FUNCTIONALITY: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8902863/Browse.Archive.List.View.pdf)
+## BROWSE ARCHIVE FUNCTIONALITY: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8902863/Browse.Archive.List.View.pdf) | [Browse Archive (Grid View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903761/Browse.Archive.Grid.View.pdf)
 
 - Search bar is included to help users search up victim names
 
@@ -247,7 +240,19 @@ Account page (for ADMIN user) :
 
 - Page filters are provided to view search results in "List" or "Grid" view while being able to view a certain amount per page (50, 100, 150). This filter section is automatically generated once an input is selected. "List" and "50" results are the default input.
 
-- The archive is organized in alphabetical order. The default page shows the total files submitted in web archive (Search Results: 41,240 - ALL) If nothing was selected in the filter function, each alphabet page shows total results in accordance to their letter.
+- The archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Search Results: 41,240) Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether.   
+
+![Browse Archive (List View)](https://user-images.githubusercontent.com/69997420/173683241-2bf6b74d-8ee0-4012-9bcb-71513cd5fcf5.png)
+![Browse Archive (Grid View)](https://user-images.githubusercontent.com/69997420/173683274-503e4686-3f45-4cf1-8459-9438c4fd2872.png)
+
+## BROWSE ARCHIVE (FILES) FUNCTIONALITY: [Archive File (Template).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903771/Browse.-.File.pdf)
+
+# User can view the victim's page through "Browse Archive > Search Results".
+
+# "Additional files" show files that were included in the victim's documents in our data. Some files may include memoirs, books, images, etc. 
+
+
+
 
 # C 
 -----------------------------------------------------------------------------------------------------------------------------------------
