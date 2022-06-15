@@ -48,7 +48,6 @@
 ##### Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8880028/Account.new.pdf) | [Admin Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879622/Admin.Account.pdf)
 ##### Navigation Drop Down: [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879618/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879625/Browse.Drop.Down.pdf)
 ##### Overlays/Buttons: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879626/Calendar.pdf) | [Contact Form.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883217/Contact.Form.pdf) | [Edit Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879627/Edit.account.overlay.pdf) | [Login-&-Signup.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883218/Login-.-Signup.pdf) | [Team PFP Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879623/Artboard.3.pdf) | [Share File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8883220/Share.File.pdf) | [Upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879632/Upload.overlay.pdf)
-
 ---x 
 ###### Old Account version (For documentation only): [Account.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8879621/Account.pdf) 
 
@@ -436,6 +435,8 @@ Account page (for ADMIN user):
 
 - This button can be used when the user wants to share, download, or print files from the victim's archive. This button will appear on each archive page along with the "Additional Files" pages.
 
+![Share File](https://user-images.githubusercontent.com/69997420/173747801-3681e5ea-ddca-4800-af62-7d8e36a26727.png)
+
 
 
 # T 
@@ -443,6 +444,8 @@ Account page (for ADMIN user):
 ## TERMS AND CONDITIONS FUNCTIONALITY: [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903816/Terms.and.Conditions.pdf)
 
 - Access the "Terms and Condition" page from the footer.
+
+![Terms and Conditions](https://user-images.githubusercontent.com/69997420/173747638-251c0c20-1a04-43a1-b83c-b0c3cb3475e6.png)
 
 
 
