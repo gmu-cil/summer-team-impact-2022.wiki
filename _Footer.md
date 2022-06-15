@@ -239,7 +239,7 @@ Account page (for ADMIN user):
 ![Browse Archive (Grid View)](https://user-images.githubusercontent.com/69997420/173683274-503e4686-3f45-4cf1-8459-9438c4fd2872.png)
 
 
-## BROWSE ARCHIVE (FILES) FUNCTIONALITY: [Archive File (Template).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903771/Browse.-.File.pdf)
+## BROWSE ARCHIVE (FILES) FUNCTIONALITY: [Archive File (Template).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8909842/Archive.File.Template.pdf)
 
 - User can view the victim's page through "Browse Archive > Search Results".
 - "Additional files" show files that were included in the victim's documents in our data. Some files may include memoirs, books, images, etc. 
@@ -247,14 +247,15 @@ Account page (for ADMIN user):
 - A sample "Additional File" template such as a memoir is also included for reference. The user will be able to read and download the files from there.
 
 ![Browse - File](https://user-images.githubusercontent.com/69997420/173685315-870db8cd-37fa-4c52-9905-5956ed693123.png)
+![Browse - File Attachment (Sample)](https://user-images.githubusercontent.com/69997420/173838548-fb7328db-7288-4c1b-81b0-083211d73541.png)
 
 
-## BROWSE GALLERY FUNCTIONALITY:
+## BROWSE GALLERY FUNCTIONALITY: [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8909743/Browse.-.Gallery.pdf)
 
 - User will be able to view images in a photo (album) gallery that shows pictures from both internal (our data files) and external (online) sources that relate to the Chinese Anti-Rightist Movement.
 - Each image will expand/pop up slightly with a dark overlay when clicked. A direct link to "learn more" about the image will also be provided to help the user locate the original source of the image whether it's in the archive itself or online.
 
-
+![Browse - Gallery](https://user-images.githubusercontent.com/69997420/173838501-62b753de-26da-4108-9a1b-e631a4ab06ec.png)
 
 
 
@@ -314,6 +315,7 @@ Account page (for ADMIN user):
 - If the user clicks the "create new password" button and the information does not match, red text will appear (view image)
 
 ![edit account page  wrong password](https://user-images.githubusercontent.com/70219450/173600935-6b2836ef-16d4-4d69-8392-4a3884e7eba9.png)
+
 
 # F
 -----------------------------------------------------------------------------------------------------------------------------------------
