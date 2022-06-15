@@ -491,3 +491,29 @@ Account page (for ADMIN user):
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 
+##ICONS
+![Union 53](https://user-images.githubusercontent.com/70219450/173919581-b02452bf-b5cc-4c46-b38b-a366d31fa805.svg)
+![USA-PNG-Clipart](https://user-images.githubusercontent.com/70219450/173919582-eac52f51-3658-4aa0-9ea1-84e9e69f5a4a.svg)
+![USA-PNG-Clipart-1](https://user-images.githubusercontent.com/70219450/173919586-a8385517-da98-49c6-aaf6-5b4b97d6717b.svg)
+![Yes](https://user-images.githubusercontent.com/70219450/173919587-05bd23f3-70fe-4cee-ab38-fcde61af6226.svg)
+![Cancel](https://user-images.githubusercontent.com/70219450/173919588-c5a3e767-47e6-4554-9a14-949fee50c78d.svg)
+![Ellipse 5004](https://user-images.githubusercontent.com/70219450/173919589-a0119b51-3c7e-4503-a6e4-d7762d86fcbb.svg)
+![Forward arrow](https://user-images.githubusercontent.com/70219450/173919590-5256a9a2-0351-4d11-b811-975e96779557.svg)
+![Forward arrow-1](https://user-images.githubusercontent.com/70219450/173919591-7538c083-c9ea-414c-a781-dd1f3a4c0cde.svg)
+![Group 182](https://user-images.githubusercontent.com/70219450/173919592-35ca2702-3d2f-4a6e-a399-26b780e9e59f.svg)
+![Group 183](https://user-images.githubusercontent.com/70219450/173919593-a6310baf-d525-487d-9f85-e133cc42a19c.svg)
+![Group 184](https://user-images.githubusercontent.com/70219450/173919594-858d2c86-525d-4ff2-b43c-5863f69716c8.svg)
+![Group 185](https://user-images.githubusercontent.com/70219450/173919597-b42dc287-e009-4466-86c6-c5ab0f8fcf7b.svg)
+![Group 187](https://user-images.githubusercontent.com/70219450/173919599-ffeb0e4e-10d0-4b52-8aeb-b67349512cb1.svg)
+![Group 188](https://user-images.githubusercontent.com/70219450/173919600-02dfa55f-956e-4b74-9cb8-4bccc3682528.svg)
+![Icon](https://user-images.githubusercontent.com/70219450/173919602-55e3d100-6c4f-466d-bf60-b3c182162883.svg)
+![Instagram – 1](https://user-images.githubusercontent.com/70219450/173919603-8fae6ed8-2ffd-498d-b82b-3b0fcb40390b.svg)
+![Path 442](https://user-images.githubusercontent.com/70219450/173919605-38a3ec4b-7667-4ec9-8947-72965c287365.svg)
+![Path 443](https://user-images.githubusercontent.com/70219450/173919606-1fd4d1de-f5ff-4916-b516-dc1789dc7ea5.svg)
+![Path 448](https://user-images.githubusercontent.com/70219450/173919608-5e410746-3335-4a85-8beb-36d672ca11c7.svg)
+![Path 449](https://user-images.githubusercontent.com/70219450/173919610-bfb672d3-1e85-49f4-93c5-ed1ccb774f9b.svg)
+![Path 450](https://user-images.githubusercontent.com/70219450/173919611-1c3535be-e644-471f-bfef-a373d1c746c9.svg)
+![Rectangle 1697](https://user-images.githubusercontent.com/70219450/173919612-46c9535d-21c9-49ca-841f-3a0814480ef1.svg)
+![Search](https://user-images.githubusercontent.com/70219450/173919613-0a512fb9-a0f2-4d9d-8bde-dfaf634d3b8e.svg)
+![Union 52](https://user-images.githubusercontent.com/70219450/173919615-a2be1704-2234-4310-bcc4-5d1dcb3b85fe.svg)
+
