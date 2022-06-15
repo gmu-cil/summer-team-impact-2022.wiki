@@ -241,11 +241,9 @@ Account page (for ADMIN user) :
 
 ## BROWSE ARCHIVE (FILES) FUNCTIONALITY: [Archive File (Template).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903771/Browse.-.File.pdf)
 
-# User can view the victim's page through "Browse Archive > Search Results".
-
-# "Additional files" show files that were included in the victim's documents in our data. Some files may include memoirs, books, images, etc. 
-
-# User has the ability so click on the "Share" button if they want to copy the website link, download a pdf of (all) files, or print the web page itself.
+- User can view the victim's page through "Browse Archive > Search Results".
+- "Additional files" show files that were included in the victim's documents in our data. Some files may include memoirs, books, images, etc. 
+- User has the ability so click on the "Share" button if they want to copy the website link, download a pdf of (all) files, or print the web page itself.
 
 ![Browse - File](https://user-images.githubusercontent.com/69997420/173685315-870db8cd-37fa-4c52-9905-5956ed693123.png)
 
