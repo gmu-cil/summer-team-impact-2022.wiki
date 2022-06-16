@@ -135,7 +135,9 @@ The error message on the "edit password overlay" will pop up on the same overlay
 # A 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-## ABOUT FUNCTIONALITY About Movement page Functionality: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901282/About.pdf)
+## ABOUT FUNCTIONALITY About Movement page Functionality: 
+[About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919857/About.pdf)
+
 
 - clickable buttons: view resources & learn more about the research on this project.
 
@@ -144,7 +146,8 @@ The error message on the "edit password overlay" will pop up on the same overlay
 ![About](https://user-images.githubusercontent.com/70219450/173600916-9163d9f5-319d-49f0-9227-f1c29bc6cd68.png)
 
 
-## ABOUT DROP DOWN FUNCTIONALITY: [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901285/About.Drop.Down.pdf)
+## ABOUT DROP DOWN FUNCTIONALITY: [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919552/About.Drop.Down.pdf)
+
 
 - Ability for users to click the text and have it transfer them to the correct page
 
@@ -155,7 +158,9 @@ The error message on the "edit password overlay" will pop up on the same overlay
 ![About Drop Down](https://user-images.githubusercontent.com/70219450/173600912-5a2780a3-958a-491a-9ed3-b88742c7bdfd.png)
 
 
-## ABOUT TEAM FUNCTIONALITY Meet the team page functionality: [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901288/About.Team.pdf)
+## ABOUT TEAM FUNCTIONALITY Meet the team page functionality: 
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919856/About.Team.pdf)
+
 
 - The ability to hover over an image/ placeholder image of a team member and it displays the name and info as an overlay.
 (an example is shown on Joel's picture and the overlay is shown below)
@@ -163,8 +168,9 @@ The error message on the "edit password overlay" will pop up on the same overlay
 ![About Team](https://user-images.githubusercontent.com/70219450/173600914-44314083-cc6c-45e9-9a8e-6960d4e10777.png)
 
 
-## ACCOUNT NEW FUNCTIONALITY: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901295/Account.new.pdf)
-Account page (for normal users)
+## ACCOUNT NEW FUNCTIONALITY: 
+[Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919854/Account.new.pdf)
+
 
 - This page should have 3 workable buttons: "edit account", "upload", and "log out" that is linked to their overlays
 
@@ -173,7 +179,9 @@ Account page (for normal users)
 ![Account new](https://user-images.githubusercontent.com/70219450/173600920-2c60a2fb-bc3d-48c8-8ee4-f688720c244c.png)
 
 
-## ACCOUNT NEW WITH NO CONTRIBUTIONS FUNCTIONALITY: [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901297/Account.new.with.no.contributions.pdf)
+## ACCOUNT NEW WITH NO CONTRIBUTIONS FUNCTIONALITY: 
+[Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919851/Account.new.with.no.contributions.pdf)
+
 Account page (for normal users) but no contributions!:
 
 - This page should have 3 workable buttons: "edit account", "upload", and "log out" that is linked to their overlays
@@ -183,7 +191,9 @@ Account page (for normal users) but no contributions!:
 ![Account new with no contributions](https://user-images.githubusercontent.com/70219450/173600919-829e3d47-f4ad-45cd-9c1c-83090b2fb746.png)
 
 
-## ADMIN VIEW OF ACCOUNT NEW FUNCTIONALITY: [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901299/ADMIN.view.of.Account.new.1.pdf)
+## ADMIN VIEW OF ACCOUNT NEW FUNCTIONALITY: 
+[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919850/ADMIN.view.of.Account.new.1.pdf)
+
 Account page (for ADMIN user):
 
 - This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
@@ -193,7 +203,9 @@ Account page (for ADMIN user):
 ![ADMIN view of Account new – 1](https://user-images.githubusercontent.com/70219450/173600923-162c6025-11c7-41ce-aa80-58374591e142.png)
 
 
-## ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY: [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901301/ADMIN.view.of.Account.new.No.contributions.pdf)
+## ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY: 
+[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919847/ADMIN.view.of.Account.new.No.contributions.pdf)
+
 
 - This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" all are linked to their overlays except "view public contributions", which is a page.
 
@@ -202,7 +214,9 @@ Account page (for ADMIN user):
 ![ADMIN view of Account new No contributions](https://user-images.githubusercontent.com/70219450/173600924-54bc333b-15db-4aa8-a86e-af663f72d1d5.png)
 
 
-## ABOUT TEAM Image Overlay FUNCTIONALITY: [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903784/About.Team.Image.Overlay.pdf)
+## ABOUT TEAM Image Overlay FUNCTIONALITY: 
+[About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919843/About.Team.Image.Overlay.pdf)
+
 
 - This file is an example of what the overlay on the About Team page should look like when a user hovers over a team image
 
@@ -214,7 +228,7 @@ Account page (for ADMIN user):
 
 # B 
 -----------------------------------------------------------------------------------------------------------------------------------------
-## BROWSE DROP DOWN FUNCTIONALITY: [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901307/Browse.Drop.Down.pdf)
+## BROWSE DROP DOWN FUNCTIONALITY: 
 
 - Ability for users to click the text and have it transfer them to the correct page
 
@@ -287,7 +301,9 @@ Account page (for ADMIN user):
 
 # E 
 -----------------------------------------------------------------------------------------------------------------------------------------
-## EDIT ACCOUNT PAGE FUNCTIONALITY: [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901314/edit.account.page.pdf)
+## EDIT ACCOUNT PAGE FUNCTIONALITY: 
+[edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919633/edit.account.page.pdf)
+
 
 - User can type name manually
 
@@ -310,7 +326,8 @@ Account page (for ADMIN user):
 ![edit account page](https://user-images.githubusercontent.com/70219450/173600936-53145bce-5b08-48d3-abd6-2b3c30fec4de.png)
 
 
-## EDIT ACCOUNT PAGE WRONG PASSWORD FUNCTIONALITY: [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901334/edit.account.page.wrong.password.pdf)
+
+## EDIT ACCOUNT PAGE WRONG PASSWORD FUNCTIONALITY: [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919629/edit.account.page.wrong.password.pdf)
 
 - If the user clicks the "create new password" button and the information does not match, red text will appear (view image)
 
@@ -324,7 +341,8 @@ Account page (for ADMIN user):
 # H 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-## HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901348/Home.before.Log.In.pdf)
+## HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919626/Home.before.Log.In.pdf)
+
 
 - Ability to search the archive.
 
@@ -358,7 +376,8 @@ Account page (for ADMIN user):
 ![Login-Signup+Error-2](https://user-images.githubusercontent.com/69997420/173745816-6b983687-3230-4002-8f90-56e3aaaa69cd.PNG)
 
 
-## LOG OUT FUNCTIONALITY: [Logout.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901336/Logout.pdf)
+## LOG OUT FUNCTIONALITY : [Logout.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919624/Logout.pdf)
+
 
 - This log-out is a drop down option (in addition to using a "log out" button on the account page
 
@@ -367,7 +386,8 @@ Account page (for ADMIN user):
 ![Logout](https://user-images.githubusercontent.com/70219450/173600903-2da277ac-368e-412b-9dd9-b162438ee5be.png)
 
 
-## LOG OUT OVERLAY FUNCTIONALITY: [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901340/Log.out.overlay.pdf)
+## LOG OUT OVERLAY FUNCTIONALITY : [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919623/Log.out.overlay.pdf)
+
 
 - This overlay will pop up if a user clicks the log out drop down or if the user clicks the "log out" button on the account page
 
@@ -378,7 +398,8 @@ Account page (for ADMIN user):
 ![Log out overlay](https://user-images.githubusercontent.com/70219450/173600941-eb34c240-c46b-4679-b52a-6d3398a04826.png)
 
 
-## LOG OUT WITH VISUAL BACKGROUND FUNCTIONALITY: [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901352/Log.out.with.visual.background.pdf)
+## LOG OUT WITH VISUAL BACKGROUND FUNCTIONALITY : [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919621/Log.out.with.visual.background.pdf)
+
 
 - This file is for visual purposes only, as an example what log out should look like
 
@@ -394,7 +415,7 @@ Account page (for ADMIN user):
 -----------------------------------------------------------------------------------------------------------------------------------------
 # P
 -----------------------------------------------------------------------------------------------------------------------------------------
-## PROJECT OVERVIEW FUNCTIONALITY Project Overview Page Functionality: [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901357/Project.Overview.pdf)
+## PROJECT OVERVIEW FUNCTIONALITY Project Overview Page Functionality: [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919606/Project.Overview.pdf)
 
 - The ability to click on the button "meet the team behind the research"
 
@@ -403,7 +424,8 @@ Account page (for ADMIN user):
 ![Project Overview](https://user-images.githubusercontent.com/70219450/173600904-19b682c6-42fb-4df5-8823-7b4cce7ab449.png)
 
 
-## PUBLIC CONTRIBUTIONS FUNCTIONALITY: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901363/Public.Contributions.Admin.view.pdf)
+## PUBLIC CONTRIBUTIONS FUNCTIONALITY: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919602/Public.Contributions.Admin.view.pdf)
+
 
 - This page will ONLY be seen by someone logged in with admin access
 
@@ -423,7 +445,8 @@ Account page (for ADMIN user):
 
 # R
 -----------------------------------------------------------------------------------------------------------------------------------------
-## RESOURCES FUNCTIONALITY: [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901367/Resources.pdf)
+## RESOURCES FUNCTIONALITY: 
+[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919596/Resources.pdf)
 
 - Have hyperlinks to all resources that will be listed, the purpose of this is to educate the public and give them the ability to go to other sites that can potentially give them more information.
 
@@ -453,7 +476,8 @@ Account page (for ADMIN user):
 
 # U
 -----------------------------------------------------------------------------------------------------------------------------------------
-## UPLOAD CONTENT PAGE FUNCTIONALITY: [upload content page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8901370/upload.content.page.pdf)
+## UPLOAD CONTENT PAGE FUNCTIONALITY:[upload content page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919592/upload.content.page.pdf)
+
 
 - User can type name manually
 
