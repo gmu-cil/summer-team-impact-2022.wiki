@@ -540,3 +540,6 @@ Account page (for ADMIN user):
 ![Cancel](https://user-images.githubusercontent.com/70219450/173920131-b347c0e9-75ae-4183-81dc-52aec10632d7.svg)
 ![Ellipse 5004](https://user-images.githubusercontent.com/70219450/173920133-a2242a42-996a-4996-b665-9bd07b8138ea.svg)
 
+
+For Research Paper:
+https://www.jstor.org/stable/2057771?searchText=chinese+anti-rightist+movement&searchUri=%2Faction%2FdoBasicSearch%3FQuery%3Dchinese%2Banti-rightist%2Bmovement%26so%3Drel&ab_segments=0%2Fbasic_search_gsv2%2Fcontrol&refreqid=fastly-default%3A4783a53a474ecc999bd7f34805eb38be&seq=1
