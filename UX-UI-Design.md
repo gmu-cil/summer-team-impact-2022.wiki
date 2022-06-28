@@ -558,7 +558,8 @@ https://www.jstor.org/stable/2057771?searchText=chinese+anti-rightist+movement&s
 
 # June 28, 2022 
 
-###  - Browse Archive is the search page, with the list of victims (we add) and contributions added by the public.
+### 5 most important pages right now
+- Browse Archive is the search page, with the list of victims (we add) and contributions added by the public.
 - Public Contributions is the admin view of all three types of requests that a public user can submit a form for
 - Request consists of the 3 forms:  upload, add, and delete that the public uses to contribute to the site
 - File is the template that is populated by individual victims (we add) and contributions added by the public
