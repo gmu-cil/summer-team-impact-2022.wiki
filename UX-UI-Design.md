@@ -623,3 +623,18 @@ https://www.jstor.org/stable/2057771?searchText=chinese+anti-rightist+movement&s
 
 [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf)
 
+[Browse Archive (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004802/Browse.Archive.List%2BGrid.pdf)
+
+[Archive File (Admin View) - Example.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf)
+
+[Archive File (User View) - Example [Default].pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004809/Archive.File.User.View.-.Example.Default.pdf)
+
+[Browse Gallery + Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004811/Browse.Gallery.%2B.Image.Overlay.pdf)
+
+[Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004815/Terms.and.Conditions.pdf)
+
+[Login:Sign-up:Forget PW.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004829/Login.Sign-up.Forget.PW.pdf)
+
+[Share File .pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004834/Share.File.pdf)
+
+
