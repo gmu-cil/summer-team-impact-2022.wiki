@@ -556,7 +556,7 @@ https://www.jstor.org/stable/2057771?searchText=chinese+anti-rightist+movement&s
 ##### Footer Content:
 
 
-#June 28, 2022 
+# June 28, 2022 
 
 [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004616/About.Drop.Down.pdf)
 
