@@ -558,6 +558,12 @@ https://www.jstor.org/stable/2057771?searchText=chinese+anti-rightist+movement&s
 
 # June 28, 2022 
 
+###  - Browse Archive is the search page, with the list of victims (we add) and contributions added by the public.
+- Public Contributions is the admin view of all three types of requests that a public user can submit a form for
+- Request consists of the 3 forms:  upload, add, and delete that the public uses to contribute to the site
+- File is the template that is populated by individual victims (we add) and contributions added by the public
+- Account is a page for users who create an account with the website, where they can see past contributions, this page also includes links (by buttons) to the request to upload, request to delete, edit their account, and to log out
+
 [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004616/About.Drop.Down.pdf)
 
 [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf)
