@@ -546,5 +546,11 @@ For Research Paper:
 https://www.jstor.org/stable/2057771?searchText=chinese+anti-rightist+movement&searchUri=%2Faction%2FdoBasicSearch%3FQuery%3Dchinese%2Banti-rightist%2Bmovement%26so%3Drel&ab_segments=0%2Fbasic_search_gsv2%2Fcontrol&refreqid=fastly-default%3A4783a53a474ecc999bd7f34805eb38be&seq=1
 
 
-# June 27. 2022
-![Archive File - Memoir (User View) – Example](https://user-images.githubusercontent.com/69997420/176274921-1218ff76-a847-47a4-b7bd-4107cd5c5d0d.png)
+# June 27. 2022 - Low/High Fidelity Design Update
+##### Homepage: 
+##### About Section: 
+##### Browse Section: 
+##### Account Section: 
+##### Navigation Drop Down:
+##### Extra Overlays/Buttons: 
+##### Footer Content:
