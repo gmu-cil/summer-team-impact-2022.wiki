@@ -559,32 +559,60 @@ https://www.jstor.org/stable/2057771?searchText=chinese+anti-rightist+movement&s
 #June 28, 2022 
 
 [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004616/About.Drop.Down.pdf)
+
 [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf)
+
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf)
+
 [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004623/About.pdf)
+
 [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf)
+
 [Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004625/Account.Drop.Down.pdf)
+
 [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf)
+
 [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf)
+
 [Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf)
+
 [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004630/ADMIN.view.of.Account.new.1.pdf)
+
 [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004631/ADMIN.view.of.Account.new.No.contributions.pdf)
+
 [Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004632/Appendix.Repositories.pdf)
+
 [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004633/Browse.Drop.Down.pdf)
+
 [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004634/Calendar.pdf)
+
 [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf)
+
 [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
+
 [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf)
+
 [Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004639/Forward.Repositories.pdf)
+
 [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
+
 [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004641/Log.out.overlay.pdf)
+
 [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004642/Log.out.with.visual.background.pdf)
+
 [Preface Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004643/Preface.Repositories.pdf)
+
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf)
+
 [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf)
+
 [Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004647/Publication.Notes.Repositories.pdf)
+
 [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf)
+
 [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004613/Resources.pdf)
+
 [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
+
 [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf)
 
