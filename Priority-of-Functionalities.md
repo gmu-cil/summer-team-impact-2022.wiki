@@ -7,13 +7,12 @@
 - All Admin pages function (Admin view works)
 - Home works
 ## F4:
-- Graphs can be generated from database data
+- Graphs can be generated from database data (project overview)
 - Account and edit pages account works
 - Log in and lout out works
 - Sign up works
+- gallery
 ## F5:
 - Team and resources pages work
-- Gallery
-- project info is filled in (home, about movement, project overview)
 ## F6:
 - Terms
