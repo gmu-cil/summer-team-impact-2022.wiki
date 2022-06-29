@@ -11,8 +11,8 @@
 - Account and edit pages account works
 - Log in and log out works
 - Sign up works
-- gallery
+- Gallery and its overlay/page view works
 ## F5:
 - Team and resources pages work
 ## F6:
-- Terms
+- Terms is accessible 
