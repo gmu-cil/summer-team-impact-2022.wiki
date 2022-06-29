@@ -9,7 +9,7 @@
 ## F4:
 - Graphs can be generated from database data (project overview)
 - Account and edit pages account works
-- Log in and lout out works
+- Log in and log out works
 - Sign up works
 - gallery
 ## F5:
