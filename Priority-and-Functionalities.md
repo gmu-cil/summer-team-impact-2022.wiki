@@ -36,7 +36,28 @@ UPLOAD CONTENT PAGE FUNCTIONALITY:[upload content page.pdf](https://github.com/g
 
 ### Files can be viewed (singularly)
 ### All Admin pages function (Admin view works)
+ADMIN VIEW OF ACCOUNT NEW FUNCTIONALITY: [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919850/ADMIN.view.of.Account.new.1.pdf)
+Account page (for ADMIN user):
+
+- This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" that all are linked to their overlays except "view public contributions", which is a page.
+
+- If the user has contributions this is what the page should look like and they should be clickable to open as a "file page"
+
+ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY: [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919847/ADMIN.view.of.Account.new.No.contributions.pdf)
+- This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" all are linked to their overlays except "view public contributions", which is a page.
+
+- If the admin user does not have any contributions, this is what the page should look like
+
 ### Home works
+HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919626/Home.before.Log.In.pdf)
+- Ability to search the archive.
+
+- View individual cases that are featured- by clicking "read more" underneath a case, it will open the full file.
+
+- Ability to click the button at the bottom of the page to take the user to the "about movement" page.
+
+- Preferably have the ability to click on the image of the timeline that will be embedded, and it show up as an overlay in the center of the screen
+
 ## F3:
 - Graphs can be generated from database data (project overview)
 - Account and edit pages account works
