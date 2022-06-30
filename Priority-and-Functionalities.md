@@ -7,15 +7,13 @@
 - Files can be viewed (singularly)
 - All Admin pages function (Admin view works)
 - Home works
-## F4:
+## F3:
 - Graphs can be generated from database data (project overview)
 - Account and edit pages account works
 - Log in and log out works
 - Sign up works
 - Gallery and its overlay/page view works
-## F5:
+## F4:
 - Team and resources pages work
-## F6:
+## F5:
 - Terms is accessible 
-# Functionalities of Each Page
-## Home Page
