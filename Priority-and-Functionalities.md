@@ -1,3 +1,4 @@
+# Priority of Functionalities
 ## F1: 
 - Website being able to fetch from database and give user the ability to view/read the fetched info
 ## F2:
@@ -16,3 +17,5 @@
 - Team and resources pages work
 ## F6:
 - Terms is accessible 
+# Functionalities of Each Page
+## Home Page
