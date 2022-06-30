@@ -59,12 +59,68 @@ HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/s
 - Preferably have the ability to click on the image of the timeline that will be embedded, and it show up as an overlay in the center of the screen
 
 ## F3:
-- Graphs can be generated from database data (project overview)
-- Account and edit pages account works
-- Log in and log out works
-- Sign up works
-- Gallery and its overlay/page view works
+### Graphs can be generated from database data (project overview)
+PROJECT OVERVIEW FUNCTIONALITY Project Overview Page Functionality: [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919606/Project.Overview.pdf)
+
+- The ability to click on the button "meet the team behind the research"
+
+- Graphs are to be generated based on input in the database
+
+### Account and edit pages account works
+ACCOUNT NEW FUNCTIONALITY: 
+[Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919854/Account.new.pdf)
+
+- This page should have 3 workable buttons: "edit account", "upload", and "log out" that is linked to their overlays
+
+- If the user has a contribution already, or more than one, it should be listed on this page and should be clickable to open as a "file page"
+
+ACCOUNT NEW WITH NO CONTRIBUTIONS FUNCTIONALITY: 
+[Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919851/Account.new.with.no.contributions.pdf)
+
+Account page (for normal users) but no contributions!:
+
+- This page should have 3 workable buttons: "edit account", "upload", and "log out" that is linked to their overlays
+
+- If the user does not have any contributions, this is what the page should look like
+
+### Log in and log out works
+LOG IN/SIGN-UP FUNCTIONALITY: [Login-Signup Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8905932/Login-Signup.Overlay.pdf)
+
+- When clicking the "Log in/Sign-up" button located on the top-right corner of the navigation bar, an overlay with a dark background will appear where the user has the ability to log in or create an account to be able to upload on the website.
+
+- User has the option to log in/create an account by email or through Google or Facebook.
+
+- Error messages is also included with a forget password overlay
+
+LOG OUT FUNCTIONALITY : [Logout.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919624/Logout.pdf)
+
+- This log-out is a drop down option (in addition to using a "log out" button on the account page
+
+- By clicking this drop down, an overlay will pop up allowing the user to choose if they wish to log out or not
+
+LOG OUT OVERLAY FUNCTIONALITY : [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919623/Log.out.overlay.pdf)
+
+
+- This overlay will pop up if a user clicks the log out drop down or if the user clicks the "log out" button on the account page
+
+- This overlay should allow users to log out or not
+
+- The screen behind this overlay should be dark blue: R:12 G:19 B:48, Opacity 50%- if possible (as with all other regular overlays that act as a small page)
+
+### Sign up works
+### Gallery and its overlay/page view works
+
 ## F4:
-- Team and resources pages work
+### Team and resources pages work
+
+RESOURCES FUNCTIONALITY: 
+[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919596/Resources.pdf)
+
+- Have hyperlinks to all resources that will be listed, the purpose of this is to educate the public and give them the ability to go to other sites that can potentially give them more information.
+
+
 ## F5:
-- Terms is accessible 
+### Terms is accessible 
+TERMS AND CONDITIONS FUNCTIONALITY: [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903816/Terms.and.Conditions.pdf)
+
+- Access the "Terms and Condition" page from the footer.
