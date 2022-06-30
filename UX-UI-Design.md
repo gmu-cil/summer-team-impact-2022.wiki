@@ -122,14 +122,6 @@ The error message on the "edit password overlay" will pop up on the same overlay
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # June 14, 2022 - Functionality Index
-
-# Functionality Index
-# Functionality Index
-# Functionality Index
-# Functionality Index
-# Functionality Index
-# Functionality Index
-
 # A 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
