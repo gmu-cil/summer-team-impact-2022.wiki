@@ -13,7 +13,11 @@ BROWSE ARCHIVE FUNCTIONALITY: [Browse Archive (List View).pdf](https://github.co
 - The archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Search Results: 41,240) Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether.
 
 ### Request forms work (upload, add, delete)
-UPLOAD CONTENT PAGE FUNCTIONALITY:[Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9030671/Upload.request.pdf)
+UPLOAD CONTENT PAGE FUNCTIONALITY: [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9031443/Upload.request.pdf)
+
+UPLAOD WITH IMAGE: [Upload request with image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9031464/Upload.request.with.image.pdf)
+
+UPLOAD WITH ERROR: [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9031467/Upload.request.error.pdf)
 
 - User can type name manually
 
@@ -31,9 +35,11 @@ UPLOAD CONTENT PAGE FUNCTIONALITY:[Upload request.pdf](https://github.com/gmu-ci
 
 - User can upload an image
 
-- User can click the "clear" button and it should clear all boxes that were filled out on the page
+- User can click the "clear" button and it should clear all boxes that were filled out on the page (including image, description, event, and memoir)
 
 - User can click the "submit" button and it should save all contents in boxes that were filled out, and this submission will go to the public contributions page for the admin to approve
+
+- User will see error messages if required fields are not all filled out
 
 ### Files can be viewed (singularly)
 ### All Admin pages function (Admin view works)
