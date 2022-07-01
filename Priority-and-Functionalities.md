@@ -13,7 +13,8 @@ BROWSE ARCHIVE FUNCTIONALITY: [Browse Archive (List View).pdf](https://github.co
 - The archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Search Results: 41,240) Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether.
 
 ### Request forms work (upload, add, delete)
-UPLOAD CONTENT PAGE FUNCTIONALITY:[upload content page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919592/upload.content.page.pdf)
+UPLOAD CONTENT PAGE FUNCTIONALITY:[Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9030671/Upload.request.pdf)
+
 - User can type name manually
 
 - User can use drop down selection for occupation
