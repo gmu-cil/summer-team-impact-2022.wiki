@@ -54,6 +54,9 @@ ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY: [ADMIN view of Account new
 - This page should have 4 workable buttons: "edit account", "upload", "log out", and "View Public Contributions" all are linked to their overlays except "view public contributions", which is a page.
 
 - If the admin user does not have any contributions, this is what the page should look like
+ADMIN PUBLIC CONTRIBUTIONS....
+
+ADMIN EDIT FILE PPAGE.....
 
 ### Home works
 HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919626/Home.before.Log.In.pdf)
