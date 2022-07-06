@@ -562,9 +562,7 @@ Account page (for ADMIN user):
 
 # July 6, 2022 - Design Update
 ##### Collections: [Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055755/Browse.Collections.pdf)
-##### Collections Files (victim profile): 
-[Victim-Files.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055780/Victim-Files.pdf)
-[Victim-Files (HTML Version).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055784/Victim-Files.Version.2.pdf)
+##### Collections Files (victim profile): [Victim-Files.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055780/Victim-Files.pdf) | [Victim-Files (HTML Version).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055784/Victim-Files.Version.2.pdf)
 
 
 
