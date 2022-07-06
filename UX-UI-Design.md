@@ -559,3 +559,13 @@ Account page (for ADMIN user):
 ##### Footer Content: [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004815/Terms.and.Conditions.pdf)
 
 ------------------------------------------------------------------------------------------------------------------------------------------
+
+# July 6, 2022 - Design Update
+##### Collections: [Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055755/Browse.Collections.pdf)
+##### Collections Files (victim profile): 
+[Victim-Files.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055780/Victim-Files.pdf)
+[Victim-Files (HTML Version).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055784/Victim-Files.Version.2.pdf)
+
+
+
+
