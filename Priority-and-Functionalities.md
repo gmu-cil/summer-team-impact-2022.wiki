@@ -12,12 +12,15 @@ BROWSE ARCHIVE FUNCTIONALITY: [Browse Archive (List View).pdf](https://github.co
 
 - The archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Search Results: 41,240) Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether.
 
-### Request forms work (upload, add, delete)
-UPLOAD CONTENT PAGE FUNCTIONALITY: [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9031443/Upload.request.pdf)
+### Request forms work (upload & modification)
+UPLOAD CONTENT PAGE FUNCTIONALITY: 
+[Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055446/Upload.request.pdf)
 
-UPLAOD WITH IMAGE: [Upload request with image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9031464/Upload.request.with.image.pdf)
+UPLAOD WITH IMAGE: 
+[Upload request with image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055447/Upload.request.with.image.pdf)
 
-UPLOAD WITH ERROR: [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9031467/Upload.request.error.pdf)
+UPLOAD WITH ERROR: 
+[Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055449/Upload.request.error.pdf)
 
 - User can type name manually
 
@@ -41,6 +44,10 @@ UPLOAD WITH ERROR: [Upload request error.pdf](https://github.com/gmu-cil/summer-
 
 - User will see error messages if required fields are not all filled out
 
+MODIFICATION REQUEST FORM (TEXT BOXES):
+[modification request form.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055480/modification.request.form.pdf)
+
+
 ### Files can be viewed (singularly)
 ### All Admin pages function (Admin view works)
 ADMIN VIEW OF ACCOUNT NEW FUNCTIONALITY: [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919850/ADMIN.view.of.Account.new.1.pdf)
@@ -55,7 +62,13 @@ ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY: [ADMIN view of Account new
 
 - If the admin user does not have any contributions, this is what the page should look like
 
-ADMIN PUBLIC CONTRIBUTIONS....
+ADMIN CONTRIBUTIONS:
+
+PUBLIC CONTRIBUTIONS : [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055497/Public.Contributions.Admin.view.pdf)
+
+ACCEPTED CONTRIBUTIONS : [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055494/Accepted.Contributions.pdf)
+
+REJECTED CONTRIBUTIONS : [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055493/Rejected.Contributions.pdf)
 
 ADMIN EDIT FILE PPAGE.....
 
