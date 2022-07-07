@@ -1,6 +1,11 @@
 # Priority of Functionalities
-## F1: 
-### Website being able to fetch from database and give user the ability to view/read the fetched info
+## Priority 1: 
+- On the Home page, all the users should be able to see HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919626/Home.before.Log.In.pdf)
+- On the Home page, all the users need to be able to search the archive based on X and Y. 
+- On the Home page, all the users need to be able to view individual cases that are featured- by clicking "read more" underneath a case, it will open the full file in PDF. 
+- Ability to click the button at the bottom of the page to take the user to the "about movement" page.
+- Preferably have the ability to click on the image of the timeline that will be embedded, and it show up as an overlay in the center of the screen
+
 ## F2:
 ### Collections (Archive) Filter works
 BROWSE ARCHIVE FUNCTIONALITY: [Browse Archive (List View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8902863/Browse.Archive.List.View.pdf) | [Browse Archive (Grid View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8903761/Browse.Archive.Grid.View.pdf)
@@ -72,15 +77,6 @@ REJECTED CONTRIBUTIONS : [Rejected Contributions.pdf](https://github.com/gmu-cil
 
 ADMIN EDIT FILE PPAGE.....
 
-### Home works
-HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919626/Home.before.Log.In.pdf)
-- Ability to search the archive.
-
-- View individual cases that are featured- by clicking "read more" underneath a case, it will open the full file.
-
-- Ability to click the button at the bottom of the page to take the user to the "about movement" page.
-
-- Preferably have the ability to click on the image of the timeline that will be embedded, and it show up as an overlay in the center of the screen
 
 ## F3:
 ### Graphs can be generated from database data (project overview)
