@@ -7,6 +7,8 @@
 Sites for information 
 - https://factsanddetails.com/china/cat2/sub6/item1153.html (this site has info on the 100 flowers campaign/ period and the anti-rightists movement/ campaign)
 - https://www.newworldencyclopedia.org/entry/History_of_Chinese_art#Communist_art_.281950-1980s.29  (this site has information on chinese art and artists during Mao's reign, including during the anti-rightists movement) "Art was treated as a vehicle for ideology. Artists who did not comply with government policies were punished and sent to rural areas to be “re-educated” as farmers. During Mao Zedong's Cultural Revolution, art schools were closed, and publication of art journals and major art exhibitions ceased. Many artists and intellectuals were exiled, lynched or imprisoned."
+- https://schoolshistory.org.uk/topics/world-history/mao-china-c-1930-1976/ (this site has more info on ccp and Mao Zedong in regards to the purpose behind the Anti-"rightist" movement)
+- https://infogalactic.com/info/Anti-Rightist_Movement (very basic background info on the movement)
 
 # Meetings
 - Weekly meetings: Every Wednesday at 10:15 AM. 
