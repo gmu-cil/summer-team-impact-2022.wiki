@@ -5,7 +5,7 @@
 4. FILE: File is the template that is populated by individual victims (we add) and contributions added by the public
 5. ACCOUNT: Account is a page for users who create an account with the website, where they can see past contributions, this page also includes links (by buttons) to the request to upload, request to delete, edit their account, and to log out
 
-### SECOND 5 PRIORITY PAGES
+### second 5 priority pages
 1. HOME : The first page users see when coming to the website. This page includes a search bar that searches the archive collection, 15 featured victims (only 3 of which are visible to the user at a time), text about the website and movement itself, and an image of the movement timeline.
 This page can be accessed from any page via the "Home" button in the 1st tier nav bar.
 2. PROJECT OVERVIEW : This page will display our data in the form of graphs (that populates in real-time). It also will include text out this project and about the results from our research/data found.
