@@ -9,6 +9,10 @@ Sites for information
 - https://www.newworldencyclopedia.org/entry/History_of_Chinese_art#Communist_art_.281950-1980s.29  (this site has information on chinese art and artists during Mao's reign, including during the anti-rightists movement) "Art was treated as a vehicle for ideology. Artists who did not comply with government policies were punished and sent to rural areas to be “re-educated” as farmers. During Mao Zedong's Cultural Revolution, art schools were closed, and publication of art journals and major art exhibitions ceased. Many artists and intellectuals were exiled, lynched or imprisoned."
 - https://schoolshistory.org.uk/topics/world-history/mao-china-c-1930-1976/ (this site has more info on ccp and Mao Zedong in regards to the purpose behind the Anti-"rightist" movement)
 - https://infogalactic.com/info/Anti-Rightist_Movement (very basic background info on the movement)
+- https://www-proquest-com.mutex.gmu.edu/docview/195099780?pq-origsite=primo&accountid=14541 (This document has general/inside information about the experience of imprisonments and traumas of Chinese victims in labor camps during the 1950s and 1960s, China.)
+- https://www-jstor-org.mutex.gmu.edu/stable/45295246?sid=primo&seq=1 (This PDF is about the "cultural trauma" experienced by the falsely accused "Rightist" from the Jiabiangou Laojiao Camp.)
+- https://www-proquest-com.mutex.gmu.edu/docview/315315330?pq-origsite=primo
+- https://web-s-ebscohost-com.mutex.gmu.edu/ehost/pdfviewer/pdfviewer?vid=0&sid=535a70e8-d41c-46a1-a8b6-e18c7501f163%40redis
 
 # Meetings
 - Weekly meetings: Every Wednesday at 10:15 AM. 
