@@ -1,5 +1,5 @@
 # Priority of Functionalities
-## Priority 1 (5 most important pages now): 
+## Priority 1 (most important pages now): 
 - On the Home page, all the users should be able to see HOME PAGE FUNCTIONALITY: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/8919626/Home.before.Log.In.pdf)
 - On the Home page, all the users need to be able to search the archive based on X and Y. 
 - On the Home page, all the users need to be able to view individual cases that are featured- by clicking "read more" underneath a case, it will open the full file in PDF. 
