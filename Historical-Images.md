@@ -9,3 +9,5 @@
 ![20080218-anti rightis osu](https://user-images.githubusercontent.com/70219450/173665683-279a229b-c422-421b-9c59-5b61939a79b2.jpg)
 ![20111031-laogai Museum  slide](https://user-images.githubusercontent.com/70219450/173665685-e73159b0-816c-44df-8d60-4bf39219ff32.jpg)
 ![20111031-wikicommons Anti-Rightist Movement](https://user-images.githubusercontent.com/70219450/173665686-b2018d92-6ffd-4bfa-acec-3bca3a8c0a32.jpg)
+![Savagely attack to hurt the rightists elements, to protect the results of socialism 1957](https://user-images.githubusercontent.com/70219450/178313742-369ac51c-c8fb-4638-bda5-8a9eb4e24c70.jpg) " Savagely attack to hurt the rightists elements, to protect the results of socialism " 1957, October. Publisher: Changjiang wenyi chubanshe (长江文艺出版社) Landsberger Collection https://chineseposters.net/posters/e15-669
+
