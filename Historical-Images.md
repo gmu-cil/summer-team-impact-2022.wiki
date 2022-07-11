@@ -42,6 +42,11 @@
 
 
 ![20080218-anti rightis osu](https://user-images.githubusercontent.com/70219450/173665683-279a229b-c422-421b-9c59-5b61939a79b2.jpg)
+#### TITLE: Anti-rightist campaign
+#### DETAILS: N/A
+#### DATE: N/A
+#### SOURCE: 
+- Source Link: https://factsanddetails.com/china/cat2/sub6/item1153.html#chapter-8
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
