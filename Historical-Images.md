@@ -18,14 +18,38 @@
 
 ![20111031-laogai Museum  slide](https://user-images.githubusercontent.com/70219450/173665685-e73159b0-816c-44df-8d60-4bf39219ff32.jpg)
 
-![20111031-wikicommons Anti-Rightist Movement](https://user-images.githubusercontent.com/70219450/173665686-b2018d92-6ffd-4bfa-acec-3bca3a8c0a32.jpg) One of many 1950s Chinese parades showing support for the communist political movement. From Infogalactic: the planetary knowledge core https://infogalactic.com/info/File:Anti-Rightist_Movement.jpg
+![20111031-wikicommons Anti-Rightist Movement](https://user-images.githubusercontent.com/70219450/173665686-b2018d92-6ffd-4bfa-acec-3bca3a8c0a32.jpg) 
+#### TITLE : N/A
+#### DETAILS: One of many 1950s Chinese parades showing support for the communist political movement. 
+#### DATE: N/A
+#### SOURCE: From Infogalactic: the planetary knowledge core 
+- Source Link https://infogalactic.com/info/File:Anti-Rightist_Movement.jpg
 
-![Savagely attack to hurt the rightists elements, to protect the results of socialism 1957](https://user-images.githubusercontent.com/70219450/178313742-369ac51c-c8fb-4638-bda5-8a9eb4e24c70.jpg) " Savagely attack to hurt the rightists elements, to protect the results of socialism " 1957, October. Publisher: Changjiang wenyi chubanshe (长江文艺出版社) Landsberger Collection https://chineseposters.net/posters/e15-669
+![Savagely attack to hurt the rightists elements, to protect the results of socialism 1957](https://user-images.githubusercontent.com/70219450/178313742-369ac51c-c8fb-4638-bda5-8a9eb4e24c70.jpg) 
+#### TITLE: " Savagely attack to hurt the rightists elements, to protect the results of socialism " 
+#### DETAILS: 
+- Publisher: Changjiang wenyi chubanshe (长江文艺出版社) 
+#### DATE:  1957, October. 
+#### SOURCE: Chineseposters.net
+- Source link: https://chineseposters.net/posters/e15-669
 
-![Smash the rightist's furious attacks! - Defend the construction of socialism!](https://user-images.githubusercontent.com/70219450/178315309-cffd4a5c-0c71-486b-9c23-389db939929b.jpg) "Smash the rightist's furious attacks! - Defend the construction of socialism!" 1957, September. Publisher : Shanghai renmin meishu chubanshe (上海人民美术出版社) Private collection https://chineseposters.net/posters/pc-1957-012-013
+
+![Smash the rightist's furious attacks! - Defend the construction of socialism!](https://user-images.githubusercontent.com/70219450/178315309-cffd4a5c-0c71-486b-9c23-389db939929b.jpg)
+#### TITLE:  "Smash the rightist's furious attacks! - Defend the construction of socialism!"
+#### DETAILS: 
+- Publisher : Shanghai renmin meishu chubanshe (上海人民美术出版社)
+#### DATE: 1957, September.
+#### SOURCE : Chineseposters.net
+- Source Link: https://chineseposters.net/posters/pc-1957-012-013
 
 
-<img width="529" alt="propaganda poster from the active rightist of 1957 and their legacy" src="https://user-images.githubusercontent.com/70219450/178319104-69939cfe-f2dd-4297-b8a9-1dbbd04323d0.PNG"> "Root out and publicly expose the counter-revolutionary revisionist" From The "Active Rightists" of 1957 and Their Legacy: "Right-wing Intellectuals," Revisionists, and Rights Defenders  https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/24052853
+<img width="529" alt="propaganda poster from the active rightist of 1957 and their legacy" src="https://user-images.githubusercontent.com/70219450/178319104-69939cfe-f2dd-4297-b8a9-1dbbd04323d0.PNG"> 
+#### TITLE: "Root out and publicly expose the counter-revolutionary revisionist" From The 
+#### DETAILS: Published by: French Centre for Research on Contemporary China
+#### DATE N/A
+#### SOURCE: China Perspectives , 2007, No. 4 (72) (2007), pp. 39-50 
+-Source LINK:  https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/24052853 
+
 
 
 
