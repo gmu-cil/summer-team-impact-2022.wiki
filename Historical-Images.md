@@ -3,23 +3,53 @@
 
 ![58061742eebdc](https://user-images.githubusercontent.com/70219450/173665670-6e9cab18-80a1-4d19-ad9b-ca158e0c2827.jpg)
 
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ![58067945b634c](https://user-images.githubusercontent.com/70219450/173665672-b2ad70e5-ae0e-4fe0-925e-802a8f1b26fa.jpg)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 
 ![58067945c616f](https://user-images.githubusercontent.com/70219450/173665674-dc22e400-e935-44de-ba86-c5ee58fd9e6e.jpg)
 
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ![58067945c1799](https://user-images.githubusercontent.com/70219450/173665675-67e63730-f112-4543-9e7c-76472aad28f4.jpg)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 
 ![58067945cdc3e](https://user-images.githubusercontent.com/70219450/173665679-07df63cb-c8e5-4a3f-8a4a-4b5c0a045b36.jpg)
 
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ![580617430e094](https://user-images.githubusercontent.com/70219450/173665680-9722dbe4-5238-406b-bbc3-d551bdb87077.jpg)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 
 ![5806191d69b94](https://user-images.githubusercontent.com/70219450/173665681-8fed6742-f005-4161-81c7-5f6d1278b820.jpg)
 
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ![5806191d82a9b](https://user-images.githubusercontent.com/70219450/173665682-574dd5bd-23aa-4445-ba2e-ecfaab015a85.jpg) 
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 
 ![20080218-anti rightis osu](https://user-images.githubusercontent.com/70219450/173665683-279a229b-c422-421b-9c59-5b61939a79b2.jpg)
 
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ![20111031-laogai Museum  slide](https://user-images.githubusercontent.com/70219450/173665685-e73159b0-816c-44df-8d60-4bf39219ff32.jpg)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 
 ![20111031-wikicommons Anti-Rightist Movement](https://user-images.githubusercontent.com/70219450/173665686-b2018d92-6ffd-4bfa-acec-3bca3a8c0a32.jpg) 
 
@@ -29,6 +59,9 @@
 #### DATE: N/A
 #### SOURCE: From Infogalactic: the planetary knowledge core 
 - Source Link https://infogalactic.com/info/File:Anti-Rightist_Movement.jpg
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 
 ![Savagely attack to hurt the rightists elements, to protect the results of socialism 1957](https://user-images.githubusercontent.com/70219450/178313742-369ac51c-c8fb-4638-bda5-8a9eb4e24c70.jpg) 
 
@@ -40,6 +73,9 @@
 - Source link: https://chineseposters.net/posters/e15-669
 
 
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ![Smash the rightist's furious attacks! - Defend the construction of socialism!](https://user-images.githubusercontent.com/70219450/178315309-cffd4a5c-0c71-486b-9c23-389db939929b.jpg)
 
 #### TITLE:  "Smash the rightist's furious attacks! - Defend the construction of socialism!"
@@ -49,6 +85,7 @@
 #### SOURCE : Chineseposters.net
 - Source Link: https://chineseposters.net/posters/pc-1957-012-013
 
+--------------------------------------------------------------------------------------------------------------------------------------------
 
 <img width="529" alt="propaganda poster from the active rightist of 1957 and their legacy" src="https://user-images.githubusercontent.com/70219450/178319104-69939cfe-f2dd-4297-b8a9-1dbbd04323d0.PNG"> 
 
