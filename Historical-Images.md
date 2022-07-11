@@ -28,7 +28,8 @@
 ![20111031-wikicommons Anti-Rightist Movement](https://user-images.githubusercontent.com/70219450/173665686-b2018d92-6ffd-4bfa-acec-3bca3a8c0a32.jpg) 
 
 #### TITLE : N/A
-#### DETAILS: One of many 1950s Chinese parades showing support for the communist political movement. 
+#### DETAILS:
+- One of many 1950s Chinese parades showing support for the communist political movement. 
 #### DATE: N/A
 #### SOURCE: From Infogalactic: the planetary knowledge core 
 - Source Link https://infogalactic.com/info/File:Anti-Rightist_Movement.jpg
@@ -56,7 +57,8 @@
 <img width="529" alt="propaganda poster from the active rightist of 1957 and their legacy" src="https://user-images.githubusercontent.com/70219450/178319104-69939cfe-f2dd-4297-b8a9-1dbbd04323d0.PNG"> 
 
 #### TITLE: "Root out and publicly expose the counter-revolutionary revisionist" 
-#### DETAILS: Published by: French Centre for Research on Contemporary China
+#### DETAILS:
+- Published by: French Centre for Research on Contemporary China
 #### DATE N/A
 #### SOURCE: China Perspectives , 2007, No. 4 (72) (2007), pp. 39-50 
 -Source LINK:  https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/24052853 
