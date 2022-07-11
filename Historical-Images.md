@@ -55,7 +55,7 @@
 
 #### TITLE : N/A
 #### DETAILS:
-- One of many 1950s Chinese parades showing support for the communist political movement. 
+- "One of many 1950s Chinese parades showing support for the communist political movement." - Infogalactic: the planetary knowledge core 
 #### DATE: N/A
 #### SOURCE: From Infogalactic: the planetary knowledge core 
 - Source Link https://infogalactic.com/info/File:Anti-Rightist_Movement.jpg
