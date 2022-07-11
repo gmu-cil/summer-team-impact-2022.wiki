@@ -25,7 +25,7 @@
 ![Smash the rightist's furious attacks! - Defend the construction of socialism!](https://user-images.githubusercontent.com/70219450/178315309-cffd4a5c-0c71-486b-9c23-389db939929b.jpg) "Smash the rightist's furious attacks! - Defend the construction of socialism!" 1957, September. Publisher : Shanghai renmin meishu chubanshe (上海人民美术出版社) Private collection https://chineseposters.net/posters/pc-1957-012-013
 
 
-<img width="529" alt="propaganda poster from the active rightist of 1957 and their legacy" src="https://user-images.githubusercontent.com/70219450/178319104-69939cfe-f2dd-4297-b8a9-1dbbd04323d0.PNG"> "Root out and publicly expose the counter-revolutionary revisionist" https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/24052853
+<img width="529" alt="propaganda poster from the active rightist of 1957 and their legacy" src="https://user-images.githubusercontent.com/70219450/178319104-69939cfe-f2dd-4297-b8a9-1dbbd04323d0.PNG"> "Root out and publicly expose the counter-revolutionary revisionist" From The "Active Rightists" of 1957 and Their Legacy: "Right-wing Intellectuals," Revisionists, and Rights Defenders  https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/24052853
 
 
 
