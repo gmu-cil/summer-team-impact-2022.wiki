@@ -1,3 +1,10 @@
+### CAPTIONS FORMAT- BOTH IN GITHUB AND IN THE MOCKUP:
+#### TITLE
+#### DETAILS
+#### DATE
+#### SOURCE
+
+
 ![58061742eebdc](https://user-images.githubusercontent.com/70219450/173665670-6e9cab18-80a1-4d19-ad9b-ca158e0c2827.jpg)
 
 ![58067945b634c](https://user-images.githubusercontent.com/70219450/173665672-b2ad70e5-ae0e-4fe0-925e-802a8f1b26fa.jpg)
@@ -19,6 +26,7 @@
 ![20111031-laogai Museum  slide](https://user-images.githubusercontent.com/70219450/173665685-e73159b0-816c-44df-8d60-4bf39219ff32.jpg)
 
 ![20111031-wikicommons Anti-Rightist Movement](https://user-images.githubusercontent.com/70219450/173665686-b2018d92-6ffd-4bfa-acec-3bca3a8c0a32.jpg) 
+
 #### TITLE : N/A
 #### DETAILS: One of many 1950s Chinese parades showing support for the communist political movement. 
 #### DATE: N/A
@@ -26,6 +34,7 @@
 - Source Link https://infogalactic.com/info/File:Anti-Rightist_Movement.jpg
 
 ![Savagely attack to hurt the rightists elements, to protect the results of socialism 1957](https://user-images.githubusercontent.com/70219450/178313742-369ac51c-c8fb-4638-bda5-8a9eb4e24c70.jpg) 
+
 #### TITLE: " Savagely attack to hurt the rightists elements, to protect the results of socialism " 
 #### DETAILS: 
 - Publisher: Changjiang wenyi chubanshe (长江文艺出版社) 
@@ -35,6 +44,7 @@
 
 
 ![Smash the rightist's furious attacks! - Defend the construction of socialism!](https://user-images.githubusercontent.com/70219450/178315309-cffd4a5c-0c71-486b-9c23-389db939929b.jpg)
+
 #### TITLE:  "Smash the rightist's furious attacks! - Defend the construction of socialism!"
 #### DETAILS: 
 - Publisher : Shanghai renmin meishu chubanshe (上海人民美术出版社)
@@ -44,7 +54,8 @@
 
 
 <img width="529" alt="propaganda poster from the active rightist of 1957 and their legacy" src="https://user-images.githubusercontent.com/70219450/178319104-69939cfe-f2dd-4297-b8a9-1dbbd04323d0.PNG"> 
-#### TITLE: "Root out and publicly expose the counter-revolutionary revisionist" From The 
+
+#### TITLE: "Root out and publicly expose the counter-revolutionary revisionist" 
 #### DETAILS: Published by: French Centre for Research on Contemporary China
 #### DATE N/A
 #### SOURCE: China Perspectives , 2007, No. 4 (72) (2007), pp. 39-50 
