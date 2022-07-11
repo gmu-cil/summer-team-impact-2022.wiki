@@ -14,6 +14,9 @@ Sites for information
 - https://www-proquest-com.mutex.gmu.edu/docview/315315330?pq-origsite=primo
 - https://web-s-ebscohost-com.mutex.gmu.edu/ehost/pdfviewer/pdfviewer?vid=0&sid=535a70e8-d41c-46a1-a8b6-e18c7501f163%40redis
 - Banished to the Great Northern Wilderness: Political Exile and Re-education in Mao’s China (https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/10.7591/j.ctt1w6tfxm.6 ) this book includes more details on what a rightist is (and what Mao considered them), it also includes a map of labor farms
+WANG, N. (2017). [Map]. In Banished to the Great Northern Wilderness: Political Exile and Re-education in Mao’s China (pp. 2–2). Cornell University Press. http://www.jstor.org/stable/10.7591/j.ctt1w6tfxm.4
+- The "Active Rightists" of 1957 and Their Legacy: "Right-wing Intellectuals," Revisionists, and Rights Defenders ( https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/24052853 ) This article includes propaganda posters.
+ZIMING, C., & Mason, C. (2007). The “Active Rightists” of 1957 and Their Legacy: “Right-wing Intellectuals,” Revisionists, and Rights Defenders. China Perspectives, 4 (72), 39–50. http://www.jstor.org/stable/24052853
 
 # Meetings
 - Weekly meetings: Every Wednesday at 10:15 AM. 
