@@ -1,5 +1,5 @@
 ### CAPTIONS FORMAT- BOTH IN GITHUB AND IN THE MOCKUP:
-#### IMAGE, TITLE, DETAILS, DATE, SOURCE
+#### IMAGE, TITLE, DETAILS, SOURCE
 
 ![58061742eebdc](https://user-images.githubusercontent.com/70219450/173665670-6e9cab18-80a1-4d19-ad9b-ca158e0c2827.jpg)
 
@@ -49,7 +49,6 @@
 ![20080218-anti rightis osu](https://user-images.githubusercontent.com/70219450/173665683-279a229b-c422-421b-9c59-5b61939a79b2.jpg)
 #### TITLE: Anti-rightist campaign
 #### DETAILS: N/A
-#### DATE: N/A
 #### SOURCE: 
 - Source Link: https://factsanddetails.com/china/cat2/sub6/item1153.html#chapter-8
 
@@ -66,7 +65,6 @@
 #### TITLE : N/A
 #### DETAILS:
 - "One of many 1950s Chinese parades showing support for the communist political movement." - Infogalactic: the planetary knowledge core 
-#### DATE: N/A
 #### SOURCE: From Infogalactic: the planetary knowledge core 
 - Source Link https://infogalactic.com/info/File:Anti-Rightist_Movement.jpg
 
@@ -78,7 +76,7 @@
 #### TITLE: " Savagely attack to hurt the rightists elements, to protect the results of socialism " 
 #### DETAILS: 
 - Publisher: Changjiang wenyi chubanshe (长江文艺出版社) 
-#### DATE:  1957, October. 
+- Date: 1957, October. 
 #### SOURCE: Chineseposters.net
 - Source link: https://chineseposters.net/posters/e15-669
 
@@ -91,7 +89,7 @@
 #### TITLE:  "Smash the rightist's furious attacks! - Defend the construction of socialism!"
 #### DETAILS: 
 - Publisher : Shanghai renmin meishu chubanshe (上海人民美术出版社)
-#### DATE: 1957, September.
+- Date: 1957, September.
 #### SOURCE : Chineseposters.net
 - Source Link: https://chineseposters.net/posters/pc-1957-012-013
 
@@ -102,7 +100,6 @@
 #### TITLE: "Root out and publicly expose the counter-revolutionary revisionist" 
 #### DETAILS:
 - Published by: French Centre for Research on Contemporary China
-#### DATE N/A
 #### SOURCE: China Perspectives , 2007, No. 4 (72) (2007), pp. 39-50 
 -Source LINK:  https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/24052853 
 
