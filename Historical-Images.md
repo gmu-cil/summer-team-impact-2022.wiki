@@ -27,6 +27,11 @@
 
 
 ![580617430e094](https://user-images.githubusercontent.com/70219450/173665680-9722dbe4-5238-406b-bbc3-d551bdb87077.jpg)
+#### Title: 
+#### DETAILS: 
+- Mao Reading Hundred Flowers Comments
+#### SOURCE : factsanddetails.com
+- Source Link: https://factsanddetails.com/china/cat2/sub6/item1153.html#chapter-8
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
