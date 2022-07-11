@@ -3,6 +3,16 @@
 
    Browse Archive is the search page, with the list of victims (we add) and contributions added by the public.
 
+- On the Browse Archive page, all users can use a search bar search up victim names
+
+- On the Browse Archive page, all users can use the filter function to help narrow down search results and find specific groups of people. Once done, they can click "Submit" to generate results or click the "clear" button to reset their filter selections.
+
+- On the Browse Archive page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount per page (50, 100, 150). This filter section is automatically generated once an input is selected. "List" and "50" results are the default input.
+
+- On the Browse Archive page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Search Results: 41,240) Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether.
+
+
+
 2. PUBLIC CONTRIBUTIONS: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf)
 
 
