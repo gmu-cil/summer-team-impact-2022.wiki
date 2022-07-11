@@ -1,9 +1,5 @@
 ### CAPTIONS FORMAT- BOTH IN GITHUB AND IN THE MOCKUP:
-#### TITLE
-#### DETAILS
-#### DATE
-#### SOURCE
-
+#### IMAGE, TITLE, DETAILS, DATE, SOURCE
 
 ![58061742eebdc](https://user-images.githubusercontent.com/70219450/173665670-6e9cab18-80a1-4d19-ad9b-ca158e0c2827.jpg)
 
