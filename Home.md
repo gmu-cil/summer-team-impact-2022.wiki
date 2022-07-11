@@ -13,6 +13,7 @@ Sites for information
 - https://www-jstor-org.mutex.gmu.edu/stable/45295246?sid=primo&seq=1 (This PDF is about the "cultural trauma" experienced by the falsely accused "Rightist" from the Jiabiangou Laojiao Camp.)
 - https://www-proquest-com.mutex.gmu.edu/docview/315315330?pq-origsite=primo
 - https://web-s-ebscohost-com.mutex.gmu.edu/ehost/pdfviewer/pdfviewer?vid=0&sid=535a70e8-d41c-46a1-a8b6-e18c7501f163%40redis
+- Banished to the Great Northern Wilderness: Political Exile and Re-education in Mao’s China (https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/10.7591/j.ctt1w6tfxm.6 ) this book includes more details on what a rightist is (and what Mao considered them), it also includes a map of labor farms
 
 # Meetings
 - Weekly meetings: Every Wednesday at 10:15 AM. 
