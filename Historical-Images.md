@@ -11,3 +11,7 @@
 ![20111031-wikicommons Anti-Rightist Movement](https://user-images.githubusercontent.com/70219450/173665686-b2018d92-6ffd-4bfa-acec-3bca3a8c0a32.jpg)
 ![Savagely attack to hurt the rightists elements, to protect the results of socialism 1957](https://user-images.githubusercontent.com/70219450/178313742-369ac51c-c8fb-4638-bda5-8a9eb4e24c70.jpg) " Savagely attack to hurt the rightists elements, to protect the results of socialism " 1957, October. Publisher: Changjiang wenyi chubanshe (长江文艺出版社) Landsberger Collection https://chineseposters.net/posters/e15-669
 
+![Smash the rightist's furious attacks! - Defend the construction of socialism!](https://user-images.githubusercontent.com/70219450/178315309-cffd4a5c-0c71-486b-9c23-389db939929b.jpg) "Smash the rightist's furious attacks! - Defend the construction of socialism!" 1957, September. Publisher : Shanghai renmin meishu chubanshe (上海人民美术出版社) Private collection https://chineseposters.net/posters/pc-1957-012-013
+
+
+
