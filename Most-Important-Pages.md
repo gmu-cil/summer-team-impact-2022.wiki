@@ -69,7 +69,8 @@ This page is accessed by Admin once on a victim "file" page, by clicking the but
 This page is accessed through the 1st tier nav bar "Browse" dropdown
 
 ### Reference
-##### Homepage: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
+##### Homepage: 
+[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
 
 ##### About Section: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004623/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004613/Resources.pdf)
 
