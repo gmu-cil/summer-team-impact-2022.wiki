@@ -18,13 +18,28 @@
 
    Public Contributions is the admin view of all three types of requests that a public user can submit a form for
 
+- On the Public Contributions page, the admin user can see all public contributions(New, Accepted, Rejected). 
+
+- On the Public Contributions page, the admin user can edit, accept and delete the new public contribution.
+  
+
 3. REQUEST FORM: Upload/Request Form: [Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf) | [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf) | [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf) | [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
 
    Request consists of the 3 forms:  upload, add, and delete that the public uses to contribute to the site
 
+- On the Request Form page, non-admin users can upload a new contribution through a form.
+
+- On the Request Form page, non-admin users can request to add or delete an existing profile through a form.
+
 4. FILE: [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) | [Archive File (User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004809/Archive.File.User.View.-.Example.Default.pdf) 
 
    File is the template that is populated by individual victims (we add) and contributions added by the public
+
+- On the Archive File page, all users can see the detailed information and description of per "rightes".
+
+- On the Archive File page, the admin user can accept, delete and edit the archive file.
+
+- On the Archive File page, the non-admin user can request to edit the archive file.
 
 5. ACCOUNT: (User) Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf)
 
