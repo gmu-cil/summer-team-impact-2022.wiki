@@ -44,7 +44,11 @@
 5. ACCOUNT: (User) Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf)
 
 
-   Account is a page for users who create an account with the website, where they can see past contributions, this page also includes links (by buttons) to the request to upload, request to delete, edit their account, and to log out
+   Account is a page for users who create an account with the website.
+
+- On the Account page, users with an account can edit account, request upload, log out.
+
+- On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete.
 
 ### Second 5 priority pages
 1. HOME : [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
