@@ -70,20 +70,36 @@
 
 2. PROJECT OVERVIEW : [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf)
 
-   This page will display our data in the form of graphs (that populates in real-time). It also will include text out this project and about the results from our research/data found.
-This page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement)
+- On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
+
+- On the Project Overview page, data will be displayed in the form of graphs(that populates in real-time).
+
+- The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement)
+
 3. EDIT ACCOUNT : [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf) | [edit account page - wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
 
-   This page will allow users to edit their name, gender, email, and password.
-This page is accessed through the account page.
+- On the edit account page, all users with an account can edit their name, gender, email, and password.
+
+- The edit account page is accessed through the account page.
+
 4. ADMIN FILE EDIT PAGE : [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf)
 
-   This page is shown when admin wants to edit/modify a victim's file when accessing it through the Collection pages. The admin has the ability to update the victim details or add additional files (memoir, images, etc).
-This page is accessed by Admin once on a victim "file" page, by clicking the button "modify file"
+   This page is shown when admin wants to edit/modify a victim's file when accessing it through the Collection pages. 
+
+- On the Archive File page, the admin user has the ability to update the victim details or add additional files (memoir, images, etc).
+
+- The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
+
+
 5. GALLERY :  [Browse Gallery + Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004811/Browse.Gallery.%2B.Image.Overlay.pdf)
 
-   This page contain images from both our own data and outside sources from users/our research to display in gallery. Each image will include details such as Title, Caption, and Source link, if available.
-This page is accessed through the 1st tier nav bar "Browse" dropdown
+   This page contain images from both our own data and outside sources from users/our research to display in gallery. 
+
+- On the Browse Gallery page, all users can browse images about this movement from both our own data and outside sources from users/our research.
+
+- For each image, all users can see details such as Title, Caption, and Source link, if available.
+
+- The Browse Gallery page is accessed through the 1st tier nav bar "Browse" dropdown.
 
 ### Reference
 ##### Homepage: 
