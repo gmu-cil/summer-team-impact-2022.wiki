@@ -63,6 +63,11 @@
 
 - On the home page, all users can use a search bar that searches the archive collection, 15 featured victims (only 3 of which are visible to the user at a time).
 
+- On the home page, all users can click the about to see the description about this movement.
+
+- On the home page, all users can click browse to browse the archive files.
+
+
 2. PROJECT OVERVIEW : [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf)
 
    This page will display our data in the form of graphs (that populates in real-time). It also will include text out this project and about the results from our research/data found.
