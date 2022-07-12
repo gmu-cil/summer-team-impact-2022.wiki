@@ -53,8 +53,16 @@
 ### Second 5 priority pages
 1. HOME : [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
 
-   The first page users see when coming to the website. This page includes a search bar that searches the archive collection, 15 featured victims (only 3 of which are visible to the user at a time), text about the website and movement itself, and an image of the movement timeline.
-This page can be accessed from any page via the "Home" button in the 1st tier nav bar.
+   The first page users see when coming to the website. 
+
+- On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
+
+- On the home page, all users can switch the website content between English and Chinese.(The default is English)
+
+- On the home page, all users can log in or sign up.
+
+- On the home page, all users can use a search bar that searches the archive collection, 15 featured victims (only 3 of which are visible to the user at a time).
+
 2. PROJECT OVERVIEW : [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf)
 
    This page will display our data in the form of graphs (that populates in real-time). It also will include text out this project and about the results from our research/data found.
