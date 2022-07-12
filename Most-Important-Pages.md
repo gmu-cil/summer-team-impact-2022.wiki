@@ -72,22 +72,35 @@ This page is accessed through the 1st tier nav bar "Browse" dropdown
 ##### Homepage: 
 [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
 
-##### About Section: [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004623/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004613/Resources.pdf)
+##### About Section: 
+[About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004623/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004613/Resources.pdf)
 
-##### Browse Section (Archive, File, Gallery): [Browse Archive (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004802/Browse.Archive.List%2BGrid.pdf) | [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) | [Archive File (User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004809/Archive.File.User.View.-.Example.Default.pdf) | [Browse Gallery + Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004811/Browse.Gallery.%2B.Image.Overlay.pdf)
+##### Browse Section (Archive, File, Gallery): 
+[Browse Archive (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004802/Browse.Archive.List%2BGrid.pdf) | [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) | [Archive File (User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004809/Archive.File.User.View.-.Example.Default.pdf) | [Browse Gallery + Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004811/Browse.Gallery.%2B.Image.Overlay.pdf)
 
-##### Browse Section (Repository): [Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004632/Appendix.Repositories.pdf) | [Preface Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004643/Preface.Repositories.pdf) | [Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004639/Forward.Repositories.pdf) | [Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004647/Publication.Notes.Repositories.pdf)
+##### Browse Section (Repository): 
+[Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004632/Appendix.Repositories.pdf) | [Preface Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004643/Preface.Repositories.pdf) | [Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004639/Forward.Repositories.pdf) | [Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004647/Publication.Notes.Repositories.pdf)
 
-##### Account Login: [Login:Sign-up:Forget PW.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004829/Login.Sign-up.Forget.PW.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004641/Log.out.overlay.pdf) | [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004642/Log.out.with.visual.background.pdf)
+##### Account Login: 
+[Login:Sign-up:Forget PW.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004829/Login.Sign-up.Forget.PW.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004641/Log.out.overlay.pdf) | [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004642/Log.out.with.visual.background.pdf)
 
-##### (User) Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf) | [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf) | [edit account page - wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
+##### (User) Account Section: 
+[Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf) | [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf) | [edit account page - wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
 
-##### (Admin) Account Section: [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004630/ADMIN.view.of.Account.new.1.pdf) | [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004631/ADMIN.view.of.Account.new.No.contributions.pdf)
+##### (Admin) Account Section: 
+[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004630/ADMIN.view.of.Account.new.1.pdf) | [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004631/ADMIN.view.of.Account.new.No.contributions.pdf)
 
-##### Contribution Section: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf)
+##### Contribution Section: 
+[Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf)
 
-##### Upload/Request Form: [Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf) | [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf) | [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf) | [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
+##### Upload/Request Form: 
+[Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf) | [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf) | [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf) | [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
 
-##### Navigation Drop Down: [Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004625/Account.Drop.Down.pdf) | [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004616/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004633/Browse.Drop.Down.pdf)
-##### Extra Overlays/Buttons: [Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004634/Calendar.pdf) | [Share File .pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004834/Share.File.pdf)
-##### Footer Content: [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004815/Terms.and.Conditions.pdf)
+##### Navigation Drop Down: 
+[Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004625/Account.Drop.Down.pdf) | [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004616/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004633/Browse.Drop.Down.pdf)
+
+##### Extra Overlays/Buttons: 
+[Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004634/Calendar.pdf) | [Share File .pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004834/Share.File.pdf)
+
+##### Footer Content: 
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004815/Terms.and.Conditions.pdf)
