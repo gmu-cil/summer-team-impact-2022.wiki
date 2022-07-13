@@ -31,7 +31,7 @@
 
 3. REQUEST FORM: Upload/Request Form: [Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf) | [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf) | [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf) | [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
 
-   Request consists of the 3 forms:  upload, add, and delete that the public uses to contribute to the site
+   Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
 
 - On the Request Form page, non-admin users can upload a new contribution through a form.
 
