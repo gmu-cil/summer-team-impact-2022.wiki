@@ -565,5 +565,7 @@ Account page (for ADMIN user):
 ##### Collections Files (victim profile): [Victim-Files.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055780/Victim-Files.pdf) | [Victim-Files (HTML Version).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055784/Victim-Files.Version.2.pdf)
 
 
+July 13, 2022
 
+![Color Scheme](https://user-images.githubusercontent.com/70219450/178819097-1d29a18f-10ee-4e81-a7c8-5e86bcd62f48.png)
 
