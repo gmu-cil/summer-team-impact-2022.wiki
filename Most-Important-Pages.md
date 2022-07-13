@@ -1,7 +1,7 @@
 ### 5 most important pages right now
-1. BROWSE ARCHIVE: [Browse Archive (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004802/Browse.Archive.List%2BGrid.pdf)
+1. BROWSE COLLECTIONS (previously called Archive): [Browse Archive (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004802/Browse.Archive.List%2BGrid.pdf)
 
-   Browse Archive is the search page, with the list of victims (we add) and contributions added by the public.
+   Browse Collections is the search page, with the list of victims (we add) and contributions added by the public.
 
 - On the Browse Archive page, all users can use a search bar search up victim names
 
@@ -22,9 +22,11 @@
 
 - On the Public Contributions page, the admin user can edit, accept and delete the new public contribution.
 
+- On the Public Contributions page, Admin can select "read more" on any file and it should show the full file info and give the user the ability to edit, accept, or reject.
+
 - On the Public Contributions page, the three views are New, Accepted, and Rejected. The default view is "new"
 
-- On the Public Contributions page, if a file is accepted, the creator (user) will be notified and also the file will be placed in the Database
+- On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page
   
 
 3. REQUEST FORM: Upload/Request Form: [Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf) | [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf) | [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf) | [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
