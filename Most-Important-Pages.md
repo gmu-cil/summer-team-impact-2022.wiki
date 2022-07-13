@@ -29,7 +29,9 @@
 - On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page
   
 
-3. REQUEST FORM: Upload/Request Form: [Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf) | [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf) | [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf) | [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
+3. REQUEST FORM: Upload/Request Form: 
+[Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  |  [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105043/Request.to.Update.Victims.File.pdf)
+
 
    Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
 
