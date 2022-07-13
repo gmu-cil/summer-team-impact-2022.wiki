@@ -16,11 +16,15 @@
 2. PUBLIC CONTRIBUTIONS: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf)
 
 
-   Public Contributions is the admin view of all three types of requests that a public user can submit a form for
+   Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
 - On the Public Contributions page, the admin user can see all public contributions(New, Accepted, Rejected). 
 
 - On the Public Contributions page, the admin user can edit, accept and delete the new public contribution.
+
+- On the Public Contributions page, the three views are New, Accepted, and Rejected. The default view is "new"
+
+- On the Public Contributions page, if a file is accepted, the creator (user) will be notified and also the file will be placed in the Database
   
 
 3. REQUEST FORM: Upload/Request Form: [Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf) | [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf) | [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf) | [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
