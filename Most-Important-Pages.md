@@ -1,5 +1,5 @@
 ### 5 most important pages right now
-1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections_V4.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9104780/Browse.Collections_V4.pdf)
+1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9104780/Browse.Collections_V4.pdf)
 
    Browse Collections is the search page, with the list of victims (we add) and contributions added by the public.
 
