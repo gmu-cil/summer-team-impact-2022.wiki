@@ -1,11 +1,11 @@
 ### 5 most important pages right now
 1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9104780/Browse.Collections_V4.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
 
-- <span style="color:blue">[High]</span> On the Browse Collections page, all users can use a search bar search based on victims' names [in-progress]
+- **[High]** On the Browse Collections page, all users can use a search bar search based on victims' names **[in-progress]**
 
-- [High] On the Browse Collections page, all users can use the filter function to help narrow down search results and find specific keyword/categories. Once done, they can click "Submit" to generate results. They can click the "clear" button to reset their filter selections.
+- **[High]** On the Browse Collections page, all users can use the filter function to help narrow down search results and find specific keyword/categories. Once done, they can click "Submit" to generate results. They can click the "clear" button to reset their filter selections.**[in-progress]**
 
-- On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount per page (25, 50, 100). This filter section is automatically generated once an input is selected. "List" and "25" results are the default input.
+- On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount per page (25, 50, 100). This filter section is automatically generated once an input is selected. "List" and "25" results are the default input.**[in-progress]**
 
 - On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether.
 
