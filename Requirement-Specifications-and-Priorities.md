@@ -1,7 +1,7 @@
 ### 5 most important pages right now
 1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9104780/Browse.Collections_V4.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
 
-- [High] On the Browse Collections page, all users can use a search bar search based on victims' names
+- <span style="color:blue">[High]</span> On the Browse Collections page, all users can use a search bar search based on victims' names [in-progress]
 
 - [High] On the Browse Collections page, all users can use the filter function to help narrow down search results and find specific keyword/categories. Once done, they can click "Submit" to generate results. They can click the "clear" button to reset their filter selections.
 
