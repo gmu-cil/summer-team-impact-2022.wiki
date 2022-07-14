@@ -25,9 +25,9 @@
   
 
 3. REQUEST FORM: Upload/Request Form: 
-[Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  |  [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105043/Request.to.Update.Victims.File.pdf) -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
+[Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  |  [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105043/Request.to.Update.Victims.File.pdf) -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] [Weilon]
 
-- On the Request Form page, non-admin users can upload a new contribution through a form. [In progress] [Weilon]
+- On the Request Form page, non-admin users can upload a new contribution through a form. 
 
 - On the Request Form page, non-admin users can request to add or delete an existing profile through a form. [In progress] [Weilon]
 
