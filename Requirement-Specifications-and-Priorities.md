@@ -1,13 +1,13 @@
 ### 5 most important pages right now
 1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9104780/Browse.Collections_V4.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
 
-- **[High]** On the Browse Collections page, all users can use a search bar search based on victims' names **[in-progress]**
+- **[High]** On the Browse Collections page, all users can use a search bar search based on victims' names **[in-progress]** --Yule
 
-- **[High]** On the Browse Collections page, all users can use the filter function to help narrow down search results and find specific keyword/categories. Once done, they can click "Submit" to generate results. They can click the "clear" button to reset their filter selections.**[in-progress]**
+- **[High]** On the Browse Collections page, all users can use the filter panel functions to help narrow down search results and find specific keyword/categories. Once done, they can click "Submit" to generate results. They can click the "clear" button to reset their filter selections.**[Done]** --Yule (Note: the submit button was removed; The searching results are auto-generated when users click any of the options on the filter panel. )
 
-- On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount per page (25, 50, 100). This filter section is automatically generated once an input is selected. "List" and "25" results are the default input.**[in-progress]**
+- On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount per page (25, 50, 100). This filter section is automatically generated once an input is selected. "List" and "25" results are the default input.**[in-progress]** --Yule
 
-- On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether.
+- On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. [Done] --Yule
 
 
 
@@ -33,7 +33,7 @@
 
 4. FILE: [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) | [Archive File (User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004809/Archive.File.User.View.-.Example.Default.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
 
-- On the Archive File page, all users can see the detailed information and description of per "rightes".
+- On the Archive File page, all users can see the detailed information and description of per "rights". [In progress] -- Yule
 
 - On the Archive File page, the admin user can accept, delete and edit the archive file.
 
