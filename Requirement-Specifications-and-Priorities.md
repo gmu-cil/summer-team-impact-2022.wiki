@@ -27,9 +27,9 @@
 3. REQUEST FORM: Upload/Request Form: 
 [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  |  [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105043/Request.to.Update.Victims.File.pdf) -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
 
-- On the Request Form page, non-admin users can upload a new contribution through a form.
+- On the Request Form page, non-admin users can upload a new contribution through a form. [In progress] [Weilon]
 
-- On the Request Form page, non-admin users can request to add or delete an existing profile through a form.
+- On the Request Form page, non-admin users can request to add or delete an existing profile through a form. [In progress] [Weilon]
 
 4. FILE: [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) | [Archive File (User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004809/Archive.File.User.View.-.Example.Default.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
 
@@ -43,10 +43,10 @@
 
 - On the Account page, users with an account can edit account, request upload, log out.
 
-- On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete.
+- On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] [Weilon]
 
 ### Second 5 priority pages
-1. HOME : [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf) -- The first page users see when coming to the website. 
+1. HOME : [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf) -- The first page users see when coming to the website. [In progress] [Weilon]
 
 - On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
 
@@ -61,7 +61,7 @@
 - On the home page, all users can click browse to browse the archive files.
 
 
-2. PROJECT OVERVIEW : [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf)
+2. PROJECT OVERVIEW : [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) [In progress] [Weilon]
 
 - On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
 
