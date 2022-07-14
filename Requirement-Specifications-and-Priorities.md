@@ -11,10 +11,7 @@
 
 
 
-2. PUBLIC CONTRIBUTIONS: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf)
-
-
-   Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
+2. PUBLIC CONTRIBUTIONS: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf) -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
 - On the Public Contributions page, the admin user can see all public contributions(New, Accepted, Rejected). 
 
@@ -28,18 +25,13 @@
   
 
 3. REQUEST FORM: Upload/Request Form: 
-[Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  |  [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105043/Request.to.Update.Victims.File.pdf)
-
-
-   Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
+[Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  |  [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105043/Request.to.Update.Victims.File.pdf) -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
 
 - On the Request Form page, non-admin users can upload a new contribution through a form.
 
 - On the Request Form page, non-admin users can request to add or delete an existing profile through a form.
 
-4. FILE: [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) | [Archive File (User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004809/Archive.File.User.View.-.Example.Default.pdf) 
-
-   File is the template that is populated by individual victims (we add) and contributions added by the public
+4. FILE: [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) | [Archive File (User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004809/Archive.File.User.View.-.Example.Default.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
 
 - On the Archive File page, all users can see the detailed information and description of per "rightes".
 
@@ -47,19 +39,14 @@
 
 - On the Archive File page, the non-admin user can request to edit the archive file.
 
-5. ACCOUNT: (User) Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf)
-
-
-   Account is a page for users who create an account with the website.
+5. ACCOUNT: (User) Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf) -- Account is a page for users who create an account with the website.
 
 - On the Account page, users with an account can edit account, request upload, log out.
 
 - On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete.
 
 ### Second 5 priority pages
-1. HOME : [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
-
-   The first page users see when coming to the website. 
+1. HOME : [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf) -- The first page users see when coming to the website. 
 
 - On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
 
@@ -88,18 +75,14 @@
 
 - The edit account page is accessed through the account page.
 
-4. ADMIN FILE EDIT PAGE : [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf)
-
-   This page is shown when admin wants to edit/modify a victim's file when accessing it through the Collection pages. 
+4. ADMIN FILE EDIT PAGE : [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) -- This page is shown when admin wants to edit/modify a victim's file when accessing it through the Collection pages. 
 
 - On the Archive File page, the admin user has the ability to update the victim details or add additional files (memoir, images, etc).
 
 - The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
 
 
-5. GALLERY :  [Browse Gallery + Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004811/Browse.Gallery.%2B.Image.Overlay.pdf)
-
-   This page contain images from both our own data and outside sources from users/our research to display in gallery. 
+5. GALLERY :  [Browse Gallery + Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004811/Browse.Gallery.%2B.Image.Overlay.pdf) -- This page contain images from both our own data and outside sources from users/our research to display in gallery. 
 
 - On the Browse Gallery page, all users can browse images about this movement from both our own data and outside sources from users/our research.
 
