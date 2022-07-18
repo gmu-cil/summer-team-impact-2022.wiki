@@ -58,7 +58,7 @@
 
 - **[High]** On the home page, all users can log in or sign up.
 
-- **[High]** On the home page, all users can use a search bar that searches the archive collection, 15 featured victims (only 3 of which are visible to the user at a time).
+- **[High]** On the home page, all users can use a search bar that searches the archive and can be redirected to the main browse search page. [Done] -Yule 
 
 - **[High]** On the home page, all users can click the about to see the description about this movement.
 
