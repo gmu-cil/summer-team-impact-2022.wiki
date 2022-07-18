@@ -7,99 +7,99 @@
 
 - **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule (Note: the submit button was removed; The searching results are auto-generated when users click any of the options on the filter panel.)
 
-- On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input.**[in-progress]** --Yule
+- **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input.**[in-progress]** --Yule
 
-- On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. [Done] --Yule
+- **[High]** On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. [Done] --Yule
 
 
 2. PUBLIC CONTRIBUTIONS: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf) -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
-- On the Public Contributions page, the admin user can see all public contributions(New, Accepted, Rejected). 
+- **[High]** On the Public Contributions page, the admin user can see all public contributions(New, Accepted, Rejected). 
 
-- On the Public Contributions page, the admin user can edit, accept and delete the new public contribution.
+- **[High]** On the Public Contributions page, the admin user can edit, accept and delete the new public contribution.
 
-- On the Public Contributions page, Admin can select "read more" on any file and it should show the full file info and give the user the ability to edit, accept, or reject.
+- **[High]** On the Public Contributions page, Admin can select "read more" on any file and it should show the full file info and give the user the ability to edit, accept, or reject.
 
-- On the Public Contributions page, the three views are New, Accepted, and Rejected. The default view is "new"
+- **[High]** On the Public Contributions page, the three views are New, Accepted, and Rejected. The default view is "new"
 
-- On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page.
+- **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page.
 
 
 3. REQUEST FORM: Upload/Request Form: [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  |  [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105043/Request.to.Update.Victims.File.pdf) -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] [Weilon]
 
-- On the Request Form page, non-admin users can upload a new contribution through a form. 
+- **[High]** On the Request Form page, non-admin users can upload a new contribution through a form. 
 
-- On the Request Form page, non-admin users can request to add or delete an existing profile through a form. [In progress] [Weilon]
+- **[High]** On the Request Form page, non-admin users can request to add or delete an existing profile through a form. [In progress] [Weilon]
 
 
 4. FILE: [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129600/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
 
-- On the Archive File page, all users can see the detailed information and description of per "rights". [In progress] -- Yule
+- **[High]** On the Archive File page, all users can see the detailed information and description of per "rights". [In progress] -- Yule
 
-- On the Archive File page (admin view), the admin user can "modify" and "delete" the archive file.
+- **[High]** On the Archive File page (admin view), the admin user can "modify" and "delete" the archive file.
 
-- On the Archive File page (user view), the non-admin user can "request to modify" the archive file.
+- **[High]** On the Archive File page (user view), the non-admin user can "request to modify" the archive file.
 
 
 5. ACCOUNT: (User) Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf) -- Account is a page for users who create an account with the website.
 
-- On the Account page, users with an account can edit account, request upload, log out.
+- **[High]** On the Account page, users with an account can edit account, request upload, log out.
 
-- On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] [Weilon]
+- **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] [Weilon]
 
 
 ### Second 5 Priority pages
 1. HOME: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf) -- The first page users see when coming to the website. [In progress] [Weilon]
 
-- On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
+- **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
 
-- On the home page, all users can switch the website content between English and Chinese.(The default is English)
+- **[High]** On the home page, all users can switch the website content between English and Chinese.(The default is English)
 
-- On the home page, all users can log in or sign up.
+- **[High]** On the home page, all users can log in or sign up.
 
-- On the home page, all users can use a search bar that searches the archive collection, 15 featured victims (only 3 of which are visible to the user at a time).
+- **[High]** On the home page, all users can use a search bar that searches the archive collection, 15 featured victims (only 3 of which are visible to the user at a time).
 
-- On the home page, all users can click the about to see the description about this movement.
+- **[High]** On the home page, all users can click the about to see the description about this movement.
 
-- On the home page, all users can click browse to browse the archive files.
+- **[High]** On the home page, all users can click browse to browse the archive files.
 
 
 2. PROJECT OVERVIEW : [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) [In progress] [Weilon]
 
-- On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
+- **[High]** On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
 
-- On the Project Overview page, data will be displayed in the form of graphs(that populates in real-time).
+- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populates in real-time).
 
-- The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement)
+- **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement)
 
 
 3. EDIT ACCOUNT: [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf) | [edit account page - wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
 
-- On the edit account page, all users with an account can edit their name, gender, email, and password.
+- **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.
 
-- The edit account page is accessed through the account page.
+- **[High]** The edit account page is accessed through the account page.
 
 
 4. ADMIN FILE EDIT PAGE: [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages. 
 
-- On the Archive File page, the admin user has the ability to update the victim details or add additional files (memoir, images, etc).
+- **[High]** On the Archive File page, the admin user has the ability to update the victim details or add additional files (memoir, images, etc).
 
-- The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
+- **[High]** The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
 
 
 5. GALLERY: [Browse Gallery + Image Overlay (Admin+User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129608/Browse.Gallery.Admin%2BUser.View.pdf)-- This page contain images from both our own data and outside sources uploaded by users through Public Contribution (Victim's page) and our project research.
   --!! (DESIGN LAST UPDATED: 07/18/22 1:50AM - Kristie)
 
-- The Browse Gallery page is only accessed through the 1st tier Navbar under "Browse" dropdown.
+- **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under "Browse" dropdown.
 
-- On the Gallery page, a search bar is provided for users to search for image based on keywords from Title, Description and source.
+- **[High]** On the Gallery page, a search bar is provided for users to search for image based on keywords from Title, Description and source.
 
-- For each image, a "Learn More" overlay is shown when an image is hovered with a mouse. When an image is selected, each image includes Title, Description, and Source link (if a source is avaliable) at the bottom of the image.
+- **[High]** For each image, a "Learn More" overlay is shown when an image is hovered with a mouse. When an image is selected, each image includes Title, Description, and Source link (if a source is avaliable) at the bottom of the image.
 
-- On the Gallery page, default album name are provided underneath the search bar (ALL, Camps, Media, People Other).
+- **[High]** On the Gallery page, default album name are provided underneath the search bar (ALL, Camps, Media, People Other).
 
-- On the Gallery page (Admin view) Admin can upload images openly.
+- **[High]** On the Gallery page (Admin view) Admin can upload images openly.
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
