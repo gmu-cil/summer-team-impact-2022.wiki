@@ -64,6 +64,8 @@
 
 - **[High]** On the home page, all users can click browse to browse the archive files.
 
+- **[High]** On the home page, all users can view 3 of 15 featured victims files (the three should be randomly generated from the the 15)
+
 
 2. PROJECT OVERVIEW : [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) [In progress] --Weilon
 
