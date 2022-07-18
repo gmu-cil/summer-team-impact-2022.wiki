@@ -25,11 +25,15 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page.
 
 
-3. REQUEST FORM: Upload/Request Form: [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  |  [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105043/Request.to.Update.Victims.File.pdf) -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] -- Weilon
+3. REQUEST FORM: Upload/Request Form: [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  | 
+[Modification Request Form (Example - filled in).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9132898/Modification.Request.Form.Example.-.filled.in.pdf)
+  -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] -- Weilon
 
 - **[High]** On the Request Form page, non-admin users can upload a new contribution through a form. 
 
 - **[High]** On the Request Form page, non-admin users can request to add or delete an existing profile through a form. [In progress] -- Weilon
+
+- **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
 
 
 4. FILE: [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129600/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
