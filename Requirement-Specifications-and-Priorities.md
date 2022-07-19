@@ -1,6 +1,6 @@
 # P1: 5 Most Important Pages
 
-1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129598/Browse.Collections.List%2BGrid._V7.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
+### 1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129598/Browse.Collections.List%2BGrid._V7.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop down on the search bar is also provided to search "All Fields, Name, Description". **[in-progress]** --Yule
@@ -8,7 +8,7 @@
 - **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input.**[in-progress]** --Yule
 
 
-2. PUBLIC CONTRIBUTIONS: 
+### 2. PUBLIC CONTRIBUTIONS: 
 [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143870/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143873/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143877/Rejected.Contributions.pdf)
   -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
@@ -23,7 +23,7 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page.
 
 
-3. REQUEST FORM
+### 3. REQUEST FORM
 - **[A]** UPLOAD Request Form PUBLIC : 
 [Upload request USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143889/Upload.request.USER.view.pdf)  | 
 [Upload request with 9 uploads USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143890/Upload.request.with.9.uploads.USER.view.pdf)  |  
@@ -59,7 +59,7 @@
 
 - **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
 
-4. FILE: [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129600/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
+### 4. FILE: [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129600/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
 
 - **[High]** On the Archive File page, all users can see the detailed information and description of per "rights". [In progress] -- Yule
@@ -69,8 +69,8 @@
 - **[High]** On the Archive File page (user view), the non-admin user can "request to modify" the archive file.
 
 
-5. ACCOUNT: (User)
-- **[Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
+### 5. ACCOUNT: (User)
+- **[USER Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
 [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144320/Account.new.with.no.contributions.pdf) 
 
 - **[Edit Account]** 
@@ -81,7 +81,7 @@
 [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf)
 [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144357/Log.out.with.visual.background.pdf)
 
-- **[ADMIN VIEW]** 
+- **[ADMIN Default]** 
 [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144361/ADMIN.view.of.Account.new.No.contributions.pdf) | 
 [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144359/ADMIN.view.of.Account.new.1.pdf)
 
