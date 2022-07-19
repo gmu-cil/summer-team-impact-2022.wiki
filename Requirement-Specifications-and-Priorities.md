@@ -1,15 +1,11 @@
-### 5 Most Important Pages
+# P1: 5 Most Important Pages
 
 1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129598/Browse.Collections.List%2BGrid._V7.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description **[in-progress]** --Yule
 
-- **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule (Note: the submit button was removed; The searching results are auto-generated when users click any of the options on the filter panel.)
-
 - **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input.**[in-progress]** --Yule
-
-- **[High]** On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. [Done] --Yule
 
 
 2. PUBLIC CONTRIBUTIONS: 
@@ -57,7 +53,14 @@
 - **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] -- Weilon
 
 
-### Second 5 Priority pages
+### P1 Tasks Done!!
+
+- **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule (Note: the submit button was removed; The searching results are auto-generated when users click any of the options on the filter panel.)
+
+- **[High]** On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. [Done] --Yule
+
+
+# P2: Second 5 Priority pages
 1. HOME: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf) -- The first page users see when coming to the website. [In progress] [Weilon]
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
