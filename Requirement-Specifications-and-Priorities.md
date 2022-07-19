@@ -45,10 +45,15 @@
 [ADMIN VIEW Upload request w image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143939/ADMIN.VIEW.Upload.request.w.image.pdf) | 
 [Upload request with 9 image uploads ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143940/Upload.request.with.9.image.uploads.ADMIN.view.pdf)
 
+3. C. UPLOAD IMAGE Form ADMIN 
+[Gallery upload ADMIN view EXAMPLE 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143946/Gallery.upload.ADMIN.view.EXAMPLE.2.uploads.pdf)  | 
+[Gallery upload ADMIN view example with background 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143947/Gallery.upload.ADMIN.view.example.with.background.2.uploads.pdf)  | 
+[Gallery upload ADMIN view example with background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143948/Gallery.upload.ADMIN.view.example.with.background.pdf)  | 
+[Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143949/Gallery.upload.ADMIN.view.pdf)
 
-3. C. UPLOAD IMAGE Form ADMIN
 
 3. D. REQUEST FORM MODIFICATION
+
 
 4. FILE: [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129600/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
