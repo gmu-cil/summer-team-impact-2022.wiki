@@ -210,3 +210,22 @@
 
 ##### Footer Content: 
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004815/Terms.and.Conditions.pdf)
+
+##### About Team:
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144498/About.Team.pdf)
+[About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144499/About.Team.Image.Overlay.pdf)
+
+####DROP DOWNS:
+- **[About]** 
+[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144516/About.Drop.Down.pdf)
+
+
+- **[Account (PUBLIC USER)]** 
+
+- **[Account (ADMIN USER)]** 
+[Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144522/Account.Drop.Down.ADMIN.pdf)
+
+
+- **[BROWSE]**
+[Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144529/Browse.Drop.Down.pdf)
+
