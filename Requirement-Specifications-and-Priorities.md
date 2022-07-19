@@ -25,7 +25,7 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page.
 
 
-3. A. REQUEST FORM: Upload/Request Form PUBLIC : UPLOAD: 
+3. A. REQUEST FORM: UPLOAD Request Form PUBLIC : 
 [Upload request USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143889/Upload.request.USER.view.pdf)  | 
 [Upload request with 9 uploads USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143890/Upload.request.with.9.uploads.USER.view.pdf)  |  
 [Upload request with image and captions + Drop down for category.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143891/Upload.request.with.image.and.captions.%2B.Drop.down.for.category.pdf)  |  
@@ -40,6 +40,8 @@
 - **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
 
 3. B. REQUEST FORM: Upload/Request Form ADMIN: 
+
+3. C. REQUEST FORM MODIFICATION
 
 4. FILE: [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129600/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
