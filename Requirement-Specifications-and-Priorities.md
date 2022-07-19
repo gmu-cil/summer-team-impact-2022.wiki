@@ -80,7 +80,7 @@
 
 ### P1 Tasks Done!!
 
-- **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule (Note: the submit button was removed; The searching results are auto-generated when users click any of the options on the filter panel.)
+- **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule
 
 - **[High]** On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. [Done] --Yule
 
