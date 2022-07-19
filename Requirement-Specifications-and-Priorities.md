@@ -12,6 +12,8 @@
 [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143870/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143873/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143877/Rejected.Contributions.pdf)
   -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+
 - **[High]** On the Public Contributions page, the admin user can see all public contributions(New, Accepted, Rejected). 
 
 - **[High]** On the Public Contributions page, the admin user can edit, accept and delete the new public contribution.
@@ -28,7 +30,9 @@
 [Upload request USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143889/Upload.request.USER.view.pdf)  | 
 [Upload request with 9 uploads USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143890/Upload.request.with.9.uploads.USER.view.pdf)  |  
 [Upload request with image and captions + Drop down for category.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143891/Upload.request.with.image.and.captions.%2B.Drop.down.for.category.pdf)  |  
-[User View_Upload request with image and captions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143894/User.View_Upload.request.with.image.and.captions.pdf)  |  
+[User View_Upload request with image and captions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143894/User.View_Upload.request.with.image.and.captions.pdf)  
+
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
   -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] -- Weilon
 
@@ -44,11 +48,15 @@
 [ADMIN VIEW Upload request w image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143939/ADMIN.VIEW.Upload.request.w.image.pdf) | 
 [Upload request with 9 image uploads ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143940/Upload.request.with.9.image.uploads.ADMIN.view.pdf)
 
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+
 - **[C]**. UPLOAD IMAGE Form ADMIN 
 [Gallery upload ADMIN view EXAMPLE 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143946/Gallery.upload.ADMIN.view.EXAMPLE.2.uploads.pdf)  | 
 [Gallery upload ADMIN view example with background 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143947/Gallery.upload.ADMIN.view.example.with.background.2.uploads.pdf)  | 
 [Gallery upload ADMIN view example with background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143948/Gallery.upload.ADMIN.view.example.with.background.pdf)  | 
 [Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143949/Gallery.upload.ADMIN.view.pdf)
+
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 
 - **[D]**. REQUEST FORM MODIFICATION (Public user) : 
@@ -56,6 +64,8 @@
 [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143984/Request.to.Update.Victims.File.pdf) | 
 [Modification Request Form (Example - filled in).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143957/Modification.Request.Form.Example.-.filled.in.pdf) |  [Modification Request Form (Example).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143977/Modification.Request.Form.Example.pdf) | 
 [Modification Request Form (Example) - 2.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143960/Modification.Request.Form.Example.-.2.pdf)
+
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 - **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
 
@@ -72,18 +82,14 @@
 ### 5. ACCOUNT: (User)
 - **[USER Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
 [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144320/Account.new.with.no.contributions.pdf) 
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-- **[Edit Account]** 
-[edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144339/edit.account.page.wrong.password.pdf) | 
-[edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144340/edit.account.page.pdf)
 
 - **[Log out]**
 [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf)
 [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144357/Log.out.with.visual.background.pdf)
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-- **[ADMIN Default]** 
-[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144361/ADMIN.view.of.Account.new.No.contributions.pdf) | 
-[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144359/ADMIN.view.of.Account.new.1.pdf)
 
 - **[High]** On the Account page, users with an account can edit account, request upload, log out.
 
@@ -98,7 +104,10 @@
 
 
 # P2: Second 5 Priority pages
-1. HOME: [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf) -- The first page users see when coming to the website. [In progress] [Weilon]
+### 1. HOME: 
+[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144387/Home.before.Log.In.pdf)
+ -- The first page users see when coming to the website. [In progress] [Weilon]
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
 
@@ -115,7 +124,10 @@
 - **[High]** On the home page, all users can view 3 of 15 featured victims files (the three should be randomly generated from the the 15)
 
 
-2. PROJECT OVERVIEW : [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) [In progress] --Weilon
+2. PROJECT OVERVIEW : 
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf)
+ [In progress] --Weilon
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
 
@@ -124,7 +136,10 @@
 - **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement)
 
 
-3. EDIT ACCOUNT: [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf) | [edit account page - wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
+3. EDIT ACCOUNT:  | 
+[edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144402/edit.account.page.pdf)
+[edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144403/edit.account.page.wrong.password.pdf)
+
 
 - **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.
 
@@ -175,7 +190,9 @@
 [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf) | [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf) | [edit account page - wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
 
 ##### (Admin) Account Section: 
-[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004630/ADMIN.view.of.Account.new.1.pdf) | [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004631/ADMIN.view.of.Account.new.No.contributions.pdf)
+[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144361/ADMIN.view.of.Account.new.No.contributions.pdf) | 
+[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144359/ADMIN.view.of.Account.new.1.pdf)
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 ##### Contribution Section: 
 [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf)
