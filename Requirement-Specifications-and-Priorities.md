@@ -140,7 +140,7 @@
 ### 3. EDIT ACCOUNT:
 [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144402/edit.account.page.pdf) | 
 [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144403/edit.account.page.wrong.password.pdf)
-
+--!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 - **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.
 
 - **[High]** The edit account page is accessed through the account page.
@@ -178,13 +178,14 @@
 [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144516/About.Drop.Down.pdf)
 
 - **[Account (PUBLIC USER)]** 
+[Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144587/Account.Drop.Down.pdf)
 
 - **[Account (ADMIN USER)]** 
 [Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144522/Account.Drop.Down.ADMIN.pdf)
 
+--!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 - **[BROWSE]**
 [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144529/Browse.Drop.Down.pdf)
-
 
 ##### Homepage: 
 [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
