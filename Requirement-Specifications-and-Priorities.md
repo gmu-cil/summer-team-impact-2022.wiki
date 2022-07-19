@@ -173,6 +173,19 @@
 --------------------------------------------------------------------------------------------------------------------------------------------------
 ### Reference
 
+#### DROP DOWNS:
+- **[About]** 
+[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144516/About.Drop.Down.pdf)
+
+- **[Account (PUBLIC USER)]** 
+
+- **[Account (ADMIN USER)]** 
+[Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144522/Account.Drop.Down.ADMIN.pdf)
+
+- **[BROWSE]**
+[Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144529/Browse.Drop.Down.pdf)
+
+
 ##### Homepage: 
 [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
 
@@ -214,18 +227,4 @@
 ##### About Team:
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144498/About.Team.pdf)
 [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144499/About.Team.Image.Overlay.pdf)
-
-####DROP DOWNS:
-- **[About]** 
-[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144516/About.Drop.Down.pdf)
-
-
-- **[Account (PUBLIC USER)]** 
-
-- **[Account (ADMIN USER)]** 
-[Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144522/Account.Drop.Down.ADMIN.pdf)
-
-
-- **[BROWSE]**
-[Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144529/Browse.Drop.Down.pdf)
 
