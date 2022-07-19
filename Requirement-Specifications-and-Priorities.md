@@ -69,7 +69,21 @@
 - **[High]** On the Archive File page (user view), the non-admin user can "request to modify" the archive file.
 
 
-5. ACCOUNT: (User) Account Section: [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf) -- Account is a page for users who create an account with the website.
+5. ACCOUNT: (User)
+- **[Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
+[Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144320/Account.new.with.no.contributions.pdf) 
+
+- **[Edit Account]** 
+[edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144339/edit.account.page.wrong.password.pdf) | 
+[edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144340/edit.account.page.pdf)
+
+- **[Log out]**
+[Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf)
+[Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144357/Log.out.with.visual.background.pdf)
+
+- **[ADMIN VIEW]** 
+[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144361/ADMIN.view.of.Account.new.No.contributions.pdf) | 
+[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144359/ADMIN.view.of.Account.new.1.pdf)
 
 - **[High]** On the Account page, users with an account can edit account, request upload, log out.
 
