@@ -1,6 +1,7 @@
 # P1: 5 Most Important Pages
 
-### 1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129598/Browse.Collections.List%2BGrid._V7.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
+### 1. BROWSE COLLECTIONS (previously called Archive): 
+[Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129598/Browse.Collections.List%2BGrid._V7.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop down on the search bar is also provided to search "All Fields, Name, Description". **[in-progress]** --Yule
@@ -86,7 +87,7 @@
 
 
 - **[Log out]**
-[Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf)
+[Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf) | 
 [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144357/Log.out.with.visual.background.pdf)
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
@@ -96,7 +97,7 @@
 - **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] -- Weilon
 
 
-### P1 Tasks Done!!
+#### P1 Tasks Done!!
 
 - **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule
 
@@ -136,17 +137,17 @@
 - **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement)
 
 
-3. EDIT ACCOUNT:  | 
-[edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144402/edit.account.page.pdf)
+### 3. EDIT ACCOUNT:
+[edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144402/edit.account.page.pdf) | 
 [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144403/edit.account.page.wrong.password.pdf)
-
 
 - **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.
 
 - **[High]** The edit account page is accessed through the account page.
 
 
-4. ADMIN FILE EDIT PAGE: [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
+4. ADMIN FILE EDIT PAGE:
+ [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
   --!! (DESIGN LAST UPDATED: N/A (No design yet) - Kristie)
 
 - **[High]** On the Archive File page, the admin user has the ability to update the victim details or add additional files (memoir, images, etc).
@@ -154,7 +155,8 @@
 - **[High]** The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
 
 
-5. GALLERY: [Browse Gallery + Image Overlay (Admin+User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129608/Browse.Gallery.Admin%2BUser.View.pdf)-- This page will contain images from both our own data and outside sources uploaded by users through Public Contribution (Victim's page) and our project research.
+### 5. GALLERY:
+ [Browse Gallery + Image Overlay (Admin+User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129608/Browse.Gallery.Admin%2BUser.View.pdf)-- This page will contain images from both our own data and outside sources uploaded by users through Public Contribution (Victim's page) and our project research.
   --!! (DESIGN LAST UPDATED: 07/18/22 1:50AM - Kristie)
 
 - **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under "Browse" dropdown.
