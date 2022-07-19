@@ -25,8 +25,12 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page.
 
 
-3. REQUEST FORM: Upload/Request Form: [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9105042/Upload.request.pdf)  | 
-[Modification Request Form (Example - filled in).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9132898/Modification.Request.Form.Example.-.filled.in.pdf)
+3. A. REQUEST FORM: Upload/Request Form PUBLIC :
+UPLOAD: [Upload request USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143889/Upload.request.USER.view.pdf)  | 
+[Upload request with 9 uploads USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143890/Upload.request.with.9.uploads.USER.view.pdf)  |  
+[Upload request with image and captions + Drop down for category.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143891/Upload.request.with.image.and.captions.%2B.Drop.down.for.category.pdf)  |  
+[User View_Upload request with image and captions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143894/User.View_Upload.request.with.image.and.captions.pdf)  |  
+
   -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] -- Weilon
 
 - **[High]** On the Request Form page, non-admin users can upload a new contribution through a form. 
