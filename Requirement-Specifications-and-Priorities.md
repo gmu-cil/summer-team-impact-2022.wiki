@@ -146,7 +146,7 @@
 - **[High]** The edit account page is accessed through the account page.
 
 
-4. ADMIN FILE EDIT PAGE:
+### 4. ADMIN FILE EDIT PAGE:
  [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
   --!! (DESIGN LAST UPDATED: N/A (No design yet) - Kristie)
 
