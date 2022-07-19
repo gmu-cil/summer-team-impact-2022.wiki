@@ -3,7 +3,7 @@
 1. BROWSE COLLECTIONS (previously called Archive): [Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129598/Browse.Collections.List%2BGrid._V7.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
 
-- **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description **[in-progress]** --Yule
+- **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop down on the search bar is also provided to search "All Fields, Name, Description". **[in-progress]** --Yule
 
 - **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input.**[in-progress]** --Yule
 
