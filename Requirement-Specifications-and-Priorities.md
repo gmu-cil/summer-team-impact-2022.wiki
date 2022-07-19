@@ -39,9 +39,16 @@
 
 - **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
 
-3. B. REQUEST FORM: Upload/Request Form ADMIN: 
+3. B. UPLOAD FILE Form ADMIN : 
+[ADMIN VIEW Upload request – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143937/ADMIN.VIEW.Upload.request.1.pdf) | 
+[ADMIN VIEW Upload request w image – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143938/ADMIN.VIEW.Upload.request.w.image.1.pdf) | 
+[ADMIN VIEW Upload request w image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143939/ADMIN.VIEW.Upload.request.w.image.pdf) | 
+[Upload request with 9 image uploads ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143940/Upload.request.with.9.image.uploads.ADMIN.view.pdf)
 
-3. C. REQUEST FORM MODIFICATION
+
+3. C. UPLOAD IMAGE Form ADMIN
+
+3. D. REQUEST FORM MODIFICATION
 
 4. FILE: [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129600/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
   --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
