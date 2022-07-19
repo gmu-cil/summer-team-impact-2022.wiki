@@ -127,7 +127,7 @@
 - **[High]** The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
 
 
-5. GALLERY: [Browse Gallery + Image Overlay (Admin+User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129608/Browse.Gallery.Admin%2BUser.View.pdf)-- This page contain images from both our own data and outside sources uploaded by users through Public Contribution (Victim's page) and our project research.
+5. GALLERY: [Browse Gallery + Image Overlay (Admin+User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129608/Browse.Gallery.Admin%2BUser.View.pdf)-- This page will contain images from both our own data and outside sources uploaded by users through Public Contribution (Victim's page) and our project research.
   --!! (DESIGN LAST UPDATED: 07/18/22 1:50AM - Kristie)
 
 - **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under "Browse" dropdown.
