@@ -125,7 +125,7 @@
 - **[High]** On the home page, all users can view 3 of 15 featured victims files (the three should be randomly generated from the the 15)
 
 
-2. PROJECT OVERVIEW : 
+### 2. PROJECT OVERVIEW : 
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf)
  [In progress] --Weilon
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
@@ -140,7 +140,9 @@
 ### 3. EDIT ACCOUNT:
 [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144402/edit.account.page.pdf) | 
 [edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144403/edit.account.page.wrong.password.pdf)
+
 --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+
 - **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.
 
 - **[High]** The edit account page is accessed through the account page.
