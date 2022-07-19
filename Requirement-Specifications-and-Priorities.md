@@ -25,7 +25,8 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page.
 
 
-3. A. REQUEST FORM: UPLOAD Request Form PUBLIC : 
+3. 
+**[A]**. REQUEST FORM: UPLOAD Request Form PUBLIC : 
 [Upload request USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143889/Upload.request.USER.view.pdf)  | 
 [Upload request with 9 uploads USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143890/Upload.request.with.9.uploads.USER.view.pdf)  |  
 [Upload request with image and captions + Drop down for category.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143891/Upload.request.with.image.and.captions.%2B.Drop.down.for.category.pdf)  |  
@@ -39,20 +40,20 @@
 
 - **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
 
-3. B. UPLOAD FILE Form ADMIN : 
+**[B]**. UPLOAD FILE Form ADMIN : 
 [ADMIN VIEW Upload request – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143937/ADMIN.VIEW.Upload.request.1.pdf) | 
 [ADMIN VIEW Upload request w image – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143938/ADMIN.VIEW.Upload.request.w.image.1.pdf) | 
 [ADMIN VIEW Upload request w image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143939/ADMIN.VIEW.Upload.request.w.image.pdf) | 
 [Upload request with 9 image uploads ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143940/Upload.request.with.9.image.uploads.ADMIN.view.pdf)
 
-3. C. UPLOAD IMAGE Form ADMIN 
+**[C]**. UPLOAD IMAGE Form ADMIN 
 [Gallery upload ADMIN view EXAMPLE 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143946/Gallery.upload.ADMIN.view.EXAMPLE.2.uploads.pdf)  | 
 [Gallery upload ADMIN view example with background 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143947/Gallery.upload.ADMIN.view.example.with.background.2.uploads.pdf)  | 
 [Gallery upload ADMIN view example with background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143948/Gallery.upload.ADMIN.view.example.with.background.pdf)  | 
 [Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143949/Gallery.upload.ADMIN.view.pdf)
 
 
-3. D. REQUEST FORM MODIFICATION (Public user) : 
+**[D]**. REQUEST FORM MODIFICATION (Public user) : 
 [modification request greeting.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143983/modification.request.greeting.pdf) | 
 [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143984/Request.to.Update.Victims.File.pdf) | 
 [Modification Request Form (Example - filled in).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143957/Modification.Request.Form.Example.-.filled.in.pdf) |  [Modification Request Form (Example).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143977/Modification.Request.Form.Example.pdf) | 
