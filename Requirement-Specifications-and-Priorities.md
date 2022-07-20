@@ -187,7 +187,7 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 
 - **[High]** On the Gallery page, default album name are provided underneath the search bar (ALL, Camps, Media, People Other).
 
-- **[High]** On the Gallery page (Admin view) Admin can upload images openly.
+- **[High]** On the Gallery page (Admin view) Admin can upload images openly to different sub-categories, such as camps, media, people, etc.
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
