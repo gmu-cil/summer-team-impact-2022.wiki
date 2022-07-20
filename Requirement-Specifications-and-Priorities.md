@@ -81,7 +81,7 @@
 - **[High]** On the Archive File page (user view), the non-admin user can "request to modify" the archive file.
 
 
-### 5. ACCOUNT: (User)
+### 5. - **[A]** ACCOUNT: (User)
 - **[USER Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
 [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144320/Account.new.with.no.contributions.pdf) 
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
@@ -96,6 +96,11 @@
 - **[High]** On the Account page, users with an account can edit account, request upload, log out. **[in-progress]** -- JOEL
 
 - **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] -- Weilon
+
+- **[B]**ACCOUNT: ADMIN:
+[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9151099/ADMIN.view.of.Account.new.1.pdf) | 
+[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9151100/ADMIN.view.of.Account.new.No.contributions.pdf)
+
 
 
 #### P1 Tasks Done!!
