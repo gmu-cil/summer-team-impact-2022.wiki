@@ -158,9 +158,8 @@
 - **[High]** The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
 
 
-### 5. GALLERY:
- [Browse Gallery + Image Overlay (Admin+User View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129608/Browse.Gallery.Admin%2BUser.View.pdf)-- This page will contain images from both our own data and outside sources uploaded by users through Public Contribution (Victim's page) and our project research.
-  --!! (DESIGN LAST UPDATED: 07/18/22 1:50AM - Kristie)
+### 5. GALLERY:[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150497/Browse.Gallery_V3.pdf) -- This page will contain images from both our own data and outside sources uploaded by users through Public Contribution (Victim's page) and our project research.
+  --!! (DESIGN LAST UPDATED: 07/20/22 10:05AM - Kristie)
 
 - **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under "Browse" dropdown.
 
@@ -197,7 +196,8 @@
 [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004623/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004613/Resources.pdf)
 
 ##### Browse Section (Collections, File, Gallery): 
-[Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129667/Browse.Collections.List%2BGrid._V7.pdf) | [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129669/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) | [Browse Gallery (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129673/Browse.Gallery.Admin%2BUser.View.pdf)
+[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150512/Browse.Collections_V7.pdf) | [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150516/Victim.s.File_V7_072022pdf.pdf) | 
+[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150520/Browse.Gallery_V3.pdf) | [Share File .pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004834/Share.File.pdf)
 
 ##### Browse Section (Repository): 
 [Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004632/Appendix.Repositories.pdf) | [Preface Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004643/Preface.Repositories.pdf) | [Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004639/Forward.Repositories.pdf) | [Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004647/Publication.Notes.Repositories.pdf)
@@ -221,9 +221,6 @@
 
 ##### Navigation Drop Down: 
 [Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004625/Account.Drop.Down.pdf) | [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004616/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004633/Browse.Drop.Down.pdf)
-
-##### Extra Overlays/Buttons: 
-[Calendar.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004634/Calendar.pdf) | [Share File .pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004834/Share.File.pdf)
 
 ##### Footer Content: 
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004815/Terms.and.Conditions.pdf)
