@@ -97,7 +97,7 @@
 
 - **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] -- Weilon
 
-- **[B]**ACCOUNT: ADMIN:
+- **[B]** ACCOUNT: ADMIN:
 [ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9151099/ADMIN.view.of.Account.new.1.pdf) | 
 [ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9151100/ADMIN.view.of.Account.new.No.contributions.pdf)
 
