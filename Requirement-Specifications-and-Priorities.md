@@ -143,9 +143,9 @@
 
 --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-- **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.
+- **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.**[COMPLETE]** -- JOEL
 
-- **[High]** The edit account page is accessed through the account page.
+- **[High]** The edit account page is accessed through the account page. **[COMPLETE]** -- JOEL
 
 
 ### 4. ADMIN FILE EDIT PAGE:
