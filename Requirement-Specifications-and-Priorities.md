@@ -39,19 +39,23 @@
 - **[Medium]** Apply the final design. **[Not started]**
 
 
-### 3. FILE:
+### 3. VICTIM FILE:
 [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
-- **[High]** On the File page, all users can see the detailed information and description of per "rights". The "Details" section includes: Full Name, Gender, Ethnic Group, Occupation, Work place, "Rightist" year, Year of Birth, Status, Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the victim. [In progress] -- Yule
+- **[High]** On the File page, all users can see the detailed information and description of per "rights". The "Details" section includes: Full Name, Gender, Ethnic Group, Occupation, Work place, "Rightist" year, Year of Birth, Status, Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the victim. "Biography" section is also included based on the database documents we have that was written about the person. [In progress] -- Yule
 
-- **[High]** On the File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that contains "Delete" and "Cancel" button. Share button is also included next to these buttons. [In progress] -- An
+- **[High]** "Additional Files" contains file format such as memoir, book, bibliography. Each file has its own individual drop down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop down to view more.
 
-- **[High]** On the File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what should be added/updated. A "?" button is shown next to the "request to modify" button to represent the purpose of the the "Request to modify" button. Share button is also included next to these buttons. **[Done]** -- Weilon
+- **[High]** On the File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that states: "Are you sure you want to delete "File Name"?" as it also contains "Delete" and "Cancel" button. Share button is also included next to these buttons. [In progress] -- An
 
-- **[Medium]** A profile image of the victim (if any) and full name is provided at the top of the page.
+- **[High]** On the File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what should be added/updated. A "?" button is shown next to the "request to modify" button to represent the purpose of the "Request to Modify" button. Share button is also included next to these buttons. **[Done]** -- Weilon
+
+- **[Medium]** A share button is included for both Admin and User view which allows users to copy url or download pdf. It is located at the right side of the page with other small buttons.
 
 - **[Medium]** A mini gallery is included in the files page based on what we have in our data or when users uploads image in a victim's file through the Pubic Contribution page. 
+
+- **[Medium]** A profile image of the victim (if any) and full name is provided at the top of the page.
  
 - **[High]** Memoir page bugs **[in-progress]** -- Yule (related to Admin functions and DB structure)
   - First/Last names are not correctly placed in the DB.
@@ -145,9 +149,9 @@
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
 
-- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populates in real-time). **[IN-PROGRESS]** -- WEILSON/AN
+- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populates in real-time). **[IN-PROGRESS]** -- WEILON/AN
 
-- **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement) **[COMPLETE]** -- JOEL/WEILSON
+- **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement) **[COMPLETE]** -- JOEL/WEILON
 
 
 ### 3. EDIT ACCOUNT:
@@ -162,12 +166,12 @@
 
 
 ### 4. ADMIN FILE EDIT PAGE:
- [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
-  --!! (DESIGN LAST UPDATED: N/A (No design, but will use existing code made by An) - Kristie)
+xx -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
+  --!! (DESIGN LAST UPDATED: N/A (Will create design soon) - Kristie)
 
-- **[High]** On the Archive File page, the admin user has the ability to update the victim details or add additional files (memoir, images, etc).
+- **[High]** On the "Modify File" page, the admin user has the ability to update the victim details or add additional files related to the victim (memoir, books, images, etc).
 
-- **[High]** The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
+- **[High]** Once Admin submit the new changes, it updates the victim's page.
 
 
 ### 5. GALLERY:
