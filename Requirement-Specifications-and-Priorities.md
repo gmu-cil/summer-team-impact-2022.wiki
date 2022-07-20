@@ -39,28 +39,28 @@
 - **[Medium]** Apply the final design. **[Not started]**
 
 
-### 3. FILE: [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public.
+### 3. FILE:
+[Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
-- **[High]** On the File page, all users can see the detailed information and description of per "rights". The "Details" section  includes: Full Name, Gender, Ethnic Group, Occupation, Work place, "Rightist" year, Year of Birth, Status, Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the victim. [In progress] -- Yule
+- **[High]** On the File page, all users can see the detailed information and description of per "rights". The "Details" section includes: Full Name, Gender, Ethnic Group, Occupation, Work place, "Rightist" year, Year of Birth, Status, Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the victim. [In progress] -- Yule
 
-- **[High]** On the File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button shows a confirmation pop-up with "Delete" or "Cancel" button. [In progress] -- An
+- **[High]** On the File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that contains "Delete" and "Cancel" button. Share button is also included next to these buttons. [In progress] -- An
 
-- **[High]** On the File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what **[Done]** -- Weilon
+- **[High]** On the File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what should be added/updated. A "?" button is shown next to the "request to modify" button to represent the purpose of the the "Request to modify" button. Share button is also included next to these buttons. **[Done]** -- Weilon
 
-- **[Medium]** On the Victim's file page, profile image (if any) and full name is provided at the top of the page.
+- **[Medium]** A profile image of the victim (if any) and full name is provided at the top of the page.
 
-- **[Medium]** On the Victim's file page, "Details" about the victim are included with: Full Name, Gender, Ethnic Group, Occupation, Work place, "Rightist" year, Year of Birth, Status, Year of Death.
-
-- **[High]** On the Victim's file page, "Description" about the victim is included. The description in the victim's file page should match the description searched in the Browse Collection result page with the victim as well.
-
+- **[Medium]** A mini gallery is included in the files page based on what we have in our data or when users uploads image in a victim's file through the Pubic Contribution page. 
+ 
 - **[High]** Memoir page bugs **[in-progress]** -- Yule (related to Admin functions and DB structure)
   - First/Last names are not correctly placed in the DB.
   - Need to check the mapping on Education
   - Description: Year is not showing up, the first letter is cut off for the description.
 
 
-### 4. PUBLIC CONTRIBUTIONS: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143870/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143873/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143877/Rejected.Contributions.pdf)
+### 4. PUBLIC CONTRIBUTIONS:
+[Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143870/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143873/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143877/Rejected.Contributions.pdf)
   -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
@@ -96,7 +96,7 @@
 
 - **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [In progress] -- Weilon
 
-- **[B]**. UPLOAD FILE Form ADMIN : 
+- **[B]**. UPLOAD FILE Form ADMIN: 
 [ADMIN VIEW Upload request – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143937/ADMIN.VIEW.Upload.request.1.pdf) | 
 [ADMIN VIEW Upload request w image – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143938/ADMIN.VIEW.Upload.request.w.image.1.pdf) | 
 [ADMIN VIEW Upload request w image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143939/ADMIN.VIEW.Upload.request.w.image.pdf) | 
@@ -139,7 +139,8 @@
 - **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. **[Done]** -- Weilon
 
 
-### 2. PROJECT OVERVIEW: [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf) **[In progress]** --Weilon
+### 2. PROJECT OVERVIEW:
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf) **[In progress]** --Weilon
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
@@ -169,15 +170,16 @@
 - **[High]** The Archive File page is accessed by Admin once on a victim "file" page, by clicking the button "modify file".
 
 
-### 5. GALLERY: [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150497/Browse.Gallery_V3.pdf) 
--- This page will contain images from both our own data and outside sources uploaded by users through Public Contribution (Victim's page) and our project research.
+### 5. GALLERY:
+[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150497/Browse.Gallery_V3.pdf) 
+-- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
   --!! (DESIGN LAST UPDATED: 07/20/22 10:05AM - Kristie)
 
 - **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under "Browse" dropdown.
 
 - **[High]** On the Gallery page, a search bar is provided for users to search for image based on keywords from Title, Description and source.
 
-- **[High]** For each image, a "Learn More" overlay is shown when an image is hovered with a mouse. When an image is selected, each image includes Title, Description, and Source link (if a source is avaliable) at the bottom of the image.
+- **[High]** For each image, a "Learn More" overlay is shown when an image is hovered with a mouse. When an image is selected, each image includes Title, Description, and Source link (if a source is available) at the bottom of the image.
 
 - **[High]** On the Gallery page, default album name are provided underneath the search bar (ALL, Camps, Media, People Other).
 
