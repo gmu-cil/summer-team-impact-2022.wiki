@@ -2,7 +2,7 @@
 
 ### 1. HOME: 
 [Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144387/Home.before.Log.In.pdf)
- -- The first page users see when coming to the website. [In progress for page] [Weilon]
+ -- The first page users see when coming to the website. [In progress for page] [Joel]
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.[in-progress] -- Design team
