@@ -92,7 +92,7 @@
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 
-- **[High]** On the Account page, users with an account can edit account, request upload, log out.
+- **[High]** On the Account page, users with an account can edit account, request upload, log out. **[in-progress]** -- JOEL
 
 - **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] -- Weilon
 
@@ -112,17 +112,17 @@
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
 
-- **[High]** On the home page, all users can switch the website content between English and Chinese.(The default is English)
+- **[High]** On the home page, all users can switch the website content between English and Chinese.(The default is English) **[in-progress]** -- JOEL
 
-- **[High]** On the home page, all users can log in or sign up.
+- **[High]** On the home page, all users can log in or sign up. **[COMPLETE]** -- JOEL
 
 - **[High]** On the home page, all users can use a search bar that searches the archive and can be redirected to the main browse search page. [Done] -Yule 
 
-- **[High]** On the home page, all users can click the about to see the description about this movement.
+- **[High]** On the home page, all users can click the about to see the description about this movement. **[COMPLETE]** --JOEL
 
-- **[High]** On the home page, all users can click browse to browse the archive files.
+- **[High]** On the home page, all users can click browse to browse the archive files. **[COMPLETE]** -- JOEL
 
-- **[High]** On the home page, all users can view 3 of 15 featured victims files (the three should be randomly generated from the the 15)
+- **[High]** On the home page, all users can view 3 of 15 featured victims files (the three should be randomly generated from the the 15). 
 
 
 ### 2. PROJECT OVERVIEW : 
@@ -132,9 +132,9 @@
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
 
-- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populates in real-time).
+- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populates in real-time). **[IN-PROGRESS]** -- WEILSON/AN
 
-- **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement)
+- **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement) **[COMPLETE]** -- JOEL/WEILSON
 
 
 ### 3. EDIT ACCOUNT:
