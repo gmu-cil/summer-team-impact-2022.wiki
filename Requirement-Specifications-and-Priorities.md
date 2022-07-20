@@ -1,30 +1,60 @@
 # P1: 5 Most Important Pages
 
-### 1. BROWSE COLLECTIONS (previously called Archive): 
+### 1. HOME: 
+[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144387/Home.before.Log.In.pdf)
+ -- The first page users see when coming to the website. [In progress for page] [Weilon]
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+
+- **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.[in-progress] -- Design team
+
+- **[High]** On the home page, all users can switch the website content between English and Chinese.(The default is English) **[Done, need double check after additional contents are there]** -- JOEL
+
+- **[High]** On the home page, all users can log in or sign up. **[Done]** -- JOEL
+
+- **[High]** On the home page, all users can use a search bar that searches the archive and can be redirected to the main browse search page. **[Done]** -Yule 
+
+- **[High]** On the home page, all users can click the about to see the description about this movement. **[Done]** --JOEL
+
+- **[High]** On the home page, all users can click browse to browse the archive files. **[Done]** -- JOEL
+
+- **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the the 15) -- the featurable "rightists" can be tagged in the database by including the "featured" field. **[Not started]**
+
+### 2. BROWSE COLLECTIONS (previously called Archive): 
 [Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150456/Browse.Collections_V7.pdf)
- -- The search page contains victims files in our database and user contributions added by the public.
+ -- The search page contains victims files in our database and user contributions added by the public. -- [Done]
   --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
-- **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop down on the search bar is also provided to search "All Fields, Name, Description". **[in-progress]** --Yule
+- **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop down on the search bar is also provided to search "All Fields, Name, Description". **[Done]** --Yule
 
-- **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input.**[in-progress]** --Yule
+- **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input.**[Done]** --Yule
+
+- **[High]** Improve the accuracy of search results by tuning the DB queries. **[Not started]**
+
+- **[Medium]** Apply the final design. **[Not started]**
+
+- **[High]** Memoir page bugs **[in-progress]** -- Yule (related to Admin functions and DB structure)
+  - First/Last names are not correctly placed in the DB.
+  - Need to check the mapping on Education
+  - Description: Year is not showing up, the first letter is cut off for the description.
 
 
-### 2. PUBLIC CONTRIBUTIONS: 
+### 3. PUBLIC CONTRIBUTIONS: 
 [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143870/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143873/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143877/Rejected.Contributions.pdf)
   -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-- **[High]** On the Public Contributions page, the admin user can see all public contributions(New, Accepted, Rejected). 
+- **[High]** The design team needs to tune the Public Contribution pages and pop-up menus (e.g., icons), so they are not confusing. [in-progress] -- Design Team
 
-- **[High]** On the Public Contributions page, the admin user can edit, accept and delete the new public contribution.
+- **[High]** On the Public Contributions page, the admin user can see all public contributions (New, Accepted, Rejected). **[Done]** -- An
 
-- **[High]** On the Public Contributions page, Admin can select "read more" on any file and it should show the full file info and give the user the ability to edit, accept, or reject.
+- **[High]** On the Public Contributions page, the admin user can edit (some errors here), accept and delete the new public contribution. **[in-progress]** -- An
 
-- **[High]** On the Public Contributions page, the three views are New, Accepted, and Rejected. The default view is "new"
+- **[High]** On the Public Contributions page, Admin can select "read more" on any file and it should show the full file info and give the user the ability to edit, accept, or reject. **[Done]** -- An
 
-- **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page.
+- **[High]** On the Public Contributions page, the three views are New, Accepted, and Rejected. The default view is "new". **[Done]** -- An
+
+- **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page. **[in-progress]** -- An
 
 
 ### 3. REQUEST FORM
@@ -38,13 +68,16 @@
 
   -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] -- Weilon
 
-- **[High]** On the Request Form page, non-admin users can upload a new contribution through a form. 
+- **[High]** On the Request Form page, non-admin users can upload a new contribution through a form. **[Done]** -- Weilon
 
-- **[High]** On the Request Form page, non-admin users can request to add or delete an existing profile through a form. [In progress] -- Weilon
+- **[High]** On the memoir ("rightist") page, there's button to make a modification request: non-admin users can submit a blank form to make any request to modify/delete the data. [In progress] -- Weilon
 
-- **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
+- **[High]** After submitting the modification request, there will be a pop-up message about thanking him/her. This design is somewhere in the Github [In progress] -- Weilon
 
-- **[B]**  UPLOAD FILE Form ADMIN : 
+- **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [In progress] -- Weilon
+
+
+- **[B]**. UPLOAD FILE Form ADMIN : 
 [ADMIN VIEW Upload request – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143937/ADMIN.VIEW.Upload.request.1.pdf) | 
 [ADMIN VIEW Upload request w image – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143938/ADMIN.VIEW.Upload.request.w.image.1.pdf) | 
 [ADMIN VIEW Upload request w image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143939/ADMIN.VIEW.Upload.request.w.image.pdf) | 
@@ -69,19 +102,18 @@
 
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-- **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
 
 ### 4. FILE: [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
   --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
 - **[High]** On the Archive File page, all users can see the detailed information and description of per "rights". [In progress] -- Yule
 
-- **[High]** On the Archive File page (admin view), the admin user can "modify" and "delete" the archive file.
+- **[High]** On the Archive File page (admin view), the admin user can "modify" and "delete" the archive file. [In progress] -- An
 
-- **[High]** On the Archive File page (user view), the non-admin user can "request to modify" the archive file.
+- **[High]** On the Archive File page (user view), the non-admin user can "request to modify" the archive file. **[Done]** -- Weilon
 
 
-### 5. - **[A]** ACCOUNT: (User)
+### 5. ACCOUNT: (User)
 - **[USER Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
 [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144320/Account.new.with.no.contributions.pdf) 
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
@@ -93,14 +125,9 @@
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 
-- **[High]** On the Account page, users with an account can edit account, request upload, log out. **[in-progress]** -- JOEL
+- **[High]** On the Account page, users with an account can edit account, request upload, log out. **[almost done, in-progress]** -- JOEL
 
-- **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. [In progress] -- Weilon
-
-- **[B]** ACCOUNT: ADMIN:
-[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9151099/ADMIN.view.of.Account.new.1.pdf) | 
-[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9151100/ADMIN.view.of.Account.new.No.contributions.pdf)
-
+- **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. **[Done]** -- Weilon
 
 
 #### P1 Tasks Done!!
@@ -111,24 +138,6 @@
 
 
 # P2: Second 5 Priority pages
-### 1. HOME: 
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144387/Home.before.Log.In.pdf)
- -- The first page users see when coming to the website. [In progress] [Weilon]
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
-
-- **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.
-
-- **[High]** On the home page, all users can switch the website content between English and Chinese.(The default is English) **[in-progress]** -- JOEL
-
-- **[High]** On the home page, all users can log in or sign up. **[COMPLETE]** -- JOEL
-
-- **[High]** On the home page, all users can use a search bar that searches the archive and can be redirected to the main browse search page. [Done] -Yule 
-
-- **[High]** On the home page, all users can click the about to see the description about this movement. **[COMPLETE]** --JOEL
-
-- **[High]** On the home page, all users can click browse to browse the archive files. **[COMPLETE]** -- JOEL
-
-- **[High]** On the home page, all users can view 3 of 15 featured victims files (the three should be randomly generated from the the 15). 
 
 
 ### 2. PROJECT OVERVIEW: 
