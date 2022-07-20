@@ -1,8 +1,9 @@
 # P1: 5 Most Important Pages
 
 ### 1. BROWSE COLLECTIONS (previously called Archive): 
-[Browse Collections (List+Grid).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129598/Browse.Collections.List%2BGrid._V7.pdf) -- The search page, with the list of victims (we add) and contributions added by the public.
-  --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
+[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150456/Browse.Collections_V7.pdf)
+ -- The search page contains victims files in our database and user contributions added by the public.
+  --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop down on the search bar is also provided to search "All Fields, Name, Description". **[in-progress]** --Yule
 
@@ -70,8 +71,8 @@
 
 - **[High]** On the Modification Request Form page, an ID number will be included that is tied to the original file a user is requesting to update
 
-### 4. FILE: [Victim’s File & Memoir Sample (Admin+User).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9129600/Victim.s.File.Memoir.Sample.Admin%2BUser.View.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
-  --!! (DESIGN LAST UPDATED: 07/18/22 1:43AM - Kristie)
+### 4. FILE: [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
+  --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
 - **[High]** On the Archive File page, all users can see the detailed information and description of per "rights". [In progress] -- Yule
 
@@ -125,7 +126,7 @@
 - **[High]** On the home page, all users can view 3 of 15 featured victims files (the three should be randomly generated from the the 15). 
 
 
-### 2. PROJECT OVERVIEW : 
+### 2. PROJECT OVERVIEW: 
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf)
  [In progress] --Weilon
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
@@ -150,7 +151,7 @@
 
 ### 4. ADMIN FILE EDIT PAGE:
  [Archive File (Admin View).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004805/Archive.File.Admin.View.-.Example.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
-  --!! (DESIGN LAST UPDATED: N/A (No design yet) - Kristie)
+  --!! (DESIGN LAST UPDATED: N/A (No design, but will use existing code made by An) - Kristie)
 
 - **[High]** On the Archive File page, the admin user has the ability to update the victim details or add additional files (memoir, images, etc).
 
