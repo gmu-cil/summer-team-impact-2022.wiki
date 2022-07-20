@@ -17,20 +17,42 @@
 
 - **[High]** On the home page, all users can click browse to browse the archive files. **[Done]** -- JOEL
 
-- **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the the 15) -- the featurable "rightists" can be tagged in the database by including the "featured" field. **[Not started]**
+- **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field. **[Not started]**
 
 ### 2. BROWSE COLLECTIONS (previously called Archive): 
 [Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150456/Browse.Collections_V7.pdf)
  -- The search page contains victims files in our database and user contributions added by the public. -- [Done]
-  --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
+ --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop down on the search bar is also provided to search "All Fields, Name, Description". **[Done]** --Yule
 
-- **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input.**[Done]** --Yule
+- **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input. **[Done]** --Yule
+
+- **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule
+
+- **[High]** On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. **[Done]** --Yule
+
+- **[High]** Pagination is included at the bottom of the Collections page to show how many files are being displayed on each page. **[Done]** --Yule
 
 - **[High]** Improve the accuracy of search results by tuning the DB queries. **[Not started]**
 
 - **[Medium]** Apply the final design. **[Not started]**
+
+
+### 3. FILE: [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public.
+  --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
+
+- **[High]** On the File page, all users can see the detailed information and description of per "rights". The "Details" section  includes: Full Name, Gender, Ethnic Group, Occupation, Work place, "Rightist" year, Year of Birth, Status, Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the victim. [In progress] -- Yule
+
+- **[High]** On the File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button shows a confirmation pop-up with "Delete" or "Cancel" button. [In progress] -- An
+
+- **[High]** On the File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what **[Done]** -- Weilon
+
+- **[Medium]** On the Victim's file page, profile image (if any) and full name is provided at the top of the page.
+
+- **[Medium]** On the Victim's file page, "Details" about the victim are included with: Full Name, Gender, Ethnic Group, Occupation, Work place, "Rightist" year, Year of Birth, Status, Year of Death.
+
+- **[High]** On the Victim's file page, "Description" about the victim is included. The description in the victim's file page should match the description searched in the Browse Collection result page with the victim as well.
 
 - **[High]** Memoir page bugs **[in-progress]** -- Yule (related to Admin functions and DB structure)
   - First/Last names are not correctly placed in the DB.
@@ -38,8 +60,7 @@
   - Description: Year is not showing up, the first letter is cut off for the description.
 
 
-### 3. PUBLIC CONTRIBUTIONS: 
-[Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143870/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143873/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143877/Rejected.Contributions.pdf)
+### 4. PUBLIC CONTRIBUTIONS: [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143870/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143873/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143877/Rejected.Contributions.pdf)
   -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
@@ -57,11 +78,10 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page. **[in-progress]** -- An
 
 
-### 3. REQUEST FORM
-- **[A]** UPLOAD Request Form PUBLIC : 
-[Upload request USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143889/Upload.request.USER.view.pdf)  | 
-[Upload request with 9 uploads USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143890/Upload.request.with.9.uploads.USER.view.pdf)  |  
-[Upload request with image and captions + Drop down for category.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143891/Upload.request.with.image.and.captions.%2B.Drop.down.for.category.pdf)  |  
+### 5. REQUEST FORM
+- **[A]** UPLOAD Request Form PUBLIC: 
+[Upload request USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143889/Upload.request.USER.view.pdf) | 
+[Upload request with 9 uploads USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143890/Upload.request.with.9.uploads.USER.view.pdf) | [Upload request with image and captions + Drop down for category.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143891/Upload.request.with.image.and.captions.%2B.Drop.down.for.category.pdf)  |  
 [User View_Upload request with image and captions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143894/User.View_Upload.request.with.image.and.captions.pdf)  
 
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
@@ -75,7 +95,6 @@
 - **[High]** After submitting the modification request, there will be a pop-up message about thanking him/her. This design is somewhere in the Github [In progress] -- Weilon
 
 - **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [In progress] -- Weilon
-
 
 - **[B]**. UPLOAD FILE Form ADMIN : 
 [ADMIN VIEW Upload request – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143937/ADMIN.VIEW.Upload.request.1.pdf) | 
@@ -94,7 +113,7 @@
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 
-- **[D]**. REQUEST FORM MODIFICATION (Public user) : 
+- **[D]**. REQUEST FORM MODIFICATION (Public user): 
 [modification request greeting.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143983/modification.request.greeting.pdf) | 
 [Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143984/Request.to.Update.Victims.File.pdf) | 
 [Modification Request Form (Example - filled in).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143957/Modification.Request.Form.Example.-.filled.in.pdf) |  [Modification Request Form (Example).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143977/Modification.Request.Form.Example.pdf) | 
@@ -103,46 +122,24 @@
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 
-### 4. FILE: [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public
-  --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
+# P2: Second 5 Priority pages
 
-- **[High]** On the Archive File page, all users can see the detailed information and description of per "rights". [In progress] -- Yule
-
-- **[High]** On the Archive File page (admin view), the admin user can "modify" and "delete" the archive file. [In progress] -- An
-
-- **[High]** On the Archive File page (user view), the non-admin user can "request to modify" the archive file. **[Done]** -- Weilon
-
-
-### 5. ACCOUNT: (User)
+### 1. ACCOUNT: (User)
 - **[USER Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
 [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144320/Account.new.with.no.contributions.pdf) 
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
-
 
 - **[Log out]**
 [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf) | 
 [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144357/Log.out.with.visual.background.pdf)
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-
 - **[High]** On the Account page, users with an account can edit account, request upload, log out. **[almost done, in-progress]** -- JOEL
 
 - **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. **[Done]** -- Weilon
 
 
-#### P1 Tasks Done!!
-
-- **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule
-
-- **[High]** On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. [Done] --Yule
-
-
-# P2: Second 5 Priority pages
-
-
-### 2. PROJECT OVERVIEW: 
-[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf)
- [In progress] --Weilon
+### 2. PROJECT OVERVIEW: [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf) **[In progress]** --Weilon
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
