@@ -7,28 +7,28 @@
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.[in-progress] -- Design team
 
-- **[High]** On the home page, all users can switch the website content between English and Chinese.(The default is English) **[Done, need double check after additional contents are there]** -- JOEL
+- **[High]** On the home page, all users can switch the website content between English and Chinese. (The default is English) **[Done, need double check after additional contents are there]** -- JOEL
 
 - **[High]** On the home page, all users can log in or sign up. **[Done]** -- JOEL
 
 - **[High]** On the home page, all users can use a search bar that searches the archive and can be redirected to the main browse search page. **[Done]** -Yule 
 
-- **[High]** On the home page, all users can click the about to see the description about this movement. **[Done]** --JOEL
+- **[High]** On the home page, all users can click the about to see the description of this movement. **[Done]** --JOEL
 
 - **[High]** On the home page, all users can click browse to browse the archive files. **[Done]** -- JOEL
 
-- **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field. **[Not started]**
+- **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field. **[Not started]**
 
 ### 2. BROWSE COLLECTIONS (previously called Archive): 
 [Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150456/Browse.Collections_V7.pdf)
- -- The search page contains victims files in our database and user contributions added by the public. -- [Done]
+ -- The search page contains "Rightist" files in our database and user contributions added by the public. -- [Done]
  --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
-- **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop down on the search bar is also provided to search "All Fields, Name, Description". **[Done]** --Yule
+- **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop-down on the search bar is also provided to search "All Fields, Name, Description". **[Done]** --Yule
 
 - **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input. **[Done]** --Yule
 
-- **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keyword/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections is auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule
+- **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keywords/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections are auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule
 
 - **[High]** On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. **[Done]** --Yule
 
@@ -243,7 +243,8 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150520/Browse.Gallery_V3.pdf) | [Share File .pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004834/Share.File.pdf)
 
 ##### Browse Section (Repository): 
-[Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004632/Appendix.Repositories.pdf) | [Preface Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004643/Preface.Repositories.pdf) | [Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004639/Forward.Repositories.pdf) | [Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004647/Publication.Notes.Repositories.pdf)
+[Archive Repositories (All 4 Sections).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169957/Archive.Repositories.All.pdf)
+
 
 ##### Account Login: 
 [Login:Sign-up:Forget PW.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004829/Login.Sign-up.Forget.PW.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004641/Log.out.overlay.pdf) | [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004642/Log.out.with.visual.background.pdf)
