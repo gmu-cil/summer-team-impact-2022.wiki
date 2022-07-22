@@ -42,23 +42,23 @@
 
 -- Enable searching and filtering in Chinese **[Not started]** 
 
-### 3. VICTIM FILE:
-[Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public.
+### 3. "RIGHTIST" FILE:
+[Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
 
-- **[High]** On the File page, all users can see the detailed information and description of per "rights". The "Details" section includes: Full Name, Gender, Ethnic Group, Occupation, Work place, "Rightist" year, Year of Birth, Status, Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the victim. "Biography" section is also included based on the database documents we have that was written about the person. [In progress] -- Yule
+- **[High]** On the "Rightist" File page, all users can see the detailed information and description of per "rights". The "Details" section includes Full Name, Gender, Chinese Ethnic Group, Profession, "Rightist" year, Year of Birth, Status, and Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the Rightist. The "Biography" section is also included based on the database documents we have that were written about the person. [In progress] -- Yule
 
-- **[High]** "Additional Files" contains file format such as memoir, book, bibliography. Each file has its own individual drop down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop down to view more.
+- **[High]** "Additional Files" contains file formats such as memoirs, books, and bibliographies. Each file has its own individual drop-down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop-down to view more.
 
-- **[High]** On the File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that states: "Are you sure you want to delete "File Name"?" as it also contains "Delete" and "Cancel" button. Share button is also included next to these buttons. [In progress] -- An
+- **[High]** On the "Rightist" File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that states: "Are you sure you want to delete "File Name"?" as it also contains "Delete" and "Cancel" button. Share button is also included next to these buttons. [In progress] -- An
 
-- **[High]** On the File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what should be added/updated. A "?" button is shown next to the "request to modify" button to represent the purpose of the "Request to Modify" button. Share button is also included next to these buttons. **[Done]** -- Weilon
+- **[High]** On the "Rightist" File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what should be added/updated. A "?" button is shown next to the "request to modify" button to represent the purpose of the "Request to Modify" button. The share button is also included next to these buttons. **[Done]** -- Weilon
 
-- **[Medium]** A share button is included for both Admin and User view which allows users to copy url or download pdf. It is located at the right side of the page with other small buttons.
+- **[Medium]** A share button is included for both Admin and User view which allows users to copy URL or download pdf. It is located on the right side of the page with other small buttons.
 
-- **[Medium]** A mini gallery is included in the files page based on what we have in our data or when users uploads image in a victim's file through the Pubic Contribution page. 
+- **[Medium]** A mini gallery is included in the files page based on what we have in our data or when users uploads an image in a Rightist's file through the Pubic Contribution page. 
 
-- **[Medium]** A profile image of the victim (if any) and full name is provided at the top of the page.
+- **[Medium]** A profile image of the Rightist (if any) and full name is provided at the top of the page.
  
 - **[High]** Memoir page bugs **[in-progress]** -- Yule (related to Admin functions and DB structure)
   - First/Last names are not correctly placed in the DB.
@@ -97,9 +97,9 @@
 
 - **[High]** On the Request Form page, non-admin users can upload a new contribution through a form. **[Done]** -- Weilon
 
-- **[High]** On the memoir ("rightist") page, there's button to make a modification request: non-admin users can submit a blank form to make any request to modify/delete the data. [In progress] -- Weilon
+- **[High]** On the memoir ("rightist") page, there's a button to make a modification request: non-admin users can submit a blank form to make any request to modify/delete the data. [In progress] -- Weilon
 
-- **[High]** After submitting the modification request, there will be a pop-up message about thanking him/her. This design is somewhere in the Github [In progress] -- Weilon
+- **[High]** After submitting the modification request, there will be a pop-up message thanking him/her. This design is somewhere in the Github [In progress] -- Weilon
 
 - **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [In progress] -- Weilon
 
@@ -141,9 +141,9 @@
 [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144357/Log.out.with.visual.background.pdf)
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-- **[High]** On the Account page, users with an account can edit account, request upload, log out. **[almost done, in-progress]** -- JOEL
+- **[High]** On the Account page, users with an account can edit account, request uploads, log out. **[almost done, in-progress]** -- JOEL
 
-- **[High]** On the Account page, if users with an account has made contributions, they can see past contributions and can request to delete. **[Done]** -- Weilon
+- **[High]** On the Account page, if users with an account have made contributions, they can see past contributions and can request to delete. **[Done]** -- Weilon
 
 
 ### 2. PROJECT OVERVIEW:
@@ -174,7 +174,7 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 
 - **[High]** On the "Modify File" page, the admin user has the ability to update the victim details or add additional files related to the victim (memoir, books, images, etc).
 
-- **[High]** Once Admin submit the new changes, it updates the victim's page.
+- **[High]** Once Admin submits the new changes, it updates the "Rightist" file page.
 
 
 ### 5. GALLERY:
@@ -182,15 +182,37 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
   --!! (DESIGN LAST UPDATED: 07/20/22 10:05AM - Kristie)
 
-- **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under "Browse" dropdown.
+- **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under the "Browse" dropdown.
 
-- **[High]** On the Gallery page, a search bar is provided for users to search for image based on keywords from Title, Description and source.
+- **[High]** On the Gallery page, a search bar is provided for users to search for images based on keywords from Title, Description, and source.
 
-- **[High]** For each image, a "Learn More" overlay is shown when an image is hovered with a mouse. When an image is selected, each image includes Title, Description, and Source link (if a source is available) at the bottom of the image.
+- **[High]** For each image, a "Learn More" overlay is shown when an image hovers with a mouse. When an image is selected, each image includes a Title, Description, and Source link (if a source is available) at the bottom of the image.
 
-- **[High]** On the Gallery page, default album name are provided underneath the search bar (ALL, Camps, Media, People Other).
+- **[High]** On the Gallery page, default album names are provided underneath the search bar (ALL, Camps, Media, People Other).
 
 - **[High]** On the Gallery page (Admin view) Admin can upload images openly to different sub-categories, such as camps, media, people, etc.
+
+
+# P3: Other pages
+
+### 1. Repository:
+[Archive Repositories (All).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169863/Archive.Repositories.All.pdf)
+-- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
+  --!! (DESIGN LAST UPDATED: 07/22/22 2:20PM - Designed by Bailey, Wiki content written by Kristie)
+
+- **[Medium]** The Repository page contains a total of four section tabs at the top of the page which include (in order): Forward, Publication Notes, Appendix, and Preface.
+
+- **[Medium]** The "Forward" section includes two total pdf files, "A large dictionary of the names of the victims in 1957" and "Text by Mr. Yan Changgui". The title/pdf view is included on the left column titled "Forward" whereas a download button is provided on the right column titled "Download".
+
+- **[Medium]** The "Publication Notes" section is a "Read-only" page that shows HTML content about the "Imprint" document.
+
+- **[Medium]** The "Appendix" section has a total of 31 (?) files all displayed on one page. The title/pdf view is included on the left column titled "Appendix" whereas a download button is provided on the right column titled "Download".
+
+- **[Medium]** The "Preface" section has a total of 15 files all displayed on one page. The title/pdf view is included on the left column titled "Preface" whereas a download button is provided on the right column titled "Download".
+
+
+### 1. Resource: 
+[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169855/Resources.1.pdf)
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
