@@ -26,7 +26,7 @@
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop-down on the search bar is also provided to search "All Fields, Name, Description". **[Done]** --Yule
 
-- **[High]** On the Browse Collections page, all users can use page filters to view search results in "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input. **[Done]** --Yule
+- **[High]** On the Browse Collections page, all users can use page filters to view search results in the "List" or "Grid" view while being able to view a certain amount of results per page (30, 60, 90). This filter section is automatically generated once an input is selected. "List" and "30" results are the default input. **[Done]** --Yule
 
 - **[High]** On the Browse Collections page, all users can use the filter panel to help narrow down search results and find specific keywords/categories (name, ethnic group, occupation, rightist year, gender, status). All filter selections are auto-generated. A "Clear Filter" button is also provided in the filter panel to reset their filter selections.**[Done]** --Yule
 
@@ -50,7 +50,7 @@
 
 - **[High]** "Additional Files" contains file formats such as memoirs, books, and bibliographies. Each file has its own individual drop-down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop-down to view more.
 
-- **[High]** On the "Rightist" File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that states: "Are you sure you want to delete "File Name"?" as it also contains "Delete" and "Cancel" button. Share button is also included next to these buttons. [In progress] -- An
+- **[High]** On the "Rightist" File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that states: "Are you sure you want to delete "File Name"?" as it also contains the "Delete" and "Cancel" buttons. The share button is also included next to these buttons. [In progress] -- An
 
 - **[High]** On the "Rightist" File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what should be added/updated. A "?" button is shown next to the "request to modify" button to represent the purpose of the "Request to Modify" button. The share button is also included next to these buttons. **[Done]** -- Weilon
 
@@ -134,14 +134,14 @@
 ### 1. ACCOUNT: (User)
 - **[USER Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
 [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144320/Account.new.with.no.contributions.pdf) 
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00 PM - BAILEY)
 
 - **[Log out]**
 [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf) | 
 [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144357/Log.out.with.visual.background.pdf)
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 07/19/22 3:00 PM - BAILEY)
 
-- **[High]** On the Account page, users with an account can edit account, request uploads, log out. **[almost done, in-progress]** -- JOEL
+- **[High]** On the Account page, users with an account can edit account, request uploads, and log out. **[almost done, in-progress]** -- JOEL
 
 - **[High]** On the Account page, if users with an account have made contributions, they can see past contributions and can request to delete. **[Done]** -- Weilon
 
@@ -150,9 +150,9 @@
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf) **[In progress]** --Weilon
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-- **[High]** On the Project Overview page, all users can see the text about this project and about the results from our research/data found.
+- **[High]** On the Project Overview page, all users can see the text about this project and about the results of our research/data found.
 
-- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populates in real-time). **[IN-PROGRESS]** -- WEILON/AN
+- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populate in real-time). **[IN-PROGRESS]** -- WEILON/AN
 
 - **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement) **[COMPLETE]** -- JOEL/WEILON
 
@@ -200,7 +200,7 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 -- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
   --!! (DESIGN LAST UPDATED: 07/22/22 2:20PM - Designed by Bailey, Wiki content written by Kristie)
 
-- **[Medium]** The Repository page contains a total of four section tabs at the top of the page which include (in order): Forward, Publication Notes, Appendix, and Preface.
+- **[Medium]** The Repository page contains a total of four section tabs at the top of the page which includes (in order): Forward, Publication Notes, Appendix, and Preface.
 
 - **[Medium]** The "Forward" section includes two total pdf files, "A large dictionary of the names of the victims in 1957" and "Text by Mr. Yan Changgui". The title/pdf view is included on the left column titled "Forward" whereas a download button is provided on the right column titled "Download".
 
@@ -211,7 +211,7 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 - **[Medium]** The "Preface" section has a total of 15 files all displayed on one page. The title/pdf view is included on the left column titled "Preface" whereas a download button is provided on the right column titled "Download".
 
 
-### 1. Resource: 
+### 2. Resource: 
 [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169855/Resources.1.pdf)
 
 
@@ -243,7 +243,6 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 
 ##### Browse Section (Repository): 
 [Archive Repositories (All 4 Sections).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169957/Archive.Repositories.All.pdf)
-
 
 ##### Account Login: 
 [Login:Sign-up:Forget PW.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004829/Login.Sign-up.Forget.PW.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004641/Log.out.overlay.pdf) | [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004642/Log.out.with.visual.background.pdf)
