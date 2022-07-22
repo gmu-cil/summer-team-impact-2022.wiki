@@ -215,8 +215,7 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169855/Resources.1.pdf)
 
 
---------------------------------------------------------------------------------------------------------------------------------------------------
-### Reference
+# Reference
 
 #### DROP DOWNS:
 - **[About]** 
