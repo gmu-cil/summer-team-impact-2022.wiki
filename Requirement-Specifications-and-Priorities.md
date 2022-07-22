@@ -32,12 +32,15 @@
 
 - **[High]** On the Browse Collections page, the archive is organized in alphabetical order. The default page shows the total files submitted in the web archive (Example: "Search Results: 41,240"). Each alphabet page shows total results in accordance with their letter. "All" shows the results of each alphabet altogether. **[Done]** --Yule
 
-- **[High]** Pagination is included at the bottom of the Collections page to show how many files are being displayed on each page. **[Done]** --Yule
+- **[High]** Interaction between different browse components (Pagination, view mode, result per page, letter buttons, etc.) to correctly show how many files are being displayed on each page. **[Done]** --Yule
 
 - **[High]** Improve the accuracy of search results by tuning the DB queries. **[Not started]**
 
 - **[Medium]** Apply the final design. **[Not started]**
 
+- Mapping English and Chinese words of choice **[in-progress]** -- Yule
+
+-- Enable searching and filtering in Chinese **[Not started]** 
 
 ### 3. VICTIM FILE:
 [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual victims (we add) and contributions added by the public.
