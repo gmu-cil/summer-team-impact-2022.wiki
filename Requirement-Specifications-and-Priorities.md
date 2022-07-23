@@ -154,9 +154,9 @@
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf) **[In progress]** --Weilon
  --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-- **[High]** On the Project Overview page, all users can see the text about this project and about the results of our research/data found.
+- **[High]** On the Project Overview page, all users can see the text about this project and about the results of our research/data found. [Page is DONE, just need to insert data] WEILON
 
-- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populate in real-time). **[IN-PROGRESS]** -- WEILON/AN
+- **[High]** On the Project Overview page, data will be displayed in the form of graphs(that populate in real-time). **[Display the graph is DONE, just need complete data]** -- WEILON/AN
 
 - **[High]** The Project Overview page can be accessed through the 1st tier nav bar "About" dropdown, or from the button at the bottom of the "About" page (about movement) **[COMPLETE]** -- JOEL/WEILON
 
@@ -176,7 +176,7 @@
 xx -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
   --!! (DESIGN LAST UPDATED: N/A (Will create design soon) - Kristie)
 
-- **[High]** On the "Modify File" page, the admin user has the ability to update the victim details or add additional files related to the victim (memoir, books, images, etc).
+- **[High]** On the "Modify File" page, the admin user has the ability to update the victim details or add additional files related to the victim (memoir, books, images, etc). 
 
 - **[High]** Once Admin submits the new changes, it updates the "Rightist" file page.
 
