@@ -48,7 +48,7 @@
 
 - **[High]** On the "Rightist" File page, all users can see the detailed information and description of per "rights". The "Details" section includes Full Name, Gender, Chinese Ethnic Group, Profession, "Rightist" year, Year of Birth, Status, and Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the Rightist. The "Biography" section is also included based on the database documents we have that were written about the person. [In progress] -- Yule
 
-- **[High]** "Additional Files" contains file formats such as memoirs, books, and bibliographies. Each file has its own individual drop-down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop-down to view more.
+- **[High]** "Additional Files" contains file formats such as memoirs, books, and bibliographies. Each file has its own individual drop-down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop-down to view more. [In-progress] --Yule
 
 - **[High]** On the "Rightist" File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that states: "Are you sure you want to delete "File Name"?" as it also contains the "Delete" and "Cancel" buttons. The share button is also included next to these buttons. [In progress] -- An
 
@@ -58,12 +58,16 @@
 
 - **[Medium]** A mini gallery is included in the files page based on what we have in our data or when users uploads an image in a Rightist's file through the Pubic Contribution page. [Not started(TBD)]
 
-- **[Medium]** A profile image of the Rightist (if any) and full name is provided at the top of the page.
+- **[Medium]** A profile image of the Rightist (if any) and full name is provided at the top of the page. [Not started]
  
 - **[High]** Memoir page bugs **[in-progress]** -- Yule (related to Admin functions and DB structure)
   - First/Last names are not correctly placed in the DB.
   - Need to check the mapping on Education
   - Description: Year is not showing up, the first letter is cut off for the description.
+
+- Apply the final design. [In-progress] --Yule
+
+- Chinese version of profile page. [In-progress] --Yule
 
 
 ### 4. PUBLIC CONTRIBUTIONS:
