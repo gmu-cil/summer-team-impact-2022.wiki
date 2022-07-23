@@ -40,7 +40,7 @@
 
 - Mapping English and Chinese words of choice **[in-progress]** -- Yule
 
--- Enable searching and filtering in Chinese **[Not started]** 
+- Enable searching and filtering in Chinese **[Not started]** 
 
 ### 3. "RIGHTIST" FILE:
 [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
