@@ -36,7 +36,7 @@
 
 - **[High]** Improve the accuracy of search results by tuning the DB queries. **[Not started]**
 
-- **[Medium]** Apply the final design. **[Not started]**
+- **[Medium]** Apply the final design. **[In-progress]** --Yule
 
 - Mapping English and Chinese words of choice **[in-progress]** -- Yule
 
@@ -54,9 +54,9 @@
 
 - **[High]** On the "Rightist" File page (User view), the non-admin user can "request to modify" the archive file. The button shows a modification form that allows users to explain what should be added/updated. A "?" button is shown next to the "request to modify" button to represent the purpose of the "Request to Modify" button. The share button is also included next to these buttons. **[Done]** -- Weilon
 
-- **[Medium]** A share button is included for both Admin and User view which allows users to copy URL or download pdf. It is located on the right side of the page with other small buttons.
+- **[Medium]** A share button is included for both Admin and User view which allows users to copy URL or download pdf. It is located on the right side of the page with other small buttons. [Done] -- Yule
 
-- **[Medium]** A mini gallery is included in the files page based on what we have in our data or when users uploads an image in a Rightist's file through the Pubic Contribution page. 
+- **[Medium]** A mini gallery is included in the files page based on what we have in our data or when users uploads an image in a Rightist's file through the Pubic Contribution page. [Not started(TBD)]
 
 - **[Medium]** A profile image of the Rightist (if any) and full name is provided at the top of the page.
  
@@ -200,15 +200,17 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 -- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
   --!! (DESIGN LAST UPDATED: 07/22/22 2:20PM - Designed by Bailey, Wiki content written by Kristie)
 
-- **[Medium]** The Repository page contains a total of four section tabs at the top of the page which includes (in order): Forward, Publication Notes, Appendix, and Preface.
+- **[Medium]** The Repository page contains a total of four section tabs at the top of the page which includes (in order): Forward, Publication Notes, Appendix, and Preface. [Done] -- Yule
 
-- **[Medium]** The "Forward" section includes two total pdf files, "A large dictionary of the names of the victims in 1957" and "Text by Mr. Yan Changgui". The title/pdf view is included on the left column titled "Forward" whereas a download button is provided on the right column titled "Download".
+- **[Medium]** The "Forward" section includes two total pdf files, "A large dictionary of the names of the victims in 1957" and "Text by Mr. Yan Changgui". The title/pdf view is included on the left column titled "Forward" whereas a download button is provided on the right column titled "Download". [In-progress] --Yule
 
-- **[Medium]** The "Publication Notes" section is a "Read-only" page that shows HTML content about the "Imprint" document.
+- **[Medium]** The "Publication Notes" section is a "Read-only" page that shows HTML content about the "Imprint" document. [Done] --Yule
 
-- **[Medium]** The "Appendix" section has a total of 31 (?) files all displayed on one page. The title/pdf view is included on the left column titled "Appendix" whereas a download button is provided on the right column titled "Download".
+- **[Medium]** The "Appendix" section has a total of 31 (?) files all displayed on one page. The title/pdf view is included on the left column titled "Appendix" whereas a download button is provided on the right column titled "Download". [In-progress] --Yule
 
-- **[Medium]** The "Preface" section has a total of 15 files all displayed on one page. The title/pdf view is included on the left column titled "Preface" whereas a download button is provided on the right column titled "Download".
+- **[Medium]** The "Preface" section has a total of 15 files all displayed on one page. The title/pdf view is included on the left column titled "Preface" whereas a download button is provided on the right column titled "Download". [In-progress] --Yule
+
+- Apply final design [Not started] 
 
 
 ### 2. Resource: 
