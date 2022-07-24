@@ -214,6 +214,8 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 
 - **[Medium]** The "Preface" section has a total of 15 files all displayed on one page. The title/pdf view is included on the left column titled "Preface" whereas a download button is provided on the right column titled "Download". [In-progress] --Yule
 
+- Chinese version of this page with listed functions above.  [Done] --Yule
+
 - Apply final design [Not started] 
 
 
