@@ -20,9 +20,9 @@
 - **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field. **[Not started]**
 
 ### 2. BROWSE COLLECTIONS (previously called Archive): 
-[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150456/Browse.Collections_V7.pdf)
+[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182163/Browse.Collections_V9.pdf)
  -- The search page contains "Rightist" files in our database and user contributions added by the public. -- [Done]
- --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
+ --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie)
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop-down on the search bar is also provided to search "All Fields, Name, Description". **[Done]** --Yule
 
@@ -43,8 +43,8 @@
 - Enable searching and filtering in Chinese **[Not started]** 
 
 ### 3. "RIGHTIST" FILE:
-[Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150473/Victim.s.File_V7_072022pdf.pdf) -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
-  --!! (DESIGN LAST UPDATED: 07/20/22 10AM - Kristie)
+[Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182170/Rightist.Files_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182175/Rightist.File_Overlays.pdf) -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
+  --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie)
 
 - **[High]** On the "Rightist" File page, all users can see the detailed information and description of per "rights". The "Details" section includes Full Name, Gender, Chinese Ethnic Group, Profession, "Rightist" year, Year of Birth, Status, and Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the Rightist. The "Biography" section is also included based on the database documents we have that were written about the person. [In progress] -- Yule
 
@@ -172,9 +172,9 @@
 - **[High]** The edit account page is accessed through the account page. **[COMPLETE]** -- JOEL
 
 
-### 4. ADMIN FILE EDIT PAGE:
-xx -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
-  --!! (DESIGN LAST UPDATED: N/A (Will create design soon) - Kristie)
+### 4. MODIFY "RIGHTIST" FILE - ADMIN EDIT:
+[Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182195/Rightist.File_Modify.File.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
+  --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie
 
 - **[High]** On the "Modify File" page, the admin user has the ability to update the victim details or add additional files related to the victim (memoir, books, images, etc). 
 
@@ -182,9 +182,9 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 
 
 ### 5. GALLERY:
-[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150497/Browse.Gallery_V3.pdf) 
+[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182207/Browse.Gallery_V4.pdf)
 -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
-  --!! (DESIGN LAST UPDATED: 07/20/22 10:05AM - Kristie)
+  --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie)
 
 - **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under the "Browse" dropdown.
 
@@ -245,9 +245,10 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 ##### About Section: 
 [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004623/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004613/Resources.pdf)
 
-##### Browse Section (Collections, File, Gallery): 
-[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150512/Browse.Collections_V7.pdf) | [Victim's File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150516/Victim.s.File_V7_072022pdf.pdf) | 
-[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9150520/Browse.Gallery_V3.pdf) | [Share File .pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004834/Share.File.pdf)
+##### Browse Section (Collections, "Rightist" File (+ Overlays & Modify File), Gallery):
+[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182215/Browse.Collections_V9.pdf) | [Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182217/Rightist.Files_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182232/Rightist.File_Overlays.pdf) | 
+[Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182233/Rightist.File_Modify.File.pdf) | 
+[Browse Gallery_V4.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182237/Browse.Gallery_V4.pdf)
 
 ##### Browse Section (Repository): 
 [Archive Repositories (All 4 Sections).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169957/Archive.Repositories.All.pdf)
@@ -273,7 +274,7 @@ xx -- This page is shown when Admin wants to modify a victim's file when accessi
 [Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004625/Account.Drop.Down.pdf) | [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004616/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004633/Browse.Drop.Down.pdf)
 
 ##### Footer Content: 
-[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004815/Terms.and.Conditions.pdf)
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182251/Terms.and.Conditions.pdf)
 
 ##### About Team:
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144498/About.Team.pdf)
