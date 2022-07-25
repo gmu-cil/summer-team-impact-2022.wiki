@@ -280,8 +280,12 @@ Account: (Admin)
 ##### Account Login: 
 [Login:Sign-up:Forget PW.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004829/Login.Sign-up.Forget.PW.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004641/Log.out.overlay.pdf) | [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004642/Log.out.with.visual.background.pdf)
 
-##### (User) Account Section: 
-[Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf) | [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf) | [edit account page - wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
+##### (User) Account Sect
+[USER view of Account HOME.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183486/USER.view.of.Account.HOME.pdf)  |
+[USER view of edit Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183490/USER.view.of.edit.Account.new.pdf)  |
+[[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183491/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)  |
+[Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183492/Log.out.with.visual.background.pdf)
+ion: 
 
 ##### (Admin) Account Section: 
 
