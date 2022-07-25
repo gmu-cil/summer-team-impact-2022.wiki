@@ -255,12 +255,9 @@ Account: (Admin)
 - **[Account (PUBLIC USER)]** 
 [Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182997/Account.Drop.Down.pdf)
 
---!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[Account (ADMIN USER)]** 
 [Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183000/Account.Drop.Down.ADMIN.pdf)
-
---!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[BROWSE]**
 [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144529/Browse.Drop.Down.pdf)
