@@ -145,7 +145,9 @@
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
 
 Account : (Admin)
-[ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183150/ADMIN.view.of.Account.new.REVISED.1.40.pm.3.pdf)
+[ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183150/ADMIN.view.of.Account.new.REVISED.1.40.pm.3.pdf)   | 
+[ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183163/ADMIN.view.of.Account.gallery.upload.pdf)
+
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
 
 - **[Log out]**
