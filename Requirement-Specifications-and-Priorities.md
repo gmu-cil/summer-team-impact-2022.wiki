@@ -1,9 +1,7 @@
 # P1: 5 Most Important Pages
 
 ### 1. HOME: 
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182668/Home.before.Log.In.pdf)
-
- -- The first page users see when coming to the website. [In progress for page] [Joel]
+[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182668/Home.before.Log.In.pdf) -- The first page users see when coming to the website. [In progress for page] [Joel]
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.[in-progress] -- Design team
@@ -44,7 +42,7 @@
 - Enable searching and filtering in Chinese **[Not started]** 
 
 ### 3. "RIGHTIST" FILE:
-[Rightist File_V9.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183218/Rightist.File_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
+[Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183218/Rightist.File_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
  -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
 
@@ -125,8 +123,6 @@
 - **[C]**. 2. UPLOAD IMAGE Form ADMIN Via Gallery
 
 
-
-
 - **[D]**. REQUEST FORM MODIFICATION (Public user): 
 [Modification Request form to Update Victims File Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182843/Modification.Request.form.to.Update.Victims.File.Overlay.pdf)  |
 [Modification Request Form (Example).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182855/Modification.Request.Form.Example.pdf)  |
@@ -198,7 +194,7 @@ Account: (Admin)
 
 ### 5. GALLERY:
 - **[A]** Gallery
-[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183229/Browse.Gallery_V4.pdf) | [Browse Gallery - Manage:Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183247/Browse.Gallery.-.Manage.Upload.Image.pdf) -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
+[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183229/Browse.Gallery_V4.pdf) | [Gallery: Manage&Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183247/Browse.Gallery.-.Manage.Upload.Image.pdf) -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
   --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
 
 - **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under the "Browse" dropdown.
