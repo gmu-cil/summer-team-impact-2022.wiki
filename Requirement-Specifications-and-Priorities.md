@@ -266,10 +266,17 @@ Account: (Admin)
 [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144529/Browse.Drop.Down.pdf)
 
 ##### Homepage: 
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004640/Home.before.Log.In.pdf)
+[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183571/Home.before.Log.In.pdf)
+
 
 ##### About Section: 
-[About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004623/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004613/Resources.pdf)
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183547/Project.Overview.pdf)  | 
+[About – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183558/About.1.pdf)  | 
+[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183565/About.Drop.Down.pdf)  | .... not in drop down : 
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183569/About.Team.pdf) | 
+[About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183570/About.Team.Image.Overlay.pdf)
+
+
 
 ##### Browse Section (Collections, "Rightist" File (+ Overlays & Modify File), Gallery):
 [Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183254/Browse.Collections_V9.pdf) | [Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183269/Rightist.File_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183270/Rightist.File_Overlays.pdf) | [Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183272/Rightist.File_Modify.File.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183274/Browse.Gallery_V4.pdf) | [Browse Gallery - Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183275/Browse.Gallery.-.Manage.Upload.Image.pdf)
