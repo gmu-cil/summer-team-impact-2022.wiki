@@ -141,14 +141,17 @@
 # P2: Second 5 Priority pages
 
 ### 1. ACCOUNT: (User)
-- **[USER Default]** [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144319/Account.new.pdf) | 
-[Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144320/Account.new.with.no.contributions.pdf) 
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00 PM - BAILEY)
+[USER view of Account HOME.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183135/USER.view.of.Account.HOME.pdf)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
+
+Account : (Admin)
+[ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183150/ADMIN.view.of.Account.new.REVISED.1.40.pm.3.pdf)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
 
 - **[Log out]**
+[Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183134/Log.out.with.visual.background.pdf)
 [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf) | 
-[Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144357/Log.out.with.visual.background.pdf)
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00 PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
 
 - **[High]** On the Account page, users with an account can edit account, request uploads, and log out. **[almost done, in-progress]** -- JOEL
 
