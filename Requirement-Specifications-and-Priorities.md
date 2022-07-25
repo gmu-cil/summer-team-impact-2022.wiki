@@ -100,15 +100,15 @@
 
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
-  -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] -- Weilon
+  -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
 
 - **[High]** On the Request Form page, non-admin users can upload a new contribution through a form. **[Done]** -- Weilon
 
 - **[High]** On the memoir ("rightist") page, there's a button to make a modification request: non-admin users can submit a blank form to make any request to modify/delete the data. [In progress] -- Weilon
 
-- **[High]** After submitting the modification request, there will be a pop-up message thanking him/her. This design is somewhere in the Github [In progress] -- Weilon
+- **[High]** After submitting the modification request, there will be a pop-up message thanking him/her. This design is somewhere in the Github [DONE] -- Weilon
 
-- **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [In progress] -- Weilon
+- **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [DONE] -- Weilon
 
 - **[B]**. New "Rightist" Contribution (previously called upload) ADMIN VIEW:
 [[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182743/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
@@ -159,7 +159,7 @@ Account: (Admin)
 
 ### 2. PROJECT OVERVIEW:
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183075/Project.Overview.pdf)
- **[In progress]** --Weilon
+ **
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results of our research/data found. [Page is DONE, just need to insert data] WEILON
