@@ -167,8 +167,11 @@
 
 
 ### 3. EDIT ACCOUNT:
-[edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144402/edit.account.page.pdf) | 
-[edit account page  wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144403/edit.account.page.wrong.password.pdf)
+- **[A]** USER VIEW : 
+[USER view of edit Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183065/USER.view.of.edit.Account.new.pdf)
+
+- **[B]** ADMIN VIEW: 
+[ADMIN view of EDIT Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183064/ADMIN.view.of.EDIT.Account.new.pdf)
 
 --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
@@ -187,7 +190,8 @@
 
 
 ### 5. GALLERY:
-[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182207/Browse.Gallery_V4.pdf)
+- **[A]** Gallery
+ [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182207/Browse.Gallery_V4.pdf)
 -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
   --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie)
 
@@ -201,13 +205,22 @@
 
 - **[High]** On the Gallery page (Admin view) Admin can upload images openly to different categories, such as camps, media, people, etc.
 
+- **[B]** Upload Gallery Image popup
+[Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183043/Gallery.upload.ADMIN.view.pdf)  | 
+[Gallery upload ADMIN view EXAMPLE 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183048/Gallery.upload.ADMIN.view.EXAMPLE.2.uploads.pdf)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM
 
 # P3: Other pages
 
 ### 1. Repository:
-[Archive Repositories (All).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169863/Archive.Repositories.All.pdf)
+[Preface Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182981/Preface.Repositories.pdf)  | 
+[Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182983/Publication.Notes.Repositories.pdf)  | 
+[Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182988/Forward.Repositories.pdf)  | 
+[Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182987/Appendix.Repositories.pdf)
+
+
 -- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
-  --!! (DESIGN LAST UPDATED: 07/22/22 2:20PM - Designed by Bailey, Wiki content written by Kristie)
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - Designed by Bailey, Wiki content written by Kristie)
 
 - **[Medium]** The Repository page contains a total of four section tabs at the top of the page which includes (in order): Forward, Publication Notes, Appendix, and Preface. [Done] -- Yule
 
@@ -221,26 +234,32 @@
 
 - Chinese version of this page with listed functions above.  [Done] --Yule
 
-- Apply final design [Not started] 
+- Apply final design [Done] -- Bailey
 
 
 ### 2. Resource: 
-[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169855/Resources.1.pdf)
+
+[Resources – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182993/Resources.1.pdf)
+
+- **[Low]** Include real content of hyperlinks for public users to click on
 
 
 # Reference
 
-##### DROP DOWNS:
+##### DROP DOWNS (THEY HAVE CHANGED!!):
 - **[About]** 
 [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144516/About.Drop.Down.pdf)
 
 - **[Account (PUBLIC USER)]** 
-[Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144587/Account.Drop.Down.pdf)
+[Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182997/Account.Drop.Down.pdf)
+
+--!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[Account (ADMIN USER)]** 
-[Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144522/Account.Drop.Down.ADMIN.pdf)
+[Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183000/Account.Drop.Down.ADMIN.pdf)
 
---!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+--!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+
 - **[BROWSE]**
 [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144529/Browse.Drop.Down.pdf)
 
