@@ -284,18 +284,31 @@ Account: (Admin)
 [Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004627/Account.new.pdf) | [Account new with no contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004626/Account.new.with.no.contributions.pdf) | [edit account page.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004638/edit.account.page.pdf) | [edit account page - wrong password.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004637/edit.account.page.wrong.password.pdf)
 
 ##### (Admin) Account Section: 
-[ADMIN view of Account new No contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144361/ADMIN.view.of.Account.new.No.contributions.pdf) | 
-[ADMIN view of Account new – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144359/ADMIN.view.of.Account.new.1.pdf)
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
 
-##### Contribution Section: 
-[Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004646/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004624/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004610/Rejected.Contributions.pdf)
+[ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183430/ADMIN.view.of.Acco
+| [ADMIN view of EDIT Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183441/ADMIN.view.of.EDIT.Account.new.pdf)
+| [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183442/Log.out.overlay.pdf)
+| [Public Contributions new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183443/Public.Contributions.new.pdf)
+| [[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183444/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
+| [Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183445/Account.Drop.Down.ADMIN.pdf)
+| [ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183467/ADMIN.view.of.Account.gallery.upload.pdf)
 
-##### Upload/Request Form: 
-[Add Request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004628/Add.Request.pdf) | [Delete request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004635/Delete.request.pdf) | [Upload request.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004615/Upload.request.pdf) | [Upload request error.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004614/Upload.request.error.pdf)
 
-##### Navigation Drop Down: 
-[Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004625/Account.Drop.Down.pdf) | [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004616/About.Drop.Down.pdf) | [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004633/Browse.Drop.Down.pdf)
+
+##### Public Contribution Section: 
+
+[Public Contributions new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183422/Public.Contributions.new.pdf)   |
+[Public Contributions rejected.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183423/Public.Contributions.rejected.pdf)   |
+[Public Contributions accepted.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183425/Public.Contributions.accepted.pdf)   |
+
+
+##### Upload/Request Forms: 
+
+[Modification Request form to Update Victims File Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183400/Modification.Request.form.to.Update.Victims.File.Overlay.pdf)  |
+[[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183401/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)  |
+[[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183403/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)  |
+[ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183404/ADMIN.view.of.Account.gallery.upload.pdf)  |
+[Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183405/Gallery.upload.ADMIN.view.pdf)
 
 ##### Footer Content: 
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182251/Terms.and.Conditions.pdf)
