@@ -1,9 +1,10 @@
 # P1: 5 Most Important Pages
 
 ### 1. HOME: 
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144387/Home.before.Log.In.pdf)
+[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182668/Home.before.Log.In.pdf)
+
  -- The first page users see when coming to the website. [In progress for page] [Joel]
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.[in-progress] -- Design team
 
@@ -71,10 +72,15 @@
 
 
 ### 4. PUBLIC CONTRIBUTIONS:
-[Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143870/Public.Contributions.Admin.view.pdf) | [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143873/Accepted.Contributions.pdf) | [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143877/Rejected.Contributions.pdf)
+[Public Contributions accepted.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182699/Public.Contributions.accepted.pdf)  |
+[Public Contributions new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182700/Public.Contributions.new.pdf)  |
+[Public Contributions rejected.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182703/Public.Contributions.rejected.pdf)  |
+[Public Contributions - Read More (Rightist File popup).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182709/Public.Contributions.-.Read.More.Rightist.File.popup.pdf)
+
+
   -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[High]** The design team needs to tune the Public Contribution pages and pop-up menus (e.g., icons), so they are not confusing. [in-progress] -- Design Team
 
@@ -90,12 +96,11 @@
 
 
 ### 5. REQUEST FORM
-- **[A]** UPLOAD Request Form PUBLIC: 
-[Upload request USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143889/Upload.request.USER.view.pdf) | 
-[Upload request with 9 uploads USER view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143890/Upload.request.with.9.uploads.USER.view.pdf) | [Upload request with image and captions + Drop down for category.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143891/Upload.request.with.image.and.captions.%2B.Drop.down.for.category.pdf)  |  
-[User View_Upload request with image and captions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143894/User.View_Upload.request.with.image.and.captions.pdf)  
+- **[A]** New "Rightist" Contribution (previously called upload) PUBLIC USER: 
+[[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182732/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
 
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
   -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site [In progress] -- Weilon
 
@@ -107,30 +112,30 @@
 
 - **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [In progress] -- Weilon
 
-- **[B]**. UPLOAD FILE Form ADMIN: 
-[ADMIN VIEW Upload request – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143937/ADMIN.VIEW.Upload.request.1.pdf) | 
-[ADMIN VIEW Upload request w image – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143938/ADMIN.VIEW.Upload.request.w.image.1.pdf) | 
-[ADMIN VIEW Upload request w image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143939/ADMIN.VIEW.Upload.request.w.image.pdf) | 
-[Upload request with 9 image uploads ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143940/Upload.request.with.9.image.uploads.ADMIN.view.pdf)
+- **[B]**. New "Rightist" Contribution (previously called upload) ADMIN VIEW:
+[[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182743/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
+[[ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION - No Additional Files.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182744/ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.-.No.Additional.Files.pdf)
 
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
-- **[C]**. UPLOAD IMAGE Form ADMIN 
-[Gallery upload ADMIN view EXAMPLE 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143946/Gallery.upload.ADMIN.view.EXAMPLE.2.uploads.pdf)  | 
-[Gallery upload ADMIN view example with background 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143947/Gallery.upload.ADMIN.view.example.with.background.2.uploads.pdf)  | 
-[Gallery upload ADMIN view example with background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143948/Gallery.upload.ADMIN.view.example.with.background.pdf)  | 
-[Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143949/Gallery.upload.ADMIN.view.pdf)
+- **[C]**. 1. UPLOAD IMAGE Form ADMIN Via Account
+[ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182796/ADMIN.view.of.Account.gallery.upload.pdf)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+- **[C]**. 2. UPLOAD IMAGE Form ADMIN Via Gallery
+
+
 
 
 - **[D]**. REQUEST FORM MODIFICATION (Public user): 
-[modification request greeting.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143983/modification.request.greeting.pdf) | 
-[Request to Update Victims File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143984/Request.to.Update.Victims.File.pdf) | 
-[Modification Request Form (Example - filled in).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143957/Modification.Request.Form.Example.-.filled.in.pdf) |  [Modification Request Form (Example).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143977/Modification.Request.Form.Example.pdf) | 
-[Modification Request Form (Example) - 2.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9143960/Modification.Request.Form.Example.-.2.pdf)
+[Modification Request form to Update Victims File Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182843/Modification.Request.form.to.Update.Victims.File.Overlay.pdf)  |
+[Modification Request Form (Example).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182855/Modification.Request.Form.Example.pdf)  |
+[modification request greeting.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182866/modification.request.greeting.pdf)  |
+[ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182867/ADMIN.view.of.Account.gallery.upload.pdf)  |
+[Modification Request Form (Example - filled in).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182869/Modification.Request.Form.Example.-.filled.in.pdf)  |
+[Modification Request Form (Example) - 2.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182836/Modification.Request.Form.Example.-.2.pdf)
 
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 
 # P2: Second 5 Priority pages
