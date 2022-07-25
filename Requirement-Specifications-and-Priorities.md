@@ -155,9 +155,11 @@
 - **[High]** On the Account page, if users with an account have made contributions, they can see past contributions and can request to delete. **[Done]** -- Weilon
 
 
+
 ### 2. PROJECT OVERVIEW:
-[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144396/Project.Overview.pdf) **[In progress]** --Weilon
- --!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183075/Project.Overview.pdf)
+ **[In progress]** --Weilon
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results of our research/data found. [Page is DONE, just need to insert data] WEILON
 
@@ -173,7 +175,7 @@
 - **[B]** ADMIN VIEW: 
 [ADMIN view of EDIT Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183064/ADMIN.view.of.EDIT.Account.new.pdf)
 
---!! (DESIGN LAST UPDATED: 07/19/22 3:00PM - BAILEY)
+--!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.**[COMPLETE]** -- JOEL
 
