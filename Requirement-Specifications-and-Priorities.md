@@ -21,9 +21,9 @@
 - **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field. **[Not started]**
 
 ### 2. BROWSE COLLECTIONS (previously called Archive): 
-[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182163/Browse.Collections_V9.pdf)
+[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183205/Browse.Collections_V9.pdf)
  -- The search page contains "Rightist" files in our database and user contributions added by the public. -- [Done]
- --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie)
+ --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop-down on the search bar is also provided to search "All Fields, Name, Description". **[Done]** --Yule
 
@@ -44,8 +44,9 @@
 - Enable searching and filtering in Chinese **[Not started]** 
 
 ### 3. "RIGHTIST" FILE:
-[Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182170/Rightist.Files_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182175/Rightist.File_Overlays.pdf) -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
-  --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie)
+[Rightist File_V9.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183218/Rightist.File_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
+ -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
 
 - **[High]** On the "Rightist" File page, all users can see the detailed information and description of per "rights". The "Details" section includes Full Name, Gender, Chinese Ethnic Group, Profession, "Rightist" year, Year of Birth, Status, and Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the Rightist. The "Biography" section is also included based on the database documents we have that were written about the person. [In progress] -- Yule
 
@@ -76,7 +77,6 @@
 [Public Contributions new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182700/Public.Contributions.new.pdf)  |
 [Public Contributions rejected.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182703/Public.Contributions.rejected.pdf)  |
 [Public Contributions - Read More (Rightist File popup).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182709/Public.Contributions.-.Read.More.Rightist.File.popup.pdf)
-
 
   -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form for
 
@@ -144,7 +144,7 @@
 [USER view of Account HOME.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183135/USER.view.of.Account.HOME.pdf)
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
 
-Account : (Admin)
+Account: (Admin)
 [ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183150/ADMIN.view.of.Account.new.REVISED.1.40.pm.3.pdf)   | 
 [ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183163/ADMIN.view.of.Account.gallery.upload.pdf)
 
@@ -174,7 +174,7 @@ Account : (Admin)
 
 
 ### 3. EDIT ACCOUNT:
-- **[A]** USER VIEW : 
+- **[A]** USER VIEW: 
 [USER view of edit Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183065/USER.view.of.edit.Account.new.pdf)
 
 - **[B]** ADMIN VIEW: 
@@ -188,8 +188,8 @@ Account : (Admin)
 
 
 ### 4. MODIFY "RIGHTIST" FILE - ADMIN EDIT:
-[Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182195/Rightist.File_Modify.File.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
-  --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie
+[Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183226/Rightist.File_Modify.File.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie
 
 - **[High]** On the "Modify File" page, the admin user has the ability to update the victim details or add additional files related to the victim (memoir, books, images, etc). 
 
@@ -198,9 +198,8 @@ Account : (Admin)
 
 ### 5. GALLERY:
 - **[A]** Gallery
- [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182207/Browse.Gallery_V4.pdf)
--- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
-  --!! (DESIGN LAST UPDATED: 07/25/22 10:45AM - Kristie)
+[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183229/Browse.Gallery_V4.pdf) | [Browse Gallery - Manage:Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183247/Browse.Gallery.-.Manage.Upload.Image.pdf) -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
 
 - **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under the "Browse" dropdown.
 
@@ -210,7 +209,7 @@ Account : (Admin)
 
 - **[High]** On the Gallery page, default album names are provided underneath the search bar (ALL, Camps, Media, People Other).
 
-- **[High]** On the Gallery page (Admin view) Admin can upload images openly to different categories, such as camps, media, people, etc.
+- **[High]** On the Gallery page (Admin view), "Manage Gallery" Button is provided on top of Gallery grid. Admin can view full gallery and upload images openly to different categories, such as camps, media, people, etc.
 
 - **[B]** Upload Gallery Image popup
 [Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183043/Gallery.upload.ADMIN.view.pdf)  | 
@@ -277,9 +276,8 @@ Account : (Admin)
 [About.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004623/About.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004644/Project.Overview.pdf) | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004613/Resources.pdf)
 
 ##### Browse Section (Collections, "Rightist" File (+ Overlays & Modify File), Gallery):
-[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182215/Browse.Collections_V9.pdf) | [Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182217/Rightist.Files_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182232/Rightist.File_Overlays.pdf) | 
-[Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182233/Rightist.File_Modify.File.pdf) | 
-[Browse Gallery_V4.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182237/Browse.Gallery_V4.pdf)
+[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183254/Browse.Collections_V9.pdf) | [Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183269/Rightist.File_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183270/Rightist.File_Overlays.pdf) | [Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183272/Rightist.File_Modify.File.pdf) | 
+[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183274/Browse.Gallery_V4.pdf) | [Browse Gallery - Manage&Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183275/Browse.Gallery.-.Manage.Upload.Image.pdf)
 
 ##### Browse Section (Repository): 
 [Archive Repositories (All 4 Sections).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169957/Archive.Repositories.All.pdf)
