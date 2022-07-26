@@ -20,6 +20,9 @@ WANG, N. (2017). [Map]. In Banished to the Great Northern Wilderness: Political 
 
 ZIMING, C., & Mason, C. (2007). The “Active Rightists” of 1957 and Their Legacy: “Right-wing Intellectuals,” Revisionists, and Rights Defenders. China Perspectives, 4 (72), 39–50. http://www.jstor.org/stable/24052853
 
+https://alphahistory.com/chineserevolution/chinese-revolution-timeline-1949-1961/
+Timeline
+
 Suggested articles:
 - https://www.thefreelibrary.com/Chinese+intellectuals%27+ordeal%3A+the+anti-rightist+campaign+of+1957...-a0250579429
 
