@@ -18,6 +18,8 @@
 
 - **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field. **[Not started]**
 
+- Chinese version of Home page [In-progress] --Yule
+
 ### 2. BROWSE COLLECTIONS (previously called Archive): 
 [Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183205/Browse.Collections_V9.pdf)
  -- The search page contains "Rightist" files in our database and user contributions added by the public. -- [Done]
@@ -37,7 +39,7 @@
 
 - **[Medium]** Apply the final design. **[In-progress]** --Yule
 
-- Mapping English and Chinese words of choice **[in-progress]** -- Yule
+- Chinese version of Browse Page **[in-progress]** -- Yule
 
 - Enable searching and filtering in Chinese **[Not started]** 
 
@@ -46,9 +48,9 @@
  -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
   --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
 
-- **[High]** On the "Rightist" File page, all users can see the detailed information and description of per "rights". The "Details" section includes Full Name, Gender, Chinese Ethnic Group, Profession, "Rightist" year, Year of Birth, Status, and Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the Rightist. The "Biography" section is also included based on the database documents we have that were written about the person. [In progress] -- Yule
+- **[High]** On the "Rightist" File page, all users can see the detailed information and description of per "rights". The "Details" section includes Full Name, Gender, Chinese Ethnic Group, Profession, "Rightist" year, Year of Birth, Status, and Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the Rightist. The "Biography" section is also included based on the database documents we have that were written about the person. [Done] -- Yule (Need check again)
 
-- **[High]** "Additional Files" contains file formats such as memoirs, books, and bibliographies. Each file has its own individual drop-down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop-down to view more. [In-progress] --Yule
+- **[High]** "Additional Files" contains file formats such as memoirs, books, and bibliographies. Each file has its own individual drop-down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop-down to view more. [Done] --Yule
 
 - **[High]** On the "Rightist" File page (Admin view), the admin user can "modify" and "delete" the archive file. The "Modify file" button can add/make changes to the existing data whereas the "Delete" button can delete the file made by Admin. The delete button will show a pop-up overlay that states: "Are you sure you want to delete "File Name"?" as it also contains the "Delete" and "Cancel" buttons. The share button is also included next to these buttons. [In progress] -- An
 
@@ -58,16 +60,16 @@
 
 - **[Medium]** A mini gallery is included in the files page based on what we have in our data or when users uploads an image in a Rightist's file through the Pubic Contribution page. [Not started(TBD)]
 
-- **[Medium]** A profile image of the Rightist (if any) and full name is provided at the top of the page. [Not started]
+- **[Medium]** A profile image of the Rightist (if any) and full name is provided at the top of the page. [Done] --Yule (Need check later)
  
 - **[High]** Memoir page bugs **[in-progress]** -- Yule (related to Admin functions and DB structure)
-  - First/Last names are not correctly placed in the DB.
-  - Need to check the mapping on Education
+  - First/Last names are not correctly placed in the DB. [Done] -- Yule (Need check again after Db is fully done)
+  - Need to check the mapping on Education [Done] --Yule (Need check again after Db is fully done)
   - Description: Year is not showing up, the first letter is cut off for the description.
 
 - Apply the final design. [In-progress] --Yule
 
-- Chinese version of profile page. [In-progress] --Yule
+- Chinese version of the profile page. [In-progress] --Yule
 
 
 ### 4. PUBLIC CONTRIBUTIONS:
@@ -109,6 +111,8 @@
 - **[High]** After submitting the modification request, there will be a pop-up message thanking him/her. This design is somewhere in the Github [DONE] -- Weilon
 
 - **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [DONE] -- Weilon
+
+- Chinese version of Request Fornm [Done] --Yule
 
 - **[B]**. New "Rightist" Contribution (previously called upload) ADMIN VIEW:
 [[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182743/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
@@ -155,7 +159,7 @@ Account: (Admin)
 
 - **[High]** On the Account page, if users with an account have made contributions, they can see past contributions and can request to delete. **[Done]** -- Weilon
 
-
+- Chinese version of Account Page [Done] --Yule
 
 ### 2. PROJECT OVERVIEW:
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183075/Project.Overview.pdf)
@@ -182,6 +186,8 @@ Account: (Admin)
 
 - **[High]** The edit account page is accessed through the account page. **[COMPLETE]** -- JOEL
 
+--Chinese version of Edit page [Done] --Yule
+
 
 ### 4. MODIFY "RIGHTIST" FILE - ADMIN EDIT:
 [Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183226/Rightist.File_Modify.File.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
@@ -207,6 +213,8 @@ Account: (Admin)
 
 - **[High]** On the Gallery page (Admin view), "Manage Gallery" Button is provided on top of Gallery grid. Admin can view full gallery and upload images openly to different categories, such as camps, media, people, etc.
 
+-- Chinese version of Gallery page [Done] --Yule
+
 - **[B]** Upload Gallery Image popup
 [Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183043/Gallery.upload.ADMIN.view.pdf)  | 
 [Gallery upload ADMIN view EXAMPLE 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183048/Gallery.upload.ADMIN.view.EXAMPLE.2.uploads.pdf)
@@ -226,17 +234,19 @@ Account: (Admin)
 
 - **[Medium]** The Repository page contains a total of four section tabs at the top of the page which includes (in order): Forward, Publication Notes, Appendix, and Preface. [Done] -- Yule
 
-- **[Medium]** The "Forward" section includes two total pdf files, "A large dictionary of the names of the victims in 1957" and "Text by Mr. Yan Changgui". The title/pdf view is included on the left column titled "Forward" whereas a download button is provided on the right column titled "Download". [In-progress] --Yule
+- **[Medium]** The "Forward" section includes one file "A large dictionary of the names of the victims in 1957". The title/pdf view is included on the left column titled "Forward" whereas a download button is provided on the right column titled "Download". [Done] --Yule
 
 - **[Medium]** The "Publication Notes" section is a "Read-only" page that shows HTML content about the "Imprint" document. [Done] --Yule
 
-- **[Medium]** The "Appendix" section has a total of 31 (?) files all displayed on one page. The title/pdf view is included on the left column titled "Appendix" whereas a download button is provided on the right column titled "Download". [In-progress] --Yule
+- **[Medium]** The "Appendix" section has a total of 31 (?) files all displayed on one page. The title/pdf view is included on the left column titled "Appendix" whereas a download button is provided on the right column titled "Download". [Done] --Yule
 
-- **[Medium]** The "Preface" section has a total of 15 files all displayed on one page. The title/pdf view is included on the left column titled "Preface" whereas a download button is provided on the right column titled "Download". [In-progress] --Yule
+- **[Medium]** The "Preface" section has a total of 15 files all displayed on one page. The title/pdf view is included on the left column titled "Preface" whereas a download button is provided on the right column titled "Download". [Done] --Yule
 
 - Chinese version of this page with listed functions above.  [Done] --Yule
 
 - Apply final design [Done] -- Bailey
+
+- Apply final code design [Not started] -- JOEL
 
 
 ### 2. Resource: 
