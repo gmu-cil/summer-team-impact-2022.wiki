@@ -1,5 +1,5 @@
 ## TIMELINE
-- **[TEXT IS ALL WHITE YOU CANNOT SEE IT ON GITHUB]**
+## - **[TEXT IS ALL WHITE YOU CANNOT SEE IT ON GITHUB]**
 
 ![Timeline final](https://user-images.githubusercontent.com/70219450/181626280-6e6a5c59-d512-4df6-8274-4b3a7d524444.png)
 [Timeline final.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9213749/Timeline.final.pdf)
