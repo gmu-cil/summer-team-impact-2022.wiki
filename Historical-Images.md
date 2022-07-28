@@ -1,6 +1,8 @@
+## LOGO (Either temporary or permanent)
+![STIP-Logo_White](https://user-images.githubusercontent.com/69997420/181638949-2ecb7a2b-a0b9-4d40-bc0b-d6dd16afa48d.png)
+
 ## TIMELINE
 ## - **[TEXT IS ALL WHITE YOU CANNOT SEE IT ON GITHUB]**
-
 ![Timeline final](https://user-images.githubusercontent.com/70219450/181626280-6e6a5c59-d512-4df6-8274-4b3a7d524444.png)
 [Timeline final.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9213749/Timeline.final.pdf)
 
