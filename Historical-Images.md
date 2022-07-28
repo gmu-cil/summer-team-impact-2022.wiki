@@ -104,5 +104,11 @@
 -Source LINK:  https://login.mutex.gmu.edu/login?url=https://www.jstor.org/stable/24052853 
 
 
+------------------------------------------------------------------------------------------------------------------------------------------------
 
+![hundred_flowers](https://user-images.githubusercontent.com/70219450/181604569-3351bd02-20b6-464c-b1ce-1652b8a5b62e.jpg)
 
+#### TITLE: 
+#### DETAILS: "The Hundred Flowers campaign (baihua yundong) was a Chinese Communist Party (CCP) program that encouraged China’s intellectuals to submit different ideas, opinions and suggestions – even criticism of the party and its policies. It was launched by [Mao Zedong](https://alphahistory.com/chineserevolution/mao-zedong/) in May 1956 with the phrase “Let a hundred flowers bloom, let a hundred schools of thought contend”."
+#### SOURCE: Alpha History, 
+- source link: https://alphahistory.com/chineserevolution/hundred-flowers-campaign/
