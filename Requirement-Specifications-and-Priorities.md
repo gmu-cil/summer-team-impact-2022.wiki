@@ -284,7 +284,9 @@ Account: (Admin)
 
 ##### About Section: 
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183547/Project.Overview.pdf)  | 
-[About – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183558/About.1.pdf)  | 
+[About – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9215789/About.1.pdf)
+
+| 
 [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183565/About.Drop.Down.pdf)  | .... not in drop down : 
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183569/About.Team.pdf) | 
 [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183570/About.Team.Image.Overlay.pdf)
