@@ -63,13 +63,18 @@ ADMIN VIEW OF ACCOUNT NO CONTRIBUTIONS FUNCTIONALITY: [ADMIN view of Account new
 
 - If the admin user does not have any contributions, this is what the page should look like
 
-ADMIN CONTRIBUTIONS:
 
-PUBLIC CONTRIBUTIONS : [Public Contributions (Admin view).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055497/Public.Contributions.Admin.view.pdf)
+PUBLIC CONTRIBUTIONS : 
+[Public Contributions new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9235059/Public.Contributions.new.pdf)
 
-ACCEPTED CONTRIBUTIONS : [Accepted Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055494/Accepted.Contributions.pdf)
 
-REJECTED CONTRIBUTIONS : [Rejected Contributions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9055493/Rejected.Contributions.pdf)
+ACCEPTED CONTRIBUTIONS : 
+[Uploading Public Contributions accepted.pdf…]()
+
+
+REJECTED CONTRIBUTIONS : 
+[Uploading Public Contributions rejected.pdf…]()
+
 
 ADMIN EDIT FILE PPAGE.....
 
