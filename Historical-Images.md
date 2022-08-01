@@ -1,4 +1,4 @@
-## LOGO (Either temporary or permanent)
+## LOGO (Probably permanent)
 ![STIP-Logo_White](https://user-images.githubusercontent.com/69997420/181638949-2ecb7a2b-a0b9-4d40-bc0b-d6dd16afa48d.png)
 
 ## TIMELINE
