@@ -88,6 +88,8 @@
 
 - **[High]** On the Public Contributions page, the admin user can see all public contributions (New, Accepted, Rejected). **[Done]** -- An
 
+- **[High]** When admin user uploads a new request form, the form should appear in the "New Contributions" instead of "Approved" in Admin account.
+
 - **[High]** On the Public Contributions page, the admin user can edit (some errors here), accept and delete the new public contribution. **[in-progress]** -- An
 
 - **[High]** On the Public Contributions page, Admin can select "read more" on any file and it should show the full file info and give the user the ability to edit, accept, or reject. **[Done]** -- An
