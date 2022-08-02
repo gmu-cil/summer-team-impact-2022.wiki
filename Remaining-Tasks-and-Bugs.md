@@ -1,11 +1,15 @@
 ## Remaining Tasks
 -  Finally update the database security rules and clean up the components.
 
+-  Improve the accuracy of search results by tuning the DB queries.
+
 -  Extract Chinese data to match database schemas and put them into json files.
 
 -  Migrate all the data to the database. (waiting for the Chinese data)
 
--  Chinese searching functions (waiting for the Chinese data) on the browse page.
+-  Improve the accuracy of search results by tuning the DB queries.
+
+-  Enable searching and filtering in Chinese (waiting for the Chinese data) on the browse page.
 
 -  When admin user edit the new contribution, a "save" button should be added to allow admin user to save the work in progres.
 
