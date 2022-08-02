@@ -15,7 +15,7 @@
 
 -  **[High]** On the Public Contributions page, when admin user upload a contribution, the uploaded form should appear in the "New contributions" in Admin account instead of "Approved contribution".
 
--  **[High]** - On the Home page,  About/Other resources needs content/links. (Bailey and Shanshan will provide links. Joel will implement it.)
+-  **[High]** - On the Home page,  About/Other resources needs content/links and some CSS styling. (Bailey and Shanshan will provide links. Joel will implement it.)
 
 -  **[Medium]** Ideally, On the Public Contributions page, the admin user needs to see two forms. (one with English labels and the other with Chinese labels)(not enough time)
 
