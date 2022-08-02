@@ -21,13 +21,13 @@
 
 - **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field.
 
-- **[Medium]** On the footer, "FAQ" and "Terms and Contributions" pages are not linked. 
-
 
 ## Bugs
 - On the Public Contributions page, the "edit" button on the Approved contribution/review is not working.
 
 - On the Homepage, the button "Learn more about the movement" is not linked.
+
+- On the footer, "FAQ" and "Terms and Contributions" pages are not linked. 
 
 - When try to download the "rightest" profile, all texts are not captured for the download scenario.
 
