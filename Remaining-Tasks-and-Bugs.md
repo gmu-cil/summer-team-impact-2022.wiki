@@ -21,6 +21,8 @@
 
 - **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field.
 
+- **[Medium]** On the footer, "FAQ" and "Terms and Contributions" pages are not linked. 
+
 
 ## Bugs
 - On the Public Contributions page, the "edit" button on the Approved contribution/review is not working.
