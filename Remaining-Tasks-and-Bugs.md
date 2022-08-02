@@ -21,5 +21,3 @@
 - All texts are not captured for the download scenario.
 
 - Translation issues for search page.
-
-- Change the way how attributes fetch data from DB as DB naming was changed for the searching page. (waiting for the Official DB)
