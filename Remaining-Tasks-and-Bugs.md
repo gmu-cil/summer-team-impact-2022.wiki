@@ -15,6 +15,8 @@
 
 -  **[High]** On the Public Contributions page, when admin user upload a contribution, the uploaded form should appear in the "New contributions" in Admin account instead of "Approved contribution".
 
+-  **[High]** - On the Home page,  About/Other resources needs content/links. (Bailey and Shanshan will provide links. Joel will implement it.)
+
 -  **[Medium]** Ideally, On the Public Contributions page, the admin user needs to see two forms. (one with English labels and the other with Chinese labels)(not enough time)
 
 - **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field.
