@@ -2,6 +2,10 @@
 - On the Public Contributions page, the "edit" button on the Approved contribution/review is not working. [An; Done; in PR]
 - On the Homepage, the button "Learn more about the movement" is not linked. [Joel; will be done today]
 - When try to download the "rightest" profile, all texts are not captured for the download scenario. [Weilon will look into this]
+- On the About/Research page, the The "meet the team..." link at the bottom is not linked.
+- "Meet the team" page is not done yet.
+- When logged in as admin, then click "log out", the "log out" function is not working.
+- 
 
 ## Remaining Tasks (these need to be done THIS WEEK between August 4th and 5th)
 0. **[High]** Make sure that the "Rightists" data is correct (e.g., Year of Birth: 1969 is wrong for A Ai feng (1933-)) [Joel, in-progress]
