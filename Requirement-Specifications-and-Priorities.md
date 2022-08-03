@@ -232,7 +232,7 @@ Account: (Admin)
 
 
 -- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
-  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - Designed by Bailey, Wiki content written by Kristie)
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - Designed by Bailey, Wiki written by Kristie)
 
 - **[Medium]** The Repository page contains a total of four section tabs at the top of the page which includes (in order): Forward, Publication Notes, Appendix, and Preface. [Done] -- Yule
 
