@@ -222,6 +222,7 @@ Account: (Admin)
 [Gallery upload ADMIN view EXAMPLE 2 uploads.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183048/Gallery.upload.ADMIN.view.EXAMPLE.2.uploads.pdf)
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM
 
+
 # P3: Other pages
 
 ### 1. Repository:
@@ -229,7 +230,6 @@ Account: (Admin)
 [Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182983/Publication.Notes.Repositories.pdf)  | 
 [Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182988/Forward.Repositories.pdf)  | 
 [Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182987/Appendix.Repositories.pdf)
-
 
 -- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
   --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - Designed by Bailey, Wiki written by Kristie)
@@ -257,10 +257,21 @@ Account: (Admin)
 
 - **[Low]** Include real content of hyperlinks for public users to click on
 
+
 ### 3. About Movement: 
 
 [About – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9215781/About.1.pdf)
 - **[Low]** Include static content of movement and timeline image
+
+
+### 4. Terms & Condition + FAQ:
+
+[Terms&Conditions_FAQ.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9252744/Terms.Conditions_FAQ.pdf)
+
+- **[Low]** Static text for both "Terms & Condition" and "FAQ" page.
+
+
+
 
 # Reference
 
@@ -270,7 +281,6 @@ Account: (Admin)
 
 - **[Account (PUBLIC USER)]** 
 [Account Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182997/Account.Drop.Down.pdf)
-
 
 - **[Account (ADMIN USER)]** 
 [Account Drop Down ADMIN.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183000/Account.Drop.Down.ADMIN.pdf)
@@ -290,7 +300,6 @@ Account: (Admin)
 [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183565/About.Drop.Down.pdf)  | .... not in drop down : 
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183569/About.Team.pdf) | 
 [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183570/About.Team.Image.Overlay.pdf)
-
 
 
 ##### Browse Section (Collections, "Rightist" File (+ Overlays & Modify File), Gallery):
