@@ -5,8 +5,8 @@
 - On the About/Research page, the The "meet the team..." link at the bottom is not linked.
 - "Meet the team" page is not done yet and the translation is broken.
 - When logged in as admin, then click "log out", the "log out" function is not working.
-- On the admin user view of "rightist" profile, the "Modify File" function is not working.
-- On the admin user view of "rightist" profile, language switching is not working.
+- On the "rightist" profile page(admin view), the "Modify File" function is not working.
+- On the "rightist" profile page(admin view), language switching is not working.
 
 ## Remaining Tasks (these need to be done THIS WEEK between August 4th and 5th)
 0. **[High]** Make sure that the "Rightists" data is correct (e.g., Year of Birth: 1969 is wrong for A Ai feng (1933-)) [Joel, in-progress]
