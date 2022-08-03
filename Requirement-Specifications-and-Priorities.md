@@ -346,7 +346,8 @@ ion:
 [Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183405/Gallery.upload.ADMIN.view.pdf)
 
 ##### Footer Content: 
-[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms and Conditions.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182251/Terms.and.Conditions.pdf)
+[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms&Conditions_FAQ.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9252765/Terms.Conditions_FAQ.pdf)
+
 
 ##### About Team:
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144498/About.Team.pdf)
