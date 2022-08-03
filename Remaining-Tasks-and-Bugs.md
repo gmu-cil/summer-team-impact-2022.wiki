@@ -3,7 +3,7 @@
 - On the Homepage, the button "Learn more about the movement" is not linked. [Joel; will be done today]
 - When try to download the "rightest" profile, all texts are not captured for the download scenario. [Weilon will look into this]
 - On the About/Research page, the The "meet the team..." link at the bottom is not linked.
-- "Meet the team" page is not done yet.
+- "Meet the team" page is not done yet and the translation is broken.
 - When logged in as admin, then click "log out", the "log out" function is not working.
 - On the admin user view of "rightist" profile, the "Modify File" function is not working.
 - On the admin user view of "rightist" profile, language switching is not working.
