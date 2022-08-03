@@ -39,11 +39,11 @@
 
 - **[High]** Improve the accuracy of search results by tuning the DB queries. **[Not started]**
 
-- **[Medium]** Apply the final design. **[In-progress]** --Yule
+- **[Medium]** Apply the final design. **[Done]** --Yule
 
-- Chinese version of Browse Page **[in-progress]** -- Yule
+- Chinese version of Browse Page **[Done]** -- Yule
 
-- Enable searching and filtering in Chinese **[Not started]** 
+- Enable searching and filtering in Chinese **[In-progress]** --Yule
 
 ### 3. "RIGHTIST" FILE:
 [Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183218/Rightist.File_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
@@ -114,7 +114,7 @@
 
 - **[High]** When there is a modification request, admin users are automatically notified through email. The email should include the ID number of the record. [DONE] -- Weilon
 
-- Chinese version of Request Fornm [Done] --Yule
+- Chinese version of Request Form [Done] --Yule
 
 - **[B]**. New "Rightist" Contribution (previously called upload) ADMIN VIEW:
 [[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182743/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
@@ -248,7 +248,7 @@ Account: (Admin)
 
 - Apply final design [Done] -- Bailey
 
-- Apply final code design [Not started] -- JOEL
+- Apply final code design [Done] -- Yule
 
 
 ### 2. Resource: 
