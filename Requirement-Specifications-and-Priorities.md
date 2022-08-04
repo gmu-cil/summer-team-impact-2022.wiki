@@ -292,13 +292,14 @@ Account: (Admin)
 [Browse Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144529/Browse.Drop.Down.pdf)
 
 ##### Homepage: 
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183571/Home.before.Log.In.pdf)
+[Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264021/Home.pdf)
+
 
 
 ##### About Section: 
-[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183547/Project.Overview.pdf)  | 
-[About – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9215789/About.1.pdf)
-
+  
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264017/Project.Overview.pdf)| 
+[About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264023/About.Movement.pdf)
 | 
 [About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183565/About.Drop.Down.pdf)  | .... not in drop down : 
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183569/About.Team.pdf) | 
