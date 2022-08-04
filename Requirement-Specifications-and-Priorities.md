@@ -47,9 +47,9 @@
 - Enable searching and filtering in Chinese **[In-progress]** --Yule
 
 ### 3. "RIGHTIST" FILE:
-[Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183218/Rightist.File_V9.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
+[Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264027/Rightist.File.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
  -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
-  --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
+  --!! (DESIGN LAST UPDATED: 08/04/22 7PM - Kristie)
 
 - **[High]** On the "Rightist" File page, all users can see the detailed information and description of per "rights". The "Details" section includes Full Name, Gender, Chinese Ethnic Group, Profession, "Rightist" year, Year of Birth, Status, and Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the Rightist. The "Biography" section is also included based on the database documents we have that were written about the person. [Done] -- Yule (Need check again)
 
@@ -98,12 +98,11 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page. **[in-progress]** -- An
 
 
-### 5. REQUEST FORM
+### 5. UPLOAD FORM
 - **[A]** New "Rightist" Contribution (previously called upload) PUBLIC USER: 
-[[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182732/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
+[[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264029/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.1.pdf)
 
-
- --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (BAILEY'S Design)
 
   -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
 
