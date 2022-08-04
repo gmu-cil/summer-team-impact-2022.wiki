@@ -9,7 +9,7 @@
 - On the "rightist" profile page(admin view), language switching is not working.
 
 ## Remaining Tasks (these need to be done THIS WEEK between August 4th and 5th)
-0. **[High]** Make sure that the "Rightists" data is correct (e.g., Year of Birth: 1969 is wrong for A Ai feng (1933-)) [Joel, in-progress]
+0. **[High]** Make sure that the "Rightists" data is correct (e.g., Year of Birth: 1969 is wrong for A Ai feng (1933-)) [Joel, Done]
 1. **[High]** Extract Chinese data to match database schemas and put them into json files. [Weilon; will be done today]
 2. **[High]** Migrate all the data to the database. (waiting for the Chinese data) [An will do this after the Chinese data is ready]
 3. **[High]** On the footer, "FAQ" and "Terms and Contributions" pages are not linked. [Joel; Done]
