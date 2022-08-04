@@ -165,9 +165,10 @@ Account: (Admin)
 - Chinese version of Account Page [Done] --Yule
 
 ### 2. PROJECT OVERVIEW:
-[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183075/Project.Overview.pdf)
+[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9263806/Project.Overview.pdf)
+
  **
- --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 08/4/22 6:00PM - BAILEY)
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results of our research/data found. [Page is DONE, just need to insert data] WEILON
 
