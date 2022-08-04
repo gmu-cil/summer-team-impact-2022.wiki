@@ -95,8 +95,8 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page. **[in-progress]** -- An
 
 
-### 5. UPLOAD FORM
-- **[A]** New "Rightist" Contribution (previously called upload) 
+### 5. UPLOAD FORM (New "Rightist" Contribution)
+- **[A]** New "Rightist" Contribution (previously called upload/Request Form) 
 PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264029/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.1.pdf)
 
  --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (Bailey's Design)
