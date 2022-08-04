@@ -261,7 +261,8 @@ Account: (Admin)
 
 ### 3. About Movement: 
 
-[About – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9215781/About.1.pdf)
+[About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9263804/About.Movement.pdf)
+
 - **[Low]** Include static content of movement and timeline image
 
 
