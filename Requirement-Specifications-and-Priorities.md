@@ -102,7 +102,7 @@
 - **[A]** New "Rightist" Contribution (previously called upload) PUBLIC USER: 
 [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264029/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.1.pdf)
 
- --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (BAILEY'S Design)
+ --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (Bailey's Design)
 
   -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
 
@@ -116,11 +116,9 @@
 
 - Chinese version of Request Form [Done] --Yule
 
-- **[B]**. New "Rightist" Contribution (previously called upload) ADMIN VIEW:
-[[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182743/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
-[[ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION - No Additional Files.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182744/ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.-.No.Additional.Files.pdf)
+- **[B]**. New "Rightist" Contribution (previously called upload) ADMIN VIEW:[[ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION - 08-02 Change_V2.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264040/ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.-.08-02.Change_V2.pdf)
 
- --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (Bailey's Design)
 
 - **[C]**. 1. UPLOAD IMAGE Form ADMIN Via Account
 [ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182796/ADMIN.view.of.Account.gallery.upload.pdf)
