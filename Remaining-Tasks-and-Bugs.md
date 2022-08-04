@@ -1,6 +1,6 @@
 ## Bugs
 - On the Public Contributions page, the "edit" button on the Approved contribution/review is not working. [An; Done; in PR]
-- On the Homepage, the button "Learn more about the movement" is not linked. [Joel; will be done today]
+- On the Homepage, the button "Learn more about the movement" is not linked. [Joel; Done]
 - When try to download the "rightest" profile, all texts are not captured for the download scenario. [Weilon will look into this]
 - On the About/Research page, the The "meet the team..." link at the bottom is not linked.
 - "Meet the team" page is not done yet and the translation is broken.
@@ -12,7 +12,7 @@
 0. **[High]** Make sure that the "Rightists" data is correct (e.g., Year of Birth: 1969 is wrong for A Ai feng (1933-)) [Joel, in-progress]
 1. **[High]** Extract Chinese data to match database schemas and put them into json files. [Weilon; will be done today]
 2. **[High]** Migrate all the data to the database. (waiting for the Chinese data) [An will do this after the Chinese data is ready]
-3. **[High]** On the footer, "FAQ" and "Terms and Contributions" pages are not linked. [Kristi will send it to Joel; Joel will work on this]
+3. **[High]** On the footer, "FAQ" and "Terms and Contributions" pages are not linked. [Joel; Done]
 4. **[High]** On the Public Contributions page, when admin user edit the new contribution, a "save" button should be added to allow admin user to save the work in progress. [An; in-progress]
 5. **[High]** On the Browse Collections page, enable searching and filtering in Chinese (waiting for the Chinese data).[Yule-Done; Need to wait for the data for testing] 
 6. **[High]** On the Public Contribution and Upload pages, change "Occupation" to "Profession" [An; in-progress]
