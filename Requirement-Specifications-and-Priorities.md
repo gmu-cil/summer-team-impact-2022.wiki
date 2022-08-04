@@ -1,10 +1,11 @@
 # P1: 5 Most Important Pages
 
 ### 1. HOME: 
-[Home (before Log In).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9215764/Home.before.Log.In.pdf)
+[Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9263795/Home.pdf)
+
 
  -- The first page users see when coming to the website. [In progress for page] [Joel]
- --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+ --!! (DESIGN LAST UPDATED: 08/4/22 6:00PM - BAILEY)
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.[in-progress] -- Design team
 
