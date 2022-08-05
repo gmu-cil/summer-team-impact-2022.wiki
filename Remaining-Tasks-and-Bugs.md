@@ -15,22 +15,22 @@
 1. **[High]** Extract Chinese data to match database schemas and put them into json files. [Weilon; will be done today]
 2. **[High]** Migrate all the data to the database. (waiting for the Chinese data) [An will do this after the Chinese data is ready]
 3. **[High]** On the footer, "FAQ" and "Terms and Contributions" pages are not linked. [Joel; Done]
-4. **[High]** On the Public Contributions page, when admin user edit the new contribution, a "save" button should be added to allow admin user to save the work in progress. [An; in-progress]
+4. **[High]** On the Public Contributions page, when admin user edit the new contribution, a "save" button should be added to allow admin user to save the work in progress. [An; DONE]
 5. **[High]** On the Browse Collections page, enable searching and filtering in Chinese (waiting for the Chinese data).[Yule-Done; Need to wait for the data for testing] 
-6. **[High]** On the Public Contribution and Upload pages, change "Occupation" to "Profession" [An; in-progress]
-7. **[High]** On the Public Contribution and Upload pages, add "Unknown" checkboxes for "Gender" and "Status": Make the fields mandatory [An; in-progress]
-8. **[High]** On the Public Contributions page, when admin user upload a contribution, the uploaded form should appear in the "New contributions" in Admin account instead of "Approved contribution". [An; Done; in-PR]
+6. **[High]** On the Public Contribution and Upload pages, change "Occupation" to "Profession" [An; DONE]
+7. **[High]** On the Public Contribution and Upload pages, add "Unknown" checkboxes for "Gender" and "Status": Make the fields mandatory [An; DONE]
+8. **[High]** On the Public Contributions page, when admin user upload a contribution, the uploaded form should appear in the "New contributions" in Admin account instead of "Approved contribution". [An; DONE]
 9. **[High]** On the Home page, About/Other resources needs content/links and some CSS styling. (Bailey and Shanshan will provide links. Joel will implement it.)
 10. **[High]** Finally update the database security rules and clean up the components. [Joel; Done]
 11. **[High]** Chinese Version of Home page [90% done; Yule; Waiting for English version from the Design Team], Browse page [Done], and profile page [Yule will double check].
 12. **[High]** On the Browse Collections page, improve the accuracy of search results by tuning the DB queries. [Yule; Done; in PR]
-13. **[High]** On the Public Contribution and Upload pages, there needs to be a "Workplace" field separately, so users can type in Occupation and Workplace separately [Bailey and Kristie will design the form -> let An know, An will implement it]
+13. **[High]** On the Public Contribution and Upload pages, there needs to be a "Workplace" field separately, so users can type in Occupation and Workplace separately [Bailey and Kristie will design the form -> let An know, An will implement it, DONE]
 
 ## Backlog (to be done after the internship)
-- **[High]** On the Admin's Contribution Review Page, the admin user should be able to see both English and Chinese versions of the contribution, so that he/she can manually type in the translated data. [May not have enough time during internship]
+- **[High]** On the Admin's Contribution Review Page, the admin user should be able to see both English and Chinese versions of the contribution, so that he/she can manually type in the translated data. [An, DONE]
 - **[Medium]** Standardizing the data for Occupation and Workplace (separated in English) using OpenRefine -> save the CSV file. [Yule; not started]
 - **[Medium]** In Chinese data currently combined as "Workplace_Combine" [Yule/Weilon separates the field into Occupation and Workplace -> Yule uses OpenRefine to standardize the data -> re-migrate the data to DB]
-- **[Medium]** Ideally, On the Public Contributions page, the admin user needs to see two forms. (one with English labels and the other with Chinese labels)(not enough time)
+- **[Medium]** Ideally, On the Public Contributions page, the admin user needs to see two forms. (one with English labels and the other with Chinese labels) (An, DONE)
 - **[Medium]** On the home page, all users can view 3 out of 15 featured "rightists" files (the three should be randomly generated from the 15) -- the featured "rightists" can be tagged in the database by including the "featured" field.
 - **[Medium]** Carousel for select "rightists" on the homepage for random images among the 15 image pool. The profile image should be clickable so it directs to the Profile page [Design is ready] 
 
