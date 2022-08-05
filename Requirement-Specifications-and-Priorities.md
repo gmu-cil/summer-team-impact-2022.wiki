@@ -2,9 +2,9 @@
 
 ### 1. HOME: 
 [Home.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9263795/Home.pdf)
+  --!! (DESIGN LAST UPDATED: 08/4/22 6:00PM - BAILEY)
 
- -- The first page users see when coming to the website. [In progress for page] [Joel]
- --!! (DESIGN LAST UPDATED: 08/4/22 6:00PM - BAILEY)
+    -- The first page users see when coming to the website. [In progress for page] [Joel]
 
 - **[High]** On the home page, all users can see the text about the website and movement itself, and an image of the movement timeline.[in-progress] -- Design team
 
@@ -22,10 +22,12 @@
 
 - Chinese version of Home page [In-progress] --Yule
 
+
 ### 2. BROWSE COLLECTIONS (previously called Archive): 
 [Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183205/Browse.Collections_V9.pdf)
- -- The search page contains "Rightist" files in our database and user contributions added by the public. -- [Done]
  --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
+
+    -- The search page contains "Rightist" files in our database and user contributions added by the public. -- [Done]
 
 - **[High]** On the Browse Collections page, all users can use the main search bar to search for name and description. A drop-down on the search bar is also provided to search "All Fields, Name, Description". **[Done]** --Yule
 
@@ -45,11 +47,13 @@
 
 - Enable searching and filtering in Chinese **[In-progress]** --Yule
 
+
 ### 3. "RIGHTIST" FILE:
 [Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264147/Rightist.File.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
- -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
- --!! (DESIGN LAST UPDATED: 08/04/22 7PM - Kristie)
+  --!! (DESIGN LAST UPDATED: 08/04/22 7PM - Kristie)
 
+    -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
+ 
 - **[High]** On the "Rightist" File page, all users can see the detailed information and description of per "rights". The "Details" section includes Full Name, Gender, Chinese Ethnic Group, Profession, "Rightist" year, Year of Birth, Status, and Year of Death. Whereas "Description" includes the paragraph version of the Detail information about the Rightist. The "Biography" section is also included based on the database documents we have that were written about the person. [Done] -- Yule (Need check again)
 
 - **[High]** "Additional Files" contains file formats such as memoirs, books, and bibliographies. Each file has its own individual drop-down section containing a preview of its content (1000 characters max) with a download link at the bottom of the drop-down to view more. [Done] --Yule
@@ -80,7 +84,9 @@
 [Public Contributions rejected.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182703/Public.Contributions.rejected.pdf)  |
 [Public Contributions - Read More (Rightist File popup).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182709/Public.Contributions.-.Read.More.Rightist.File.popup.pdf)
 
-  -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form. --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+  
+    -- Public Contributions is the admin view of two types of requests: Upload request (new file) and Modification request (edit file), that a public user can submit a form. 
 
 - **[High]** The design team needs to tune the Public Contribution pages and pop-up menus (e.g., icons), so they are not confusing. [in-progress] -- Design Team
 
@@ -95,13 +101,13 @@
 - **[High]** On the Public Contributions page, if a file is accepted, the creator (user) will be notified via EMAIL and also the file will be placed in two different locations: 1. The Database 2. The Accepted view on the Public Contributions page. If a file is rejected, the creator (user) will be notified via EMAIL, and it will be moved to the Rejected view on the Public Contributions page. **[in-progress]** -- An
 
 
-### 5. UPLOAD FORM (New "Rightist" Contribution)
-- **[A]** New "Rightist" Contribution (previously called upload/Request Form) 
+### 5. NEW "RIGHTIST" CONTRIBUTION (UPLOAD):
+- **[A]** New "Rightist" Contribution (previously called Upload/Request Form) 
 PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264029/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.1.pdf)
 
- --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (Bailey's Design)
+  --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (Bailey's Design)
 
-  -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
+     -- Request consists of the 2 forms:  upload and modify that public users use to contribute to the site
 
 - **[High]** On the Request Form page, non-admin users can upload a new contribution through a form. **[Done]** -- Weilon
 
@@ -114,7 +120,6 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 - Chinese version of Request Form [Done] --Yule
 
 - **[B]**. New "Rightist" Contribution (previously called upload) ADMIN VIEW: [[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264083/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
-
  --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (Bailey's Design)
 
 - **[C]**. 1. UPLOAD IMAGE Form ADMIN Via Account
@@ -123,7 +128,6 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 
 - **[C]**. 2. UPLOAD IMAGE Form ADMIN Via Gallery
 
-
 - **[D]**. REQUEST FORM MODIFICATION (Public user): 
 [Modification Request form to Update Victims File Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182843/Modification.Request.form.to.Update.Victims.File.Overlay.pdf)  |
 [Modification Request Form (Example).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182855/Modification.Request.Form.Example.pdf)  |
@@ -131,26 +135,21 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 [ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182867/ADMIN.view.of.Account.gallery.upload.pdf)  |
 [Modification Request Form (Example - filled in).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182869/Modification.Request.Form.Example.-.filled.in.pdf)  |
 [Modification Request Form (Example) - 2.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182836/Modification.Request.Form.Example.-.2.pdf)
-
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+
 
 
 # P2: Second 5 Priority pages
 
-### 1. ACCOUNT: (User)
-[USER view of Account HOME.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183135/USER.view.of.Account.HOME.pdf)
- --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
+### 1. ACCOUNT (User & Admin):
+[USER view of Account HOME.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183135/USER.view.of.Account.HOME.pdf) | [ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183150/ADMIN.view.of.Account.new.REVISED.1.40.pm.3.pdf) | [ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183163/ADMIN.view.of.Account.gallery.upload.pdf)
 
-Account: (Admin)
-[ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183150/ADMIN.view.of.Account.new.REVISED.1.40.pm.3.pdf)   | 
-[ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183163/ADMIN.view.of.Account.gallery.upload.pdf)
-
- --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
 
 - **[Log out]**
 [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183134/Log.out.with.visual.background.pdf)
 [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144356/Log.out.overlay.pdf) | 
- --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - BAILEY)
 
 - **[High]** On the Account page, users with an account can edit account, request uploads, and log out. **[almost done, in-progress]** -- JOEL
 
@@ -158,9 +157,9 @@ Account: (Admin)
 
 - Chinese version of Account Page [Done] --Yule
 
+
 ### 2. PROJECT OVERVIEW:
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9263806/Project.Overview.pdf)
-
  --!! (DESIGN LAST UPDATED: 08/4/22 6:00PM - BAILEY)
 
 - **[High]** On the Project Overview page, all users can see the text about this project and about the results of our research/data found. [Page is DONE, just need to insert data] WEILON
@@ -176,19 +175,20 @@ Account: (Admin)
 
 - **[B]** ADMIN VIEW: 
 [ADMIN view of EDIT Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183064/ADMIN.view.of.EDIT.Account.new.pdf)
-
---!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
+  --!! (DESIGN LAST UPDATED: 07/25/22 12:00PM - BAILEY)
 
 - **[High]** On the edit account page, all users with an account can edit their name, gender, email, and password.**[COMPLETE]** -- JOEL
 
 - **[High]** The edit account page is accessed through the account page. **[COMPLETE]** -- JOEL
 
---Chinese version of Edit page [Done] --Yule
+-- Chinese version of Edit page [Done] --Yule
 
 
 ### 4. MODIFY "RIGHTIST" FILE - ADMIN EDIT:
-[Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183226/Rightist.File_Modify.File.pdf) -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
+[Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183226/Rightist.File_Modify.File.pdf)
   --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie
+
+   -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
 
 - **[High]** On the "Modify File" page, the admin user has the ability to update the victim details or add additional files related to the victim (memoir, books, images, etc). 
 
@@ -196,8 +196,7 @@ Account: (Admin)
 
 
 ### 5. GALLERY:
-- **[A]** Gallery
-[Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183229/Browse.Gallery_V4.pdf) | [Gallery: Manage&Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183247/Browse.Gallery.-.Manage.Upload.Image.pdf) -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
+- **[A]** Gallery [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183229/Browse.Gallery_V4.pdf) | [Gallery: Manage&Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183247/Browse.Gallery.-.Manage.Upload.Image.pdf) -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
   --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
 
 - **[High]** The Browse Gallery page is only accessed through the 1st tier Navbar under the "Browse" dropdown.
@@ -210,7 +209,7 @@ Account: (Admin)
 
 - **[High]** On the Gallery page (Admin view), "Manage Gallery" Button is provided on top of Gallery grid. Admin can view full gallery and upload images openly to different categories, such as camps, media, people, etc.
 
--- Chinese version of Gallery page [Done] --Yule
+- Chinese version of Gallery page [Done] --Yule
 
 - **[B]** Upload Gallery Image popup
 [Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183043/Gallery.upload.ADMIN.view.pdf)  | 
@@ -218,16 +217,16 @@ Account: (Admin)
  --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM
 
 
-# P3: Other pages
+# P3: Other Website Pages
 
 ### 1. Repository:
 [Preface Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182981/Preface.Repositories.pdf)  | 
 [Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182983/Publication.Notes.Repositories.pdf)  | 
 [Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182988/Forward.Repositories.pdf)  | 
 [Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182987/Appendix.Repositories.pdf)
-
--- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
   --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - Designed by Bailey, Wiki written by Kristie)
+
+    -- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
 
 - **[Medium]** The Repository page contains a total of four section tabs at the top of the page which includes (in order): Forward, Publication Notes, Appendix, and Preface. [Done] -- Yule
 
