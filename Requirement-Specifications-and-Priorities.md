@@ -120,7 +120,8 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 - Chinese version of Request Form [Done] --Yule
 
 - **[B]**. New "Rightist" Contribution (previously called upload) ADMIN VIEW: [[Final ADMIN] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264083/Final.ADMIN.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)
- --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (Bailey's Design)
+
+  --!! (DESIGN LAST UPDATED: 08/04/22 7PM - KRISTIE (Bailey's Design)
 
 - **[C]**. 1. UPLOAD IMAGE Form ADMIN Via Account
 [ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182796/ADMIN.view.of.Account.gallery.upload.pdf)
@@ -195,7 +196,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 - **[High]** Once Admin submits the new changes, it updates the "Rightist" file page.
 
 
-### 5. BROWSE GALLERY:
+### 5. GALLERY:
 - **[A]** Gallery [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183229/Browse.Gallery_V4.pdf) | [Gallery: Manage&Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183247/Browse.Gallery.-.Manage.Upload.Image.pdf) -- This page will contain images from both our own data/research and outside sources uploaded by users through Public Contribution (Victim's page).
   --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie)
 
@@ -246,9 +247,9 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 - Apply final code design [Done] -- Yule
 
 
-### 2. RESOURCE: 
+### 2. RESOURCES: 
 
-[Resources – 1.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182993/Resources.1.pdf)
+[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264635/Resources.pdf)
 
 - **[Low]** Include real content of hyperlinks for public users to click on
 
@@ -290,9 +291,8 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 
 ##### About Section (About Movement, Project Overview, Resources): 
   
-[About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264023/About.Movement.pdf) | 
-[Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264292/Project.Overview.pdf) |
-[Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264290/Resources.pdf)
+[About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264023/About.Movement.pdf) | [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264292/Project.Overview.pdf) | [Resources.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264636/Resources.pdf)
+
 
 
 ##### Browse Section (Collections, "Rightist" File (+ Overlays & Modify File), Gallery):
