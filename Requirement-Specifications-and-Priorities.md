@@ -181,7 +181,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 
 - **[High]** The edit account page is accessed through the account page. **[COMPLETE]** -- JOEL
 
--- Chinese version of Edit page [Done] --Yule
+- Chinese version of Edit page [Done] --Yule
 
 
 ### 4. MODIFY "RIGHTIST" FILE - ADMIN EDIT:
