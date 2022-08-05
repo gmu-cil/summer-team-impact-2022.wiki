@@ -21,7 +21,7 @@
 7. **[High]** On the Public Contribution and Upload pages, add "Unknown" checkboxes for "Gender" and "Status": Make the fields mandatory [An; in-progress]
 8. **[High]** On the Public Contributions page, when admin user upload a contribution, the uploaded form should appear in the "New contributions" in Admin account instead of "Approved contribution". [An; Done; in-PR]
 9. **[High]** On the Home page, About/Other resources needs content/links and some CSS styling. (Bailey and Shanshan will provide links. Joel will implement it.)
-10. **[High]** Finally update the database security rules and clean up the components. [Joel; In-progress]
+10. **[High]** Finally update the database security rules and clean up the components. [Joel; Done]
 11. **[High]** Chinese Version of Home page [90% done; Yule; Waiting for English version from the Design Team], Browse page [Done], and profile page [Yule will double check].
 12. **[High]** On the Browse Collections page, improve the accuracy of search results by tuning the DB queries. [Yule; Done; in PR]
 13. **[High]** On the Public Contribution and Upload pages, there needs to be a "Workplace" field separately, so users can type in Occupation and Workplace separately [Bailey and Kristie will design the form -> let An know, An will implement it]
