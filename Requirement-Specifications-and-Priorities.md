@@ -139,7 +139,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 
 
 
-# P2: Second 5 Priority pages
+# P2: Second 5 Important Pages
 
 ### 1. ACCOUNT PAGES:
 [USER view of Account HOME.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183135/USER.view.of.Account.HOME.pdf) | [ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183150/ADMIN.view.of.Account.new.REVISED.1.40.pm.3.pdf) | [ADMIN view of Account gallery upload.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183163/ADMIN.view.of.Account.gallery.upload.pdf)
