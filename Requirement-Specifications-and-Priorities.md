@@ -264,7 +264,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 
 [Terms-Privacy-FAQ.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264072/Terms-Privacy-FAQ.pdf)
 
-- **[Low]** Static text for both "Terms & Condition" and "FAQ" page.
+- **[Low]** Static text for Terms & Condition, Privacy Policy, and Frequently Asked Questions (FAQ) page.
 
 
 
@@ -292,9 +292,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
   
 [Project Overview.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264017/Project.Overview.pdf)| 
 [About Movement.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264023/About.Movement.pdf) | 
-[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183565/About.Drop.Down.pdf)  | .... not in drop down : 
-[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183569/About.Team.pdf) | 
-[About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183570/About.Team.Image.Overlay.pdf)
+[About Drop Down.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183565/About.Drop.Down.pdf)
 
 
 ##### Browse Section (Collections, "Rightist" File (+ Overlays & Modify File), Gallery):
@@ -305,10 +303,10 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 
 
 ##### Account Login: 
-[Login:Sign-up:Forget PW.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004829/Login.Sign-up.Forget.PW.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004641/Log.out.overlay.pdf) | [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004642/Log.out.with.visual.background.pdf)
+[Login_Sign-up_ForgetPW.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004829/Login.Sign-up.Forget.PW.pdf) | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004641/Log.out.overlay.pdf) | [Log out with visual background.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004642/Log.out.with.visual.background.pdf)
 
 
-##### (User) Account Sect
+##### (User) Account Section:
 [USER view of Account HOME.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183486/USER.view.of.Account.HOME.pdf)  |
 [USER view of edit Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183490/USER.view.of.edit.Account.new.pdf)  |
 [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183491/Final.USER.ACCOUNT.NEW.RIGHTIST.CONTRIBUTION.pdf)  |
@@ -317,8 +315,7 @@ ion:
 
 
 ##### (Admin) Account Section: 
-
-[ADMIN view of Account new – REVISED 1.40 pm – 3.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183430/ADMIN.view.of.Acco
+[ADMIN view of Account HOME.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264261/ADMIN.view.of.Account.new.REVISED.pdf)
 | [ADMIN view of EDIT Account new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183441/ADMIN.view.of.EDIT.Account.new.pdf)
 | [Log out overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183442/Log.out.overlay.pdf)
 | [Public Contributions new.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183443/Public.Contributions.new.pdf)
@@ -343,11 +340,6 @@ ion:
 [Gallery upload ADMIN view.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183405/Gallery.upload.ADMIN.view.pdf)
 
 
-##### Footer Content: 
+##### Footer Content (+Meet The Team): 
 [About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004618/About.Team.pdf) | [About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9004617/About.Team.Image.Overlay.pdf) | [Terms-Privacy-FAQ.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264074/Terms-Privacy-FAQ.pdf)
-
-
-##### About Team:
-[About Team.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144498/About.Team.pdf)
-[About Team Image Overlay.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9144499/About.Team.Image.Overlay.pdf)
 
