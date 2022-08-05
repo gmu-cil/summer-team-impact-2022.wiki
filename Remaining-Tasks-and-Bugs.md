@@ -8,6 +8,7 @@
 - On the "rightist" profile page(admin view), the "Modify File" function is not working.
 - On the "rightist" profile page(admin view), language switching is not working.
 - On the Browse collections page, the description for each "rightist" still contains the initial of their last name. 
+- On the "rightist" profile page, inconsistency exists between the birth year under the "Description" and the birth year under the "details". 
 
 ## Remaining Tasks (these need to be done THIS WEEK between August 4th and 5th)
 0. **[High]** Make sure that the "Rightists" data is correct (e.g., Year of Birth: 1969 is wrong for A Ai feng (1933-)) [Joel, Done]
