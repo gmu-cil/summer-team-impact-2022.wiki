@@ -224,6 +224,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 [Publication Notes Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182983/Publication.Notes.Repositories.pdf)  | 
 [Forward Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182988/Forward.Repositories.pdf)  | 
 [Appendix Repositories.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9182987/Appendix.Repositories.pdf)
+
   --!! (DESIGN LAST UPDATED: 07/25/22 12:00 PM - Designed by Bailey, Wiki written by Kristie)
 
     -- This page contains files that were included in our "translated-file" folder which includes: Forward, Publication Notes, Appendix, and Preface.
@@ -259,7 +260,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 - **[Low]** Include static content of movement and timeline image
 
 
-### 4. Terms & Condition + FAQ:
+### 4. Terms & Condition + Privacy Policy + FAQ:
 
 [Terms-Privacy-FAQ.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264072/Terms-Privacy-FAQ.pdf)
 
