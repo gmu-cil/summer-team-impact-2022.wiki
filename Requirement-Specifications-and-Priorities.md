@@ -49,7 +49,7 @@
 
 
 ### 3. "RIGHTIST" FILE:
-[Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264147/Rightist.File.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
+[Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264366/Rightist.File.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183221/Rightist.File_Overlays.pdf)
   --!! (DESIGN LAST UPDATED: 08/04/22 7PM - Kristie)
 
     -- File is the template that is populated by individual rightist (we add) and contributions added by the public.
@@ -185,7 +185,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 
 
 ### 4. MODIFY "RIGHTIST" FILE:
-[Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183226/Rightist.File_Modify.File.pdf)
+[Modify File_Admin.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264622/Modify.File_Admin.pdf)
   --!! (DESIGN LAST UPDATED: 07/25/22 12:45PM - Kristie
 
    -- This page is shown when Admin wants to modify a victim's file when accessing it through the Collection pages.
@@ -296,7 +296,7 @@ PUBLIC USER: [[Final USER] ACCOUNT NEW RIGHTIST CONTRIBUTION.pdf](https://github
 
 
 ##### Browse Section (Collections, "Rightist" File (+ Overlays & Modify File), Gallery):
-[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183254/Browse.Collections_V9.pdf) | [Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264148/Rightist.File.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183270/Rightist.File_Overlays.pdf) | [Rightist File_Modify File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183272/Rightist.File_Modify.File.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183274/Browse.Gallery_V4.pdf) | [Browse Gallery - Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183275/Browse.Gallery.-.Manage.Upload.Image.pdf)
+[Browse Collections.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183254/Browse.Collections_V9.pdf) | [Rightist File.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264368/Rightist.File.pdf) | [Rightist File_Overlays.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183270/Rightist.File_Overlays.pdf) | [Modify File_Admin.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9264625/Modify.File_Admin.pdf) | [Browse Gallery.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183274/Browse.Gallery_V4.pdf) | [Browse Gallery - Upload Image.pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9183275/Browse.Gallery.-.Manage.Upload.Image.pdf)
 
 ##### Browse Section (Repository): 
 [Archive Repositories (All 4 Sections).pdf](https://github.com/gmu-cil/summer-team-impact-2022/files/9169957/Archive.Repositories.All.pdf)
