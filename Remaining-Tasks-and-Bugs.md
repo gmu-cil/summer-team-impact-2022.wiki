@@ -1,3 +1,18 @@
+## 1/6/23
+### Highest Priority
+* Search functionality (Browse page) - 1 month
+* Deleting image in profile also deletes image in Gallery - 2 days 
+* The Approved Contributions page need to be fixed (make it simple) - 1 day
+* Make the research page (graphs) clearer and responsive - 1 day
+* Featured Rightest on the home page is not implemented -- let's just make it static (not slides) by randomly choosing people from profile that has photos. - 2 days 
+
+### Minor tasks as of 1/6/23
+* Potentially moving most data from real-time DB to Firebase Storage 
+* Account page styling 
+* After browsing a search-based profile, the list needs to be maintained when getting back 
+* Image upload function directly from Gallery (working) but needs some styling
+* "Meet the team" page -- maybe muted for now
+
 ## Bugs
 - On the Public Contributions page, the "edit" button on the Approved contribution/review is not working. [An; Done; in PR]
 - On the Homepage, the button "Learn more about the movement" is not linked. [Joel; Done]
