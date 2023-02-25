@@ -1,7 +1,7 @@
 ## 1/6/23
 ### Highest Priority
-* Search functionality (Browse page) - 1 month [todo]
-* Deleting image in profile also deletes image in Gallery - 2 days [in progree]
+* Search functionality (Browse page) - 1 month [in progress]
+* Deleting image in profile also deletes image in Gallery - 2 days [complete]
 * The Approved Contributions page need to be fixed (make it simple) - 1 day [complete]
 * Make the research page (graphs) clearer and responsive - 1 day [complete]
 * Featured Rightest on the home page is not implemented -- let's just make it static (not slides) by randomly choosing people from profile that has photos. - 2 days [complete]
