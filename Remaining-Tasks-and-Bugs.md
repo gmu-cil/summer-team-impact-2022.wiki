@@ -8,7 +8,7 @@
 
 ### Minor tasks as of 1/6/23
 * Potentially moving most data from real-time DB to Firebase Storage 
-* Account page styling 
+* Account page styling [in progress]
 * After browsing a search-based profile, the list needs to be maintained when getting back [in progress]
 * Image upload function directly from Gallery (working) but needs some styling
 * "Meet the team" page -- maybe muted for now
