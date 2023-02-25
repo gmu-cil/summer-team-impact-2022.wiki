@@ -13,7 +13,7 @@
 * Image upload function directly from Gallery (working) but needs some styling
 * "Meet the team" page -- maybe muted for now
 
-## Bugs  - (By: Joel) [All bus are fixed]
+## Bugs  - (By: Joel) [All bugs are fixed]
 - On the Public Contributions page, the "edit" button on the Approved contribution/review is not working. [An; Done; in PR]
 - On the Homepage, the button "Learn more about the movement" is not linked. [Joel; Done]
 - When try to download the "rightest" profile, all texts are not captured for the download scenario. [Weilon will look into this]
