@@ -2,6 +2,7 @@
 * If images are uploaded from Profile, they should not be deleted from the Gallery page; if directly uploaded from the Gallery, then it's possible to be deleted.
 * Put some paddings in the row, and make the font size bigger on the Contribution page. 
 * ON the Contribution page, the first column should be the rightist name (instead of Contribution ID). 
+* Look up the design guideline by Bailey and Kristi, and fine-tune the designs (font, size, colors, etc.).
 
 
 ## 1/6/23
