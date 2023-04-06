@@ -7,7 +7,7 @@
 
 ## 1/6/23
 ### Highest Priority
-* Search functionality (Browse page) - 1 month [in progress]
+* Search functionality (Browse page) - 1 month [complete]
 * Deleting image in profile also deletes image in Gallery - 2 days [complete]
 * The Approved Contributions page need to be fixed (make it simple) - 1 day [complete]
 * Make the research page (graphs) clearer and responsive - 1 day [complete]
